@@ -136,7 +136,10 @@ DEPT_VARIANTS = {
     "Marketing": ["Marketing", "marketing", "MARKETING", "Mktg"],
 }
 ATTRITION_VARIANTS = {"Yes": ["Yes", "yes", "Y", "YES"], "No": ["No", "no", "N", "NO"]}
-OVERTIME_VARIANTS = ["Yes", "No", "YES", "NO", "TRUE", "FALSE", "1", "0", " yes ", " no "]
+OVERTIME_VARIANTS = {
+    True: ["Yes", "YES", "TRUE", "1", " yes "],
+    False: ["No", "NO", "FALSE", "0", " no "],
+}
 MARITAL_VARIANTS = ["Single", "Married", "Divorced", "single", "married", "divorced", "SINGLE"]
 
 
@@ -215,9 +218,13 @@ def make_email(first: str, last: str) -> str:
 # 3. Generate the "true" population
 # ---------------------------------------------------------------------------
 records: list[dict] = []
+hire_dates: list[datetime] = []
+attrition_latent: list[float] = []
+
 hire_start = datetime(2010, 1, 1)
 hire_end = datetime(2025, 6, 30)
 today = datetime(2025, 12, 31)
+TARGET_ATTRITION = 0.16
 
 for i in range(1, N_EMPLOYEES + 1):
     employee_id = f"EMP{i:04d}"
@@ -226,34 +233,70 @@ for i in range(1, N_EMPLOYEES + 1):
 
     role = pick(ROLES)
     department = ROLE_TO_DEPARTMENT[role]
-
-    age = int(np.clip(rng.normal(36, 8.5), 21, 60))
-    hire_date = random_date(hire_start, hire_end)
-    years_at_company = int(np.clip((today - hire_date).days / 365.25, 0, 25))
-
-    attrition = "Yes" if rng.random() < 0.16 else "No"
-    exit_date = None
-    if attrition == "Yes":
-        # Exit after hire; but never later than "today".
-        earliest_exit = hire_date + timedelta(days=60)
-        latest_exit = min(today, hire_date + timedelta(days=365 * 12))
-        if earliest_exit < latest_exit:
-            exit_date = random_date(earliest_exit, latest_exit)
-
     base_income = ROLE_BASE_INCOME[role]
-    monthly_income = int(np.clip(base_income + rng.normal(0, base_income * 0.18), 18000, 220000))
 
-    performance = int(np.clip(round(rng.normal(3.4, 0.8)), 1, 5))
-    job_satisfaction = int(rng.integers(1, 5))
-    work_life = int(rng.integers(1, 5))
+    hire_date = random_date(hire_start, hire_end)
+    tenure_years = (today - hire_date).days / 365.25
+    years_at_company = int(np.clip(tenure_years, 0, 25))
+
+    # Age is plausible for the employee's tenure (starts around age 22+).
+    age = int(np.clip(round(22 + tenure_years + rng.normal(1, 8)), 21, 60))
+
+    # Overtime influences work-life balance, which influences satisfaction.
+    overtime_bool = rng.random() < 0.28
+    work_life_latent = rng.normal(2.7, 0.85) - (0.6 if overtime_bool else 0.0)
+    work_life = int(np.clip(round(work_life_latent), 1, 4))
+
+    satisfaction_latent = (
+        1.1 + 0.55 * work_life - (0.35 if overtime_bool else 0.0) + rng.normal(0, 0.75)
+    )
+    job_satisfaction = int(np.clip(round(satisfaction_latent), 1, 4))
+
+    training = int(rng.integers(0, 7))
+
+    # Performance is driven by satisfaction, work-life balance and training.
+    performance_latent = (
+        1.9
+        + 0.42 * job_satisfaction
+        + 0.10 * work_life
+        + 0.07 * training
+        + rng.normal(0, 0.75)
+    )
+    performance = int(np.clip(round(performance_latent), 1, 5))
+
+    # Pay grows with tenure and performance on top of the role band.
+    income_factor = (
+        (1 + 0.025 * tenure_years)
+        * (1 + 0.055 * (performance - 3))
+        * float(np.exp(rng.normal(0, 0.16)))
+    )
+    monthly_income = int(np.clip(round(base_income * income_factor), 18000, 220000))
+
     education = int(rng.integers(1, 6))
-    stock_option = int(rng.integers(0, 4))
+    stock_option = int(np.clip(round(rng.normal(1 + 0.3 * (performance - 3), 0.8)), 0, 3))
     distance = int(np.clip(rng.normal(12, 7), 1, 40))
     num_companies = int(np.clip(rng.poisson(2.2), 0, 9))
-    training = int(rng.integers(0, 7))
     years_in_role = int(np.clip(rng.integers(0, max(years_at_company + 1, 1)), 0, years_at_company))
-    overtime = "Yes" if rng.random() < 0.28 else "No"
-    marital = pick(["Single", "Married", "Divorced"])
+
+    # Marital status varies plausibly with age.
+    if age < 27:
+        marital_pool = ["Single", "Single", "Single", "Married"]
+    elif age < 40:
+        marital_pool = ["Single", "Married", "Married", "Divorced"]
+    else:
+        marital_pool = ["Married", "Married", "Divorced", "Single"]
+    marital = pick(marital_pool)
+
+    # Latent attrition propensity (intercept calibrated after the loop).
+    latent = (
+        0.95 * (1 if overtime_bool else 0)
+        - 0.45 * (job_satisfaction - 2.5)
+        - 0.10 * tenure_years
+        - 0.000005 * (monthly_income - 65000)
+        + 0.012 * (distance - 12)
+        - 0.20 * (performance - 3)
+    )
+    attrition_latent.append(latent)
 
     records.append(
         {
@@ -266,14 +309,14 @@ for i in range(1, N_EMPLOYEES + 1):
             "Department": pick(DEPT_VARIANTS[department]),
             "JobRole": role,
             "HireDate": messy_date(hire_date),
-            "ExitDate": messy_date(exit_date) if exit_date else "",
-            "Attrition": pick(ATTRITION_VARIANTS[attrition]),
+            "ExitDate": "",
+            "Attrition": "",
             "MonthlyIncome": messy_income(monthly_income),
             "PerformanceRating": messy_rating(performance)
                                  if rng.random() < 0.35 else str(performance),
             "JobSatisfaction": job_satisfaction,
             "WorkLifeBalance": work_life,
-            "OverTime": pick(OVERTIME_VARIANTS),
+            "OverTime": pick(OVERTIME_VARIANTS[overtime_bool]),
             "MaritalStatus": pick(MARITAL_VARIANTS),
             "EducationLevel": education,
             "StockOptionLevel": stock_option,
@@ -284,6 +327,41 @@ for i in range(1, N_EMPLOYEES + 1):
             "TrainingTimesLastYear": training,
         }
     )
+    hire_dates.append(hire_date)
+
+# Calibrate the logistic intercept so overall attrition lands near the target.
+latent_array = np.asarray(attrition_latent, dtype=float)
+
+
+def _mean_attrition(intercept: float) -> float:
+    return float(np.mean(1.0 / (1.0 + np.exp(-(intercept + latent_array)))))
+
+
+low, high = -12.0, 6.0
+for _ in range(80):
+    mid = (low + high) / 2
+    if _mean_attrition(mid) > TARGET_ATTRITION:
+        high = mid
+    else:
+        low = mid
+attrition_intercept = (low + high) / 2
+attrition_probs = 1.0 / (1.0 + np.exp(-(attrition_intercept + latent_array)))
+attrition_flags = rng.random(len(records)) < attrition_probs
+
+# Attach attrition and exit dates now that the outcome is known.
+for idx, row in enumerate(records):
+    if attrition_flags[idx]:
+        hire = hire_dates[idx]
+        earliest_exit = hire + timedelta(days=60)
+        latest_exit = min(today, hire + timedelta(days=365 * 12))
+        exit_date = (
+            random_date(earliest_exit, latest_exit) if earliest_exit < latest_exit else None
+        )
+        row["ExitDate"] = messy_date(exit_date) if exit_date else ""
+        row["Attrition"] = pick(ATTRITION_VARIANTS["Yes"])
+    else:
+        row["ExitDate"] = ""
+        row["Attrition"] = pick(ATTRITION_VARIANTS["No"])
 
 df = pd.DataFrame(records)
 

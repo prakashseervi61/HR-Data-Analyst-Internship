@@ -1,643 +1,643 @@
 EmployeeID,FirstName,LastName,Email,Gender,Age,Department,JobRole,HireDate,ExitDate,Attrition,MonthlyIncome,PerformanceRating,JobSatisfaction,WorkLifeBalance,OverTime,MaritalStatus,EducationLevel,StockOptionLevel,YearsAtCompany,YearsInCurrentRole,DistanceFromHome,NumCompaniesWorked,TrainingTimesLastYear
- EMP0468 ,Farhan,Martin,farhan.martin@nexuscorp.com,M,32.0,ENGINEERING,Software Engineer,2025-01-14,,No,"$64,764",3,2.0,4.0,0,Divorced,5,1,0,0,28,0,5
-EMP0189,Sneha,Srinivasan,sneha.srinivasan@nexuscorp.com,male,27.0,,Content Strategist,17-03-2016,,N," $56,001.00 ",5,3.0,2.0,FALSE,Single,4,2,9,4,11,1,0
-EMP0269,Aditi,Malhotra,aditi.malhotra@nexuscorp.com,female,60.0,Sales,Engineering Manager,2012-04-02,,No,12701700,3,2.0,2.0,TRUE,Married,4,2,13,2,23,3,6
-EMP0271,Kabir,Gandhi,kabir.gandhi@nexuscorp.com,FEMALE,27.0,it,IT Support Specialist,2019/03/13 23:54:34,,N," $55,387.00 ",4,1.0,1.0,Yes,Divorced,5,1,6,6,28,3,1
-EMP0392,Sourav,Mishra,sourav.mishra@nexuscorp.com,Male,21.0,marketing,Brand Manager,"Dec 21, 2020",,no,"105,553",3.0,3.0,3.0,YES,Married,5,2,5,0,9,2,1
-EMP0537,Tanvi,Smith,tanvi.smith@nexuscorp.com,female,40.0,Research & Development,Research Scientist,2023-12-14,,no,60 987,2,1.0,3.0, yes ,Divorced,1,1,2,0,3,3,3
-EMP0281,Ananya,Rao,ananya.rao@nexuscorp.com,male,28.0,ENGINEERING,Engineering Manager,2014/07/22 21:20:30,2022-09-19,YES,"98,709",4,4.0,3.0,1,divorced,3,2,11,5,21,3,4
-EMP0213,Rohan,Verma,rohan.verma@nexuscorp.com,FEMALE,21.0,Research and Development,Product Researcher,01/30/2014,20-09-2025,YES,74 738,Average,1.0,2.0,FALSE,divorced,1,0,11,10,14,1,1
-EMP0414,Meera,Martin,meera.martin@nexuscorp.com,Male,37.0,ENGINEERING,Software Engineer,2014-12-23,,No,79147 USD,5,4.0,4.0,Yes,Divorced,3,3,11,5,6,2,5
-EMP0039,Aisha,Bansal,aisha.bansal@nexuscorp.com,male,21.0, Human Resources ,HR Generalist,19-09-2011,,no," $54,620.00 ",3,3.0,4.0,1,Single,3,0,14,11,18,1,6
-EMP0198,Sofia,Brown,sofia.brown@nexuscorp.com,male,49.0,Finance,Finance Manager,21-09-2010,,No,112888,5,3.0,1.0,FALSE,Married,2,1,15,5,12,2,2
-EMP0597,Lakshmi,Desai,lakshmi.desai@nexuscorp.com,male,29.0, Sales ,Account Manager,2012/10/12 01:46:13,,NO,69 953,4,1.0,3.0,1,Married,3,0,13,7,23,1,1
-EMP0282,Arjun,Chandra,arjun.chandra@nexuscorp.com,female,42.0,Finance ,Financial Analyst,2014-09-15,,no,,40%,4.0,1.0,0,married,3,2,11,6,12,1,1
-EMP0006,Wei,Dubey,wei.dubey@nexuscorp.com,female,27.0,R&D,Research Scientist,2011/10/30 19:05:22,,N,"71,146",3,4.0,4.0,No,Single,2,3,14,13,17,2,3
-EMP0273,Pranav,Desai,pranav.desai@,Male,49.0,SALES,Sales Executive,"Dec 16, 2017",,no,60212,4,3.0,1.0,No,divorced,1,0,8,5,14,0,4
-EMP0303,Daniel,Patel,daniel.patel@nexuscorp.com,female,36.0,r&d,Product Researcher,01/09/2017,,NO,67957,4,3.0,1.0, yes ,SINGLE,2,1,8,0,12,3,1
-EMP0612,Meera,Yadav,meera.yadav@nexuscorp.com,female,32.0,R&D,R&D Engineer,11/25/2016,,N,78815,60%,4.0,1.0, yes ,married,5,3,9,5,2,2,2
-EMP0154,James,Reddy,james.reddy@nexuscorp.com,M,37.0,Engineering,Software Engineer,26-07-2019,,NO,83196,5,4.0,2.0, yes ,Single,1,0,6,1,11,2,4
-EMP0429,Aarav,Saxena,aarav.saxena@nexuscorp.com,female,21.0,I.T.,Systems Administrator,22-06-2017,,No,51521 USD,3,1.0,1.0,0,Single,3,2,8,2,22,1,0
-EMP0367,Tanvi,Mehta,tanvi.mehta@nexuscorp.com,Female,43.0,Sales,HR Manager,2010/09/26 16:49:33,,NO,8287500,5,3.0,2.0,1,Single,1,3,15,14,15,2,0
-EMP0221,Emily,Clark,emily.clark@nexuscorp.com,male,50.0,FINANCE,Accountant,05/13/2022,2024/08/07 11:14:33,YES," $59,865.00 ",60%,2.0,3.0,YES,Single,5,1,3,2,12,1,2
-EMP0551,Pooja,Nair,pooja.nair@nexuscorp.com,MALE,27.0,R&D,Research Scientist,17-06-2012,,N,76499 USD,3,1.0,1.0,TRUE,Single,3,1,13,0,3,1,4
-EMP0343,Kabir,Singh,kabir.singh@nexuscorp.com,Female,56.0,IT,IT Support Specialist,03/28/2011,,No,"$46,143",5,2.0,4.0,YES,,5,1,14,5,2,1,0
-EMP0505,Deepa,Shah,deepa.shah@nexuscorp.com,MALE,31.0,human resources,Recruiter,2016/12/24 01:44:43,10/08/2021,Y,"$34,607",3,1.0,2.0,YES,single,1,0,9,9,12,2,2
-EMP0587,Rakesh,Kapoor,rakesh.kapoor@nexuscorp.com,male,35.0,Engineering,Engineering Manager,25-05-2010,,N," $137,030.00 ",,4.0,,1,,1,2,15,10,21,2,0
-EMP0574,Chetan,Wang,chetan.wang@nexuscorp.com,Male,29.0,Human Resources,Recruiter,"Sep 11, 2017",,NO,43 827,4,,1.0,FALSE,married,3,2,8,4,1,0,0
-EMP0124,Sanya,Chandra,sanya.chandra@nexuscorp.com,F,34.0, Sales ,Sales Executive,"Mar 06, 2023",,no,50583,,3.0,1.0,No,Married,4,1,2,0,5,0,5
-EMP0284,Kabir,Singh,kabir.singh@nexuscorp.com,F,39.0,MARKETING,Marketing Specialist,09/25/2020,,NO,,4,4.0,3.0, yes ,Divorced,3,0,5,1,14,1,3
-EMP0054,Vidya,Wang,vidya.wang@nexuscorp.com,male,31.0,engineering,DevOps Engineer,2016/03/11 18:24:50,2021/07/22 13:21:46,YES,"$87,977",4,2.0,2.0, yes ,Single,3,0,9,4,16,2,6
-EMP0231,Nikhil,Pillai,nikhil.pillai@nexuscorp.com,male,31.0,finance,Financial Analyst,21-12-2019,,N,59147 USD,2,,4.0,YES,Married,5,3,6,5,17,4,1
-EMP0140,Ananya,Lee, ANANYA.LEE@NEXUSCORP.COM ,female,38.0,IT,Systems Administrator,05/10/2025,,no,"$59,453",4,1.0,4.0,YES,married,4,1,0,0,11,2,3
-EMP0482,Naveen,Brown,naveen.brown@nexuscorp.com,MALE,23.0,Engineering,Engineering Manager,02-02-2014,26-04-2024,Y,"$148,227",4,3.0,4.0,Yes,SINGLE,5,2,11,1,6,3,1
-EMP0084,Rohit,Garcia,rohit.garcia@nexuscorp.com,male,150.0,Finance,Financial Analyst,02/14/2014,,NO,"65,919",3,3.0,2.0, yes ,Single,5,0,11,1,1,1,0
-EMP0138,Farhan,Khan, FARHAN.KHAN@NEXUSCORP.COM ,Female,32.0,,Finance Manager,2014-10-09,,no," $99,870.00 ",3,1.0,3.0,0,SINGLE,2,0,11,0,22,2,3
-EMP0160,Deepa,Martin,deepa.martin@nexuscorp.com,Female,35.0,finance,Finance Manager,08/26/2015,,No,,4,4.0,2.0,Yes,single,5,0,10,7,13,0,6
-EMP0515,Isha,Verma,isha.verma@nexuscorp.com,male,39.0,SALES,Sales Manager,"Feb 24, 2023",,no,,3,4.0,4.0, yes ,married,4,2,2,0,8,2,5
-EMP0131,Manish,Joshi,manish.joshi@nexuscorp.com,FEMALE,45.0,HR,HR Generalist,09-05-2011,,NO,46 178,3,,4.0,0,divorced,1,3,14,5,5,0,2
-EMP0136,Vikram,Tiwari,vikram.tiwari@nexuscorp.com,female,36.0,human resources,HR Generalist,28-07-2012,,No,45043 USD,4,4.0,2.0,FALSE,married,5,0,13,13,20,0,1
-EMP0051,Nikhil,Iyer,nikhil.iyer@nexuscorp.com,FEMALE,27.0,MARKETING,Content Strategist,"May 31, 2016",,no,,2,,1.0,0,married,3,2,9,5,1,2,6
-EMP0181,Ishaan,Menon,ishaan.menon@nexuscorp.com,Female,24.0,Finance ,Accountant,2018/01/08 02:42:22,,No,64 050,3,3.0,2.0,No,Married,2,1,7,1,15,3,1
-EMP0115,Siddharth,Patel, SIDDHARTH.PATEL@NEXUSCORP.COM ,MALE,29.0,Information Technology,IT Support Specialist,"Feb 17, 2018","Dec 27, 2024",Yes,"$43,140",4,1.0,4.0, no ,Married,4,2,7,5,15,1,4
-EMP0072,Neha,Kumar,neha.kumar@nexuscorp.com,female,36.0,Research and Development,R&D Engineer,2011/10/08 13:40:38,2012/12/29 07:17:33,Yes,"$79,541",3.0,1.0,4.0,No,SINGLE,5,2,14,14,8,1,1
-EMP0300,Aarav,Tiwari,aarav.tiwari@nexuscorp.com,FEMALE,40.0,MARKETING,Content Strategist,2017-10-05,,no,58 858,4,3.0,2.0,FALSE,Single,3,0,8,6,11,2,3
-EMP0132,Rakesh,Bansal,rakesh.bansal@nexuscorp.com,FEMALE,53.0,SALES,Account Manager,03/26/2012,,NO,,Below Average,2.0,4.0,FALSE,SINGLE,5,3,13,2,1,2,2
-EMP0295,Ishaan,Kapoor,ishaan.kapoor@nexuscorp.com,MALE,21.0,ENGINEERING,Software Engineer,2022/03/02 11:33:23,,No,"$69,401",Average,2.0,1.0,0,Single,4,3,3,3,19,4,4
-EMP0554,Sourav,Gupta,sourav.gupta@nexuscorp.com,FEMALE,38.0,Engineering,Software Engineer,08/17/2015,,no,"82,954",4,1.0,3.0,No,Divorced,2,2,10,2,26,2,0
-EMP0089,Sneha,Malhotra,sneha.malhotra@nexuscorp.com,Male,34.0,HR,HR Manager,2022-12-21,,No," $100,384.00 ",3,4.0,2.0,No,single,5,0,3,1,7,1,6
-EMP0173,Vivek,Jain,vivek.jain@nexuscorp.com,M,25.0,SALES,Sales Executive,2010-08-17,,NO,52196,4,3.0,4.0,Yes,Married,2,1,15,0,1,2,0
-EMP0177,Ritu,Wilson,ritu.wilson@nexuscorp.com,FEMALE,45.0,r&d,Product Researcher,12-06-2024,,N," $82,330.00 ",3,1.0,4.0,NO,married,1,0,1,1,16,3,3
-EMP0205,Harini,Mehta,harini.mehta@nexuscorp.com,MALE,55.0,human resources,HR Manager,02/27/2019,,no,"85,018",3,3.0,3.0, yes ,married,3,2,6,4,20,1,6
-EMP0110,Sahil,Shah,sahil.shah@nexuscorp.com,Male,45.0,R&D,Product Researcher,14-12-2024,,no,,4.0,2.0,3.0,FALSE,Married,5,0,1,0,13,2,0
-EMP0549,Siddharth,Sharma,siddharth.sharma@nexuscorp.com,M,31.0,engineering,Engineering Manager,2023-03-20,,NO,"$143,521",3.0,3.0,3.0,1,SINGLE,5,1,2,2,12,5,4
-EMP0285,Daniel,Agarwal,daniel.agarwal@,M,30.0,Information Technology,IT Support Specialist,2011-01-31,,No," $43,240.00 ",4,1.0,1.0,Yes,married,2,2,14,13,2,2,4
-EMP0108,Sofia,Malhotra, SOFIA.MALHOTRA@NEXUSCORP.COM ,M,37.0, Sales ,Sales Executive,2021-12-28,,No,56 305,4,1.0,4.0,0,divorced,4,3,4,4,18,1,6
-EMP0469,Sahil,Nguyen,sahil.nguyen@nexuscorp.com,female,29.0,,Marketing Specialist,2020-05-07,,No,"42,616",3,3.0,2.0, no ,divorced,4,2,5,4,1,1,2
-EMP0354,Aarav,Verma,aarav.verma@nexuscorp.com,FEMALE,28.0,Sales,Sales Manager,2020/04/23 04:03:04,,N,,2,2.0,2.0,0,Married,5,0,5,4,4,1,5
-EMP0037,Zara,Malhotra,zara.malhotranexuscorp.com,Male,27.0, Sales ,Sales Executive,11/06/2019,25-04-2022,Yes,"$45,338",3,4.0,,FALSE,divorced,3,1,6,0,16,0,2
-EMP0511,Isha,Sinha,isha.sinha@nexuscorp.com,FEMALE,43.0,IT,Systems Administrator,"Dec 25, 2017",,No," $68,954.00 ",3,2.0,1.0, yes ,Divorced,2,3,8,7,1,1,2
-EMP0533,Gaurav,Sharma, GAURAV.SHARMA@NEXUSCORP.COM ,F,36.0, Sales ,Account Manager,2017-07-09,02-11-2021,yes,47057,3,2.0,3.0,1,Single,5,3,8,0,5,6,5
-EMP0280,Priya,Taylor, PRIYA.TAYLOR@NEXUSCORP.COM ,M,40.0, Human Resources ,HR Manager,24-10-2018,,NO,"110,648",4,3.0,4.0,FALSE,Single,2,2,7,3,10,4,3
-EMP0297,Daniel,Malhotra,daniel.malhotra@nexuscorp.com,Female,29.0,R&D,Research Scientist,"Sep 13, 2018",,N," $102,237.00 ",3,1.0,1.0, yes ,married,1,3,7,2,5,1,0
-EMP0437,Akash,Clark,akash.clark@nexuscorp.com,male,36.0,IT,IT Support Specialist,04/11/2021,,no,57336,4,3.0,3.0,YES,Married,3,2,4,1,5,4,4
-EMP0381,Sofia,Nguyen,sofia.nguyen@nexuscorp.com,Male,28.0,FINANCE,Accountant,2014-08-21,,N,58312 USD,2,1.0,4.0,TRUE,SINGLE,1,2,11,3,6,3,2
-EMP0101,Tanvi,Tiwari,tanvi.tiwari@nexuscorp.com,M,28.0,Marketing,Marketing Specialist,2015-04-07,,N,48487,4,3.0,2.0,TRUE,Single,1,3,10,9,13,4,2
-UNKNOWN,Aditi,Wang,aditi.wang@,M,32.0,ENGINEERING,DevOps Engineer,20-08-2014,,N,"$47,778",4,1.0,3.0,NO,Married,2,2,11,3,23,2,1
-EMP0062,Michael,Clark,michael.clark@nexuscorp.com,MALE,41.0,FINANCE,Financial Analyst,2023-01-05,,No,76787,3,4.0,2.0,No,Divorced,1,1,2,2,25,2,1
-EMP0083,James,Saxena,james.saxena@nexuscorp.com,male,29.0,finance,Financial Analyst,30-01-2012,,No,"$68,753",4,4.0,1.0,YES,SINGLE,2,3,13,5,11,0,5
-EMP0117,Gaurav,Brown,gaurav.brown@nexuscorp.com,male,42.0,Research & Development,R&D Engineer,2014-04-04,,No,"50,074",3,1.0,4.0, yes ,married,1,3,11,3,16,0,0
-EMP0196,Kavya,Nair, KAVYA.NAIR@NEXUSCORP.COM ,male,33.0,Engineering,Engineering Manager,2016/04/05 13:21:25,,N,"124,989",4,3.0,2.0,YES,single,2,3,9,2,27,2,6
-EMP0233,Aarav,Rao,aarav.rao@nexuscorp.com,MALE,38.0,Research and Development,Product Researcher,2010-08-09,,No," $78,701.00 ",80%,4.0,2.0,YES,married,5,1,15,1,5,1,4
-EMP0309,Aarav,Sharma,aarav.sharma@nexuscorp.com,Female,45.0,marketing,Content Strategist,2015/04/15 07:06:52,,no," $51,102.00 ",2.0,3.0,, no ,single,5,1,10,4,16,3,5
-EMP0176,Emily,Patel,emily.patel@nexuscorp.com,F,46.0,r&d,Product Researcher,20-12-2015,,N," $83,410.00 ",60%,1.0,3.0,NO,divorced,3,1,10,9,14,7,5
-EMP0232,Sourav,Taylor,sourav.taylor@nexuscorp.com,M,33.0,IT,IT Support Specialist,"Nov 23, 2019",2023-10-29,Yes," $47,937.00 ",3,3.0,2.0,No,Single,1,0,6,4,12,2,1
-EMP0044,Sahil,Patel,sahil.patel@nexuscorp.com,Female,32.0,sales,Account Manager,02-11-2020,,No,"65,889",5,4.0,2.0,FALSE,single,4,1,5,3,25,3,0
-EMP0191,Sneha,Singh,sneha.singh@nexuscorp.com,M,43.0,MARKETING,Content Strategist,07/07/2024,06/05/2025,Yes,"$64,982",4,,2.0,1,married,2,1,1,1,13,4,0
-EMP0413,Akash,Chandra,akash.chandra@nexuscorp.com,female,36.0,ENGINEERING,DevOps Engineer,2022/06/21 12:12:40,,N," $112,101.00 ",100%,3.0,3.0,0,divorced,4,2,3,3,13,2,1
-EMP0079,Sofia,Mishra,sofia.mishra@nexuscorp.com,MALE,33.0,engineering,Software Engineer,14-05-2010,,no,"40,404",3,4.0,4.0,1,divorced,5,2,15,11,19,0,5
-EMP0395,Rohit,Taylor,rohit.taylor@nexuscorp.com,male,38.0,sales,Account Manager,"Oct 06, 2010",,no,"60,078",4,4.0,,TRUE,SINGLE,1,0,15,10,17,0,2
-EMP0135,Aisha,Nair,aisha.nair@nexuscorp.com,male,43.0,Marketing,Marketing Specialist,14-06-2021,,N,"$55,116",3,3.0,2.0,NO,Married,2,1,4,3,7,4,3
-EMP0401,Harini,Kapoor,harini.kapoor@nexuscorp.com,male,25.0,FINANCE,Accountant,10/01/2024,,no,"51,029",80%,4.0,4.0,FALSE,Married,1,2,1,0,5,6,1
-EMP0595,Neha,Srinivasan,neha.srinivasan@nexuscorp.com,FEMALE,27.0,HR,HR Generalist,11/17/2023,,No,41803 USD,5,,1.0, no ,divorced,2,0,2,1,12,1,4
-EMP0325,Vikram,Agarwal,vikram.agarwal@nexuscorp.com,M,33.0,Marketing,Brand Manager,31-01-2024,,N," $94,533.00 ",5.0,,2.0,FALSE,single,2,2,1,1,19,2,4
-EMP0050,Meera,Sharma,meera.sharma@nexuscorp.com,Male,47.0,sales,Sales Manager,20-11-2010,,NO,94967,Good,,4.0,1,single,2,0,15,8,4,1,6
-EMP0296,Yash,Garcia,yash.garcia@nexuscorp.com,F,35.0,Information Technology,Systems Administrator,03/15/2017,,no,"73,000",4.0,4.0,1.0,No,divorced,4,3,8,5,29,2,3
-EMP0214,Sofia,Varma,sofia.varma@nexuscorp.com,Female,40.0,FINANCE,Finance Manager,2017/12/06 09:40:10,,No," $116,473.00 ",3,3.0,4.0,NO,divorced,3,1,8,3,6,2,3
-EMP0611,Pooja,Patel,pooja.patel@,Male,36.0,IT,IT Support Specialist,"Nov 27, 2020",,NO,40909 USD,4,3.0,2.0,No,Single,4,1,5,3,18,1,1
-EMP0564,Sahil,Patel,sahil.patel@nexuscorp.com,Male,45.0,HR,HR Generalist,2024/06/18 20:06:03,,NO," $46,057.00 ",4,1.0,4.0, no ,SINGLE,2,2,1,0,4,2,2
-EMP0245,Deepa,Lee,deepa.lee@nexuscorp.com,female,49.0,it,Systems Administrator,"Sep 10, 2011",,no," $31,377.00 ",3,2.0,2.0,No,Single,3,1,14,7,17,1,6
-EMP0530,Aarav,Clark,aarav.clark@nexuscorp.com,Male,41.0,,Content Strategist,14-07-2017,,No,42 861,4,1.0,3.0, no ,divorced,4,0,8,2,8,2,6
-EMP0257,Chetan,Kapoor,chetan.kapoor@nexuscorp.com,female,29.0,I.T.,IT Support Specialist,2024-03-15,,N,"47,903",2,2.0,2.0,NO,Married,2,3,1,0,11,0,1
-EMP0163,Aarav,Gupta,aarav.gupta@nexuscorp.com,M,40.0,Research and Development,Product Researcher,05-10-2013,,N,74289,3,2.0,3.0,Yes,Single,5,3,12,1,3,4,2
-EMP0428,Pranav,Khan,pranav.khan@nexuscorp.com,Male,53.0,Marketing,Brand Manager,08-06-2023,,N,76653,3,4.0,2.0,NO,,5,2,2,0,13,5,4
-EMP0472,Tanvi,Dubey,tanvi.dubey@nexuscorp.com,Female,37.0,ENGINEERING,DevOps Engineer,03/05/2019,,N,58 238,4,1.0,2.0,Yes,divorced,5,1,6,6,10,2,0
-EMP0593,Uday,Iyer,uday.iyer@nexuscorp.com,male,36.0,Research and Development,R&D Engineer,04/23/2015,,NO,"$57,191",4,3.0,2.0,YES,divorced,2,1,10,4,9,3,0
-EMP0298,Shreya,Garcia,shreya.garcia@nexuscorp.com,Female,32.0,Sales,Account Manager,2023-10-28,,no,62 914,Average,,3.0,Yes,Single,2,3,2,1,16,2,4
-EMP0068,Sneha,Wilson,sneha.wilson@nexuscorp.com,Female,46.0,Finance,Finance Manager,"May 30, 2019",,N,98431,2,4.0,4.0,NO,,2,3,6,3,14,2,6
-EMP0379,Rohit,Mehta,rohit.mehta@nexuscorp.com,Male,34.0,FINANCE,Financial Analyst,2023-03-28,,NO,"52,544",2,1.0,2.0,Yes,Single,1,1,2,1,11,0,4
-EMP0342,Aarav,Srinivasan,aarav.srinivasan@nexuscorp.com,,21.0,MARKETING,Marketing Specialist,"May 28, 2011",,N," $24,617.00 ",3,3.0,4.0,No,Divorced,5,1,14,3,9,0,2
-EMP0488,Vidya,Kapoor,vidya.kapoor@nexuscorp.com,F,34.0,Sales,Account Manager,2018-01-04,,no," $70,069.00 ",2,3.0,4.0,Yes,Divorced,4,0,7,0,3,0,5
-EMP0527,Olivia,Garcia,olivia.garcia@nexuscorp.com,Female,46.0,,Account Manager,22-01-2023,,NO,78438 USD,4.0,3.0,3.0,0,Single,2,1,2,1,17,4,4
-EMP0491,Chen,Pillai,chen.pillai@nexuscorp.com,M,52.0,Engg,Engineering Manager,2024-01-31,,no,90084,Good,1.0,4.0,1,Married,5,1,1,1,12,0,2
-EMP0581,Ishaan,Sharma,ishaan.sharma@nexuscorp.com,M,29.0,it,IT Support Specialist,21-04-2013,,N,38747 USD,4,2.0,4.0,TRUE,Single,5,3,12,8,5,2,5
-EMP0433,Hiro,Menon,hiro.menon@nexuscorp.com,female,26.0,Mktg,Content Strategist,"Aug 09, 2017",,N,53 367,2.0,3.0,1.0,1,married,5,0,8,4,16,2,0
-EMP0389,Emily,Smith,emily.smith@nexuscorp.com,FEMALE,38.0,r&d,Product Researcher,16-01-2019,2020-01-10,Yes,37245,80%,4.0,2.0, no ,Divorced,4,3,6,5,11,2,5
-EMP0075,Pooja,Wang,pooja.wang@nexuscorp.com,F,24.0,SALES,Sales Manager,23-09-2013,,no,"99,959",5,1.0,1.0,0,married,3,1,12,10,7,0,6
-EMP0385,Nikhil,Menon,nikhil.menon@nexuscorp.com,female,34.0,ENGINEERING,Software Engineer,03/06/2014,,no,77054 USD,2,2.0,,TRUE,single,5,2,11,8,22,1,4
-EMP0203,Daniel,Malhotra,daniel.malhotra@nexuscorp.com,FEMALE,40.0,Information Technology,Systems Administrator,2014-10-25,,NO,51315 USD,3,4.0,3.0,1,Divorced,4,3,11,7,4,1,1
-EMP0242,Varun,Wilson,varun.wilson@nexuscorp.com,male,33.0,Research & Development,Product Researcher,2022/12/27 17:22:04,,no,75373 USD,60%,1.0,,TRUE,Married,3,0,3,1,7,3,2
-EMP0036,Yash,Sinha,yash.sinha@nexuscorp.com,Male,41.0,Research & Development,Product Researcher,09/19/2024,,N,64513,3,4.0,1.0,YES,single,3,1,1,1,8,3,0
-EMP0356,Sneha,Wilson,sneha.wilsonnexuscorp.com,M,42.0,Engg,Engineering Manager,13-04-2012,,NO,"$151,127",3,1.0,3.0,YES,SINGLE,4,3,13,9,10,2,2
-EMP0440,Wei,Kumar,wei.kumar@nexuscorp.com,Male,40.0,finance,Finance Manager,"Dec 25, 2011",,N,99 625,4,1.0,4.0,0,married,2,3,14,11,11,7,1
-EMP0607,Sneha,Kulkarni,sneha.kulkarni@nexuscorp.com,Female,36.0,r&d,Research Scientist,2019/06/29 07:07:28,,no,79614,3,1.0,4.0,No,Married,5,1,6,5,6,3,0
-EMP0345,Nikhil,Dubey,nikhil.dubey@nexuscorp.com,Male,27.0,Information Technology,Systems Administrator,2021/04/26 10:37:17,,N,62695,2,4.0,2.0,FALSE,SINGLE,4,1,4,3,19,0,4
-EMP0439,Zara,Malhotra,zara.malhotra@nexuscorp.com,MALE,27.0,marketing,Marketing Specialist,07-08-2014,"Jun 17, 2021",yes,32424,3,2.0,3.0,No,Married,1,0,11,8,1,5,3
-EMP0384,Akash,Rao,akash.rao@nexuscorp.com,female,37.0,,HR Manager,16-02-2013,,N," $96,097.00 ",Average,4.0,4.0, no ,married,3,0,12,10,16,2,6
-EMP0494,Sourav,Wang,sourav.wang@nexuscorp.com,M,44.0,,IT Support Specialist,02/05/2015,,no,,2,4.0,4.0,YES,Divorced,3,2,10,6,20,4,4
-EMP0484,Chetan,Kapoor, CHETAN.KAPOOR@NEXUSCORP.COM ,Female,33.0,,Brand Manager,2017-10-01,2020-05-25,Yes,92 106,3,3.0,4.0,Yes,single,3,2,8,4,5,3,4
-EMP0532,Vivek,Verma,vivek.verma@nexuscorp.com,male,46.0,ENGINEERING,Software Engineer,"Jun 07, 2019",,NO,,3,1.0,2.0,TRUE,SINGLE,2,3,6,0,16,0,4
-EMP0134,Kiran,Johnson,kiran.johnson@nexuscorp.com,F,47.0,MARKETING,Marketing Specialist,04/16/2024,,NO,40800 USD,5,4.0,1.0,TRUE,single,3,0,1,1,1,3,5
-EMP0251,Pranav,Srinivasan,pranav.srinivasan@nexuscorp.com,FEMALE,37.0,it,IT Support Specialist,2023/01/11 13:42:54,,N," $50,915.00 ",4,3.0,1.0,NO,married,2,3,2,1,6,2,5
-EMP0077,Bhavna,Taylor,bhavna.taylor@nexuscorp.com,female,50.0,I.T.,Systems Administrator,2012/05/23 21:07:33,,N,66083,3,3.0,4.0,Yes,,1,2,13,3,6,2,2
-EMP0162,Emily,Brown,emily.brown@nexuscorp.com,male,34.0,HR,Recruiter,07/01/2015,,No,37135,80%,3.0,4.0,FALSE,Married,1,3,10,2,24,2,3
-EMP0239,Sahil,Yadav,sahil.yadav@nexuscorp.com,M,39.0,human resources,HR Manager,2010/09/08 15:10:11,,NO," $88,642.00 ",3,3.0,4.0,NO,SINGLE,1,3,15,12,5,0,0
-EMP0166,Vivek,Taylor,vivek.taylor@nexuscorp.com,Male,21.0,Engineering,Software Engineer,2012/01/19 14:58:20,,NO," $66,830.00 ",3,1.0,4.0,0,married,5,0,13,2,16,0,5
-EMP0182,Harini,Gandhi,harini.gandhi@,female,29.0,Information Technology,IT Support Specialist,12/14/2024,,no,"$36,385",2.0,3.0,4.0,TRUE,SINGLE,1,0,1,1,18,2,0
-EMP0146,Siddharth,Srinivasan,siddharth.srinivasan@nexuscorp.com,Male,57.0,finance,Financial Analyst,2021/05/11 19:05:00,,no,"76,354",3,1.0,3.0, yes ,Married,3,0,4,3,15,2,2
-EMP0405,Deepa,Shah,deepa.shah@nexuscorp.com,Female,32.0,it,Systems Administrator,14-04-2013,,No," $52,056.00 ",40%,1.0,3.0,No,single,1,0,12,0,26,0,1
-EMP0237,Ananya,Clark,ananya.clark@nexuscorp.com,male,32.0,Research & Development,Research Scientist,11/18/2013,,no,78 532,60%,2.0,2.0,Yes,Married,5,0,12,4,1,3,2
-EMP0114,Kabir,Wang,kabir.wang@nexuscorp.com,Male,32.0,human resources,Recruiter,2018-02-01,,N," $44,398.00 ",3,4.0,3.0, yes ,SINGLE,3,3,7,4,21,0,3
-EMP0445,Yash,Varma,yash.varma@nexuscorp.com,male,41.0,Research & Development,Research Scientist,2021/01/27 02:28:01,,NO,103 398,2,1.0,3.0,1,divorced,2,3,4,4,12,2,2
-EMP0397,Olivia,Patel,olivia.patelnexuscorp.com,,34.0,I.T.,IT Support Specialist,"Mar 10, 2025",11/17/2025,Yes,,Average,4.0,3.0,No,Married,2,3,0,0,5,2,5
-EMP0600,Gaurav,Nanda,gaurav.nanda@nexuscorp.com,Male,37.0,FINANCE,Financial Analyst,2012-02-13,,No,75 514,3,1.0,2.0,0,Divorced,3,2,13,9,10,0,5
-EMP0047,Rohan,Iyer,rohan.iyer@nexuscorp.com,male,33.0,SALES,Sales Manager,"Dec 04, 2013",,No,"83,440",3,3.0,2.0,TRUE,Married,5,1,12,11,14,4,1
-EMP0315,Sourav,Srinivasan,sourav.srinivasan@nexuscorp.com,female,39.0,Human Resources,HR Generalist,2021-08-14,,NO,"$43,851",4,2.0,1.0, yes ,divorced,5,3,4,4,17,4,6
-EMP0046,Sourav,Tiwari,sourav.tiwari@nexuscorp.com,Female,21.0,engineering,Software Engineer,2013-08-17,,NO," $78,510.00 ",3,2.0,4.0,TRUE,single,5,0,12,5,4,1,6
-EMP0004,Pranav,Tiwari,pranav.tiwari@nexuscorp.com,F,21.0,Finance,Accountant,2017/04/19 22:24:08,2018/05/24 22:24:08,no," $51,464.00 ",4,1.0,3.0,YES,Single,4,1,8,3,9,1,1
-EMP0287,Maria,Wilson,maria.wilson@nexuscorp.com,MALE,36.0,IT,Systems Administrator,"Dec 05, 2021",,No,"64,245",4,3.0,,NO,SINGLE,2,2,4,4,6,3,6
-EMP0088,Akash,Menon,akash.menon@nexuscorp.com,M,34.0,FINANCE,Finance Manager,2023/06/06 03:20:42,,N,108372,2,3.0,3.0,TRUE,Single,3,3,2,2,28,1,2
-EMP0216,Vidya,Agarwal,vidya.agarwal@nexuscorp.com,Male,43.0, Human Resources ,HR Manager,"Dec 12, 2011",,no,"84,434",3,1.0,3.0, yes ,Single,5,3,14,9,11,1,3
-EMP0486,Sanya,Wilson,sanya.wilson@nexuscorp.com,female,,Finance,Financial Analyst,05-08-2010,,NO,62296,80%,4.0,, yes ,single,1,0,15,14,13,1,6
-EMP0283,Daniel,Desai,daniel.desainexuscorp.com,M,32.0,MARKETING,Brand Manager,2016-09-25,,No,113093,4,1.0,2.0,YES,SINGLE,2,1,9,7,16,2,5
-EMP0573,Yash,Bansal,yash.bansal@nexuscorp.com,Female,23.0,marketing,Brand Manager,2012/08/21 10:11:47,,no,,2,2.0,3.0, no ,Married,3,1,13,6,9,4,2
-EMP0253,Isha,Iyer,isha.iyer@nexuscorp.com,female,45.0,Marketing,Brand Manager,2022/07/20 17:28:05,06/10/2025,yes,114230,4,4.0,2.0,YES,single,3,2,3,2,24,3,6
-EMP0403,Shreya,Lee, SHREYA.LEE@NEXUSCORP.COM ,female,41.0,Marketing,Marketing Specialist,01/14/2022,,No,"33,376",3,1.0,2.0,TRUE,SINGLE,4,3,3,3,12,5,2
-EMP0326,Maria,Smith,maria.smith@nexuscorp.com,M,28.0,it,IT Support Specialist,2023-12-07,2025/11/21 06:13:26,Yes,34550 USD,Good,,4.0,YES,Single,1,0,2,2,16,2,4
-EMP0585,Chen,Sharma,chen.sharma@nexuscorp.com,F,26.0,Sales,Account Manager,2011/09/26 14:07:40,,No,56146,3,4.0,2.0, no ,single,3,3,14,2,10,2,6
-EMP0380,Aarav,Smith,aarav.smith@nexuscorp.com,Male,35.0,marketing,Brand Manager,"Feb 25, 2020",2020/06/23 03:10:43,YES,68 253,3,3.0,1.0,YES,married,5,3,5,5,6,1,4
-EMP0065,Naveen,Tiwari,naveen.tiwari@nexuscorp.com,Male,44.0,R&D,Product Researcher,2022-05-29,,N,47 223,3,3.0,4.0, yes ,Married,2,1,3,3,22,3,3
-EMP0450,James,Gupta,james.gupta@nexuscorp.com,Male,44.0,HR,HR Manager,"Aug 28, 2017","Jan 24, 2018",YES,112 366,4.0,4.0,3.0, no ,married,5,2,8,8,9,3,1
-EMP0314,Isha,Dubey,isha.dubey@nexuscorp.com,Female,34.0,Mktg,Marketing Specialist,2020-03-15,,No,51791,,1.0,1.0,1,Married,1,0,5,4,8,0,5
-EMP0577,Varun,Mehta,varun.mehta@nexuscorp.com,male,32.0,,HR Generalist,2023-12-23,2025/05/30 08:14:09,Yes,52 675,4.0,2.0,3.0,NO,SINGLE,3,1,2,0,13,2,3
-EMP0583,Emily,Wilson, EMILY.WILSON@NEXUSCORP.COM ,Female,31.0,Finance ,Finance Manager,2016-04-29,,NO,111331,3,4.0,4.0,0,divorced,2,3,9,3,20,2,3
-EMP0142,Akash,Joshi,akash.joshi@nexuscorp.com,Male,27.0,marketing,Marketing Specialist,06/26/2016,01/08/2017,YES,34 011,3,4.0,3.0,No,Married,2,1,9,9,16,2,6
-EMP0132,Rakesh,Bansal,rakesh.bansal@nexuscorp.com,FEMALE,53.0,SALES,Account Manager,03/26/2012,,NO,,Below Average,2.0,4.0,FALSE,SINGLE,5,3,13,2,1,2,2
-EMP0123,Bhavna,Iyer,bhavna.iyer@nexuscorp.com,MALE,21.0,Marketing,Content Strategist,2011-01-24,,No,52 399,3,1.0,4.0,FALSE,divorced,5,2,14,6,1,4,2
-EMP0034,Kiran,Clark,kiran.clark@nexuscorp.com,Male,34.0,R&D,Product Researcher,07-11-2011,,NO,"53,988",2.0,3.0,1.0,TRUE,SINGLE,2,1,14,1,24,1,6
-EMP0275,Olivia,Clark,olivia.clark@nexuscorp.com,male,31.0,MARKETING,Marketing Specialist,14-09-2019,,N,45201,4,2.0,4.0,NO,SINGLE,2,3,6,1,24,2,2
-EMP0282,Arjun,Chandra,arjun.chandra@nexuscorp.com,female,42.0,Finance ,Financial Analyst,2014-09-15,,no,,40%,4.0,1.0,0,married,3,2,11,6,12,1,1
-EMP0487,Akash,Agarwal,akash.agarwal@nexuscorp.com,female,39.0,finance,Finance Manager,2024/06/29 11:10:21,,no,"$105,012",3,2.0,2.0,NO,,4,1,1,0,19,4,0
-EMP0452,Siddharth,Agarwal,siddharth.agarwal@nexuscorp.com,FEMALE,21.0,R&D,Research Scientist,30-04-2017,,No,61 979,4.0,2.0,2.0,1,Married,1,1,8,3,7,5,4
-EMP0503,Sahil,Jain,sahil.jain@nexuscorp.com,male,47.0,Sales,Sales Executive,15-02-2021,,N,44869,3,1.0,4.0, yes ,,1,2,4,2,8,2,1
-EMP0615,Divya,Malhotra,divya.malhotra@nexuscorp.com,male,21.0, Sales ,Account Manager,2011/05/10 12:38:43,2021/11/23 09:34:03,Y,"$102,899",5,3.0,4.0,TRUE,,3,3,14,6,1,3,6
-EMP0086,Daniel,Clark,daniel.clark@nexuscorp.com,MALE,46.0,MARKETING,Brand Manager,2021/12/30 17:59:11,,No,"$86,169",2,3.0,2.0,1,Divorced,4,1,4,0,17,4,6
-EMP0598,Ritu,Martin,ritu.martin@nexuscorp.com,Female,36.0,Finance,Accountant,08/13/2015,,NO,45134,3,2.0,4.0,0,married,2,2,10,10,13,1,1
-EMP0425,Rohan,Agarwal,rohan.agarwal@nexuscorp.com,M,41.0,human resources,HR Generalist,"Oct 09, 2010",09-07-2017,yes," $42,840.00 ",3,4.0,1.0,Yes,single,5,2,15,15,7,2,1
-EMP0247,Rakesh,Mehta,rakesh.mehta@nexuscorp.com,Female,31.0,FINANCE,Finance Manager,2018/03/15 01:02:10,,NO,"97,691",,4.0,,Yes,married,4,2,7,3,1,2,1
-EMP0323,Emily,Kapoor,emily.kapoor@nexuscorp.com,FEMALE,25.0,Sales,Sales Executive,2012-05-16,,N,"$45,536",60%,1.0,2.0,Yes,single,1,1,13,10,22,3,0
-EMP0307,Rohan,Martin,rohan.martin@nexuscorp.com,M,32.0,engineering,Software Engineer,01/03/2010,,no," $72,025.00 ",2,4.0,1.0,YES,married,2,1,15,4,10,1,0
-EMP0344,Arjun,Dubey,arjun.dubey@nexuscorp.com,M,31.0,r&d,Research Scientist,"Sep 18, 2014",,NO,77874,Average,2.0,3.0,1,single,3,2,11,5,24,2,4
-EMP0118,Divya,Mishra,divya.mishra@nexuscorp.com,Male,38.0,Research & Development,Research Scientist,2022/10/23 15:33:23,,NO,90 554,Good,4.0,2.0,NO,Single,3,2,3,2,1,1,3
-EMP0111,Aisha,Agarwal,aisha.agarwal@nexuscorp.com,M,37.0,SALES,Sales Manager,01/03/2014,,no,80 520,Average,2.0,4.0, yes ,Single,2,0,11,1,14,3,4
-EMP0103,Aditi,Sinha,aditi.sinha@nexuscorp.com,F,29.0,engineering,DevOps Engineer,2023-03-28,2024/06/30 00:28:26,Yes,94189,4,2.0,1.0,No,divorced,5,2,2,1,12,5,2
-EMP0565,Sneha,Nanda,sneha.nanda@,female,49.0,Marketing,Brand Manager,2016-06-06,16-09-2017,yes,"$129,219",Good,1.0,4.0,FALSE,Divorced,2,1,9,2,15,1,4
-EMP0516,Aarav,Rao,aarav.rao@nexuscorp.com,M,32.0,HR,HR Generalist,23-03-2018,,no,"37,683",3,3.0,2.0,YES,single,4,1,7,5,14,4,6
-EMP0244,Sofia,Clark,sofia.clark@nexuscorp.com,Female,25.0,,Marketing Specialist,2020/04/05 11:06:39,,N,32 892,80%,,3.0,0,SINGLE,2,1,5,4,1,4,4
-EMP0382,Aisha,Mehta,aisha.mehta@nexuscorp.com,Male,47.0,HR,Recruiter,2012/10/28 21:10:03,,no,"32,939",2,3.0,2.0, no ,SINGLE,1,2,13,2,6,0,0
-EMP0238,Akash,Saxena,akash.saxena@nexuscorp.com,MALE,21.0,Research and Development,Product Researcher,2016/02/14 23:43:51,21-09-2024,Yes,55159 USD,80%,,2.0,1,Single,1,1,9,9,4,3,6
-EMP0217,Siddharth,Tiwari, SIDDHARTH.TIWARI@NEXUSCORP.COM ,M,30.0,,Sales Manager,2023/10/19 03:10:20,2025-01-30,YES,"128,347",3,1.0,4.0, yes ,Single,5,0,2,1,16,0,6
-EMP0197,Varun,Bansal, VARUN.BANSAL@NEXUSCORP.COM ,F,36.0,Finance ,Financial Analyst,2017/09/14 00:51:55,,no,63900,5,,1.0,TRUE,married,2,0,8,7,16,2,1
-EMP0158,Vidya,Reddy,vidya.reddy@nexuscorp.com,M,57.0,Information Technology,IT Support Specialist,2018-09-19,,no,"$42,031",4,1.0,3.0,Yes,divorced,1,1,7,2,6,5,6
-EMP0471,Sofia,Clark,sofia.clark@nexuscorp.com,MALE,32.0,HR,HR Generalist,08/11/2018,,NO,"$46,688",3,1.0,3.0,YES,single,1,3,7,4,3,2,1
-EMP0017,Naveen,Yadav,naveen.yadav@nexuscorp.com,female,35.0,r&d,Research Scientist,2012/11/01 02:53:29,,NO,104890,4,,4.0,1,Single,3,3,13,2,15,5,2
-EMP0266,Hiro,Shetty,hiro.shetty@nexuscorp.com,Male,26.0,HR,Recruiter,2024-11-02,,N,39988,3,2.0,3.0,YES,SINGLE,2,0,1,1,15,3,2
-EMP0375,Rohan,Bansal,rohan.bansal@nexuscorp.com,FEMALE,38.0,engineering,Software Engineer,2015/07/05 04:12:02,,no,80 704,3,2.0,1.0, yes ,married,4,1,10,5,8,1,2
-EMP0092,Hiro,Kapoor,hiro.kapoor@nexuscorp.com,female,59.0,R&D,Research Scientist,31-10-2016,,NO,80241 USD,3,1.0,,TRUE,SINGLE,5,1,9,7,23,4,6
-EMP0116,Varun,Shetty,varun.shetty@nexuscorp.com,M,44.0,FINANCE,Financial Analyst,"May 26, 2019",2021/06/27 08:46:10,Y," $46,488.00 ",3.0,4.0,1.0,NO,Single,5,2,6,2,4,3,0
-EMP0423,Chetan,Mehta,chetan.mehta@nexuscorp.com,female,26.0,I.T.,IT Support Specialist,"Mar 12, 2019",12/17/2019,yes,36938 USD,,3.0,1.0, yes ,Divorced,2,3,6,3,10,6,4
-EMP0113,Maria,Rao,maria.rao@nexuscorp.com,M,32.0, Sales ,Account Manager,18-07-2024,,NO,79 148,3,2.0,2.0,YES,married,2,2,1,0,13,1,1
-EMP0264,Naveen,Kulkarni,naveen.kulkarni@nexuscorp.com,M,45.0,SALES,Sales Executive,2023/10/29 01:47:00,,No,70694 USD,Average,4.0,3.0,No,Married,5,2,2,1,23,4,5
-EMP0160,Deepa,Martin,deepa.martin@nexuscorp.com,Female,35.0,Sales,Finance Manager,08/26/2015,,No,,4,4.0,2.0,Yes,single,5,0,10,7,13,0,6
-EMP0067,Rahul,Pillai,rahul.pillai@nexuscorp.com,M,38.0,Sales,Sales Executive,2024-07-04,,no,74 834,4,2.0,1.0,YES,single,2,2,1,1,9,5,1
-EMP0488,Vidya,Kapoor,vidya.kapoor@nexuscorp.com,F,34.0,Sales,Account Manager,2018-01-04,,no," $70,069.00 ",2,3.0,4.0,Yes,Divorced,4,0,7,0,3,0,5
-EMP0432,Hiro,Kapoor,hiro.kapoor@nexuscorp.com,MALE,26.0,Sales,Sales Manager,07-03-2013,,NO,,4.0,2.0,2.0,YES,SINGLE,3,0,12,3,16,3,4
-EMP0526,Ishaan,Clark, ISHAAN.CLARK@NEXUSCORP.COM ,Male,40.0,Sales,Sales Manager,"Jan 28, 2018",,N," $81,212.00 ",3,4.0,3.0,FALSE,Single,2,3,7,1,2,3,5
-EMP0517,Rohit,Tiwari,rohit.tiwari@nexuscorp.com,M,39.0,I.T.,IT Support Specialist,2017/07/09 06:42:10,,NO,39 227,60%,4.0,3.0, no ,single,3,0,8,0,2,4,5
-EMP0348,Yash,Clark,yash.clark@nexuscorp.com,M,45.0,marketing,Marketing Specialist,03/18/2021,,No,47 180,2,3.0,4.0,FALSE,married,2,0,4,2,11,2,6
-EMP0094,Isha,Patel,isha.patel@nexuscorp.com,FEMALE,36.0,marketing,Content Strategist,10/01/2017,,NO,33721 USD,2,3.0,2.0, no ,married,2,1,8,4,13,7,2
-EMP0481,Divya,Nguyen, DIVYA.NGUYEN@NEXUSCORP.COM ,MALE,42.0,marketing,Marketing Specialist,2023-11-17,,N," $41,440.00 ",3,4.0,1.0,1,Divorced,2,0,2,0,5,2,3
-EMP0558,Lakshmi,Shetty,lakshmi.shetty@nexuscorp.com,female,21.0,Research and Development,Research Scientist,2020/01/14 11:07:49,2021/09/03 23:25:36,Yes,"$92,523",5,1.0,,1,divorced,4,0,5,2,10,1,0
-EMP0255,Arjun,Nanda,arjun.nanda@nexuscorp.com,female,32.0,Engg,DevOps Engineer,02/23/2022,,no," $82,732.00 ",4,1.0,4.0,FALSE,single,5,1,3,1,18,6,5
-EMP0535,Pooja,Kumar,pooja.kumar@nexuscorp.com,MALE,33.0,finance,Finance Manager,07/16/2010,,no," $136,396.00 ",3,1.0,3.0,NO,married,2,3,15,11,14,1,2
-EMP0575,Yash,Chandra,yash.chandra@nexuscorp.com,M,21.0,Sales,HR Manager,"Dec 03, 2010",03/21/2014,Yes,10273200,4,,3.0, yes ,SINGLE,5,3,15,12,8,3,5
-EMP0418,Ritu,Malhotra,ritu.malhotra@nexuscorp.com,male,33.0,FINANCE,Financial Analyst,2010/05/12 01:31:20,19-11-2018,yes,62929 USD,3,4.0,3.0,NO,SINGLE,1,2,15,6,4,1,3
-EMP0329,Meera,Gandhi,meera.gandhi@nexuscorp.com,F,27.0,sales,Account Manager,2019/04/07 17:18:00,,No," $57,936.00 ",3,2.0,3.0, no ,married,4,3,6,1,17,3,6
-EMP0185,Shreya,Singh,shreya.singh@nexuscorp.com,Male,42.0,Research & Development,R&D Engineer,29-11-2015,,N," $94,819.00 ",80%,1.0,4.0,Yes,Married,5,1,10,0,6,0,3
-EMP0501,Sofia,Sinha,sofia.sinha@nexuscorp.com,MALE,43.0,Finance ,Finance Manager,2018/02/06 11:25:38,07-11-2019,Yes,"76,623",2,2.0,3.0,Yes,divorced,4,1,7,5,15,1,2
-EMP0541,Deepa,Khan,deepa.khan@nexuscorp.com,male,46.0,it,IT Support Specialist,24-06-2022,,no,36889 USD,Average,4.0,4.0,NO,Married,3,2,3,2,15,4,1
-EMP0500,Zara,Rao,zara.rao@nexuscorp.com,female,44.0, Human Resources ,Recruiter,2020-07-30,,N," $45,299.00 ",2,,3.0,NO,SINGLE,2,0,5,3,10,2,0
-EMP0454,Kabir,Singh,kabir.singh@nexuscorp.com,female,32.0,I.T.,Systems Administrator,"Jun 15, 2021",,NO,59 228,60%,2.0,1.0,TRUE,Divorced,2,3,4,4,24,3,4
-EMP0473,Arjun,Smith,arjun.smith@nexuscorp.com,FEMALE,29.0,r&d,R&D Engineer,02/28/2021,,no," $94,119.00 ",2,3.0,4.0,TRUE,married,5,2,4,0,1,3,2
-EMP0306,Sneha,Mishra,sneha.mishra@nexuscorp.com,FEMALE,28.0, Sales ,Account Manager,25-07-2021,,No,85 644,3,1.0,4.0,1,Single,5,0,4,2,11,2,6
-EMP0451,Michael,Patel,michael.patel@nexuscorp.com,M,,engineering,Software Engineer,2013-02-10,,NO,61952,60%,3.0,3.0,NO,married,1,1,12,7,14,3,2
-EMP0529,Ananya,Khan,ananya.khan@nexuscorp.com,Female,21.0,Marketing,Marketing Specialist,08/08/2016,,No,"$44,400",4,4.0,3.0,TRUE,SINGLE,1,1,9,1,6,3,2
-EMP0234,Daniel,Smith,daniel.smith@nexuscorp.com,female,49.0,Research & Development,Product Researcher,2017-01-17,,No,75826 USD,4,4.0,2.0,0,SINGLE,2,3,8,0,9,1,6
-EMP0277,Priya,Tiwari,priya.tiwari@nexuscorp.com,Male,41.0, Sales ,Sales Manager,14-05-2014,,N,115104,40%,2.0,4.0,Yes,SINGLE,5,2,11,0,17,4,5
-EMP0070,Rahul,Wang,rahul.wang@nexuscorp.com,F,29.0,finance,Accountant,2010/08/17 14:51:41,,No,"$49,017",Average,2.0,4.0,0,Married,4,3,15,14,14,2,0
-EMP0317,Maria,Rao,maria.rao@nexuscorp.com,MALE,21.0,,Financial Analyst,2019/04/21 05:55:45,,N," $89,373.00 ",4,3.0,3.0,NO,single,2,0,6,3,3,2,3
-EMP0569,Ananya,Johnson, ANANYA.JOHNSON@NEXUSCORP.COM ,M,39.0,human resources,HR Generalist,08/09/2018,,NO," $45,531.00 ",4,4.0,4.0,0,SINGLE,2,3,7,5,27,0,3
-EMP0489,Akash,Shah,akash.shah@nexuscorp.com,male,32.0,Finance,Financial Analyst,2010-11-18,,NO,,4,3.0,,Yes,SINGLE,1,0,15,10,12,2,3
-EMP0208,Isha,Reddy,isha.reddy@nexuscorp.com,Male,43.0,Engg,DevOps Engineer,23-04-2017,,no,"86,441",4,2.0,1.0, yes ,SINGLE,1,2,8,1,7,3,3
-EMP0444,Chetan,Bansal,chetan.bansal@nexuscorp.com,M,41.0,SALES,Account Manager,09/28/2017,2020/01/21 17:37:55,Yes,72787,4,3.0,2.0,No,Married,4,0,8,4,11,1,4
-EMP0538,Vikram,Joshi,vikram.joshi@nexuscorp.com,M,50.0,engineering,Software Engineer,2022/02/08 06:04:09,,no," $100,583.00 ",Average,3.0,1.0,YES,Single,1,0,3,1,7,4,0
-EMP0267,Yash,Patel,yash.patel@nexuscorp.com,F,34.0,sales,Account Manager,04/30/2015,,No,57 393,3,2.0,2.0,0,Single,2,3,10,0,17,3,4
-EMP0498,Ananya,Dubey,ananya.dubey@nexuscorp.com,male,39.0,it,IT Support Specialist,12/14/2011,2016/05/02 22:46:05,yes,47467,4.0,4.0,4.0,No,Divorced,5,2,14,7,6,2,5
-EMP0031,Ritu,Yadav,ritu.yadav@nexuscorp.com,F,150.0,it,Systems Administrator,10/26/2016,,NO,"$77,400",2,1.0,2.0,TRUE,married,5,2,9,7,1,0,3
-EMP0150,Harini,Srinivasan,harini.srinivasan@nexuscorp.com,MALE,45.0,Human Resources,Recruiter,2011/12/27 09:10:35,,N," $31,366.00 ",4,3.0,3.0,No,married,2,2,14,9,11,2,5
-EMP0230,Gaurav,Malhotra,gaurav.malhotra@nexuscorp.com,MALE,51.0,IT,Systems Administrator,2022-12-01,2024/07/04 16:13:26,YES,65536 USD,Good,4.0,4.0,NO,Single,4,3,3,1,14,5,6
-EMP0270,Sahil,Patel,sahil.patel@nexuscorp.com,female,23.0,r&d,R&D Engineer,02/03/2010,,No,64832,80%,2.0,2.0, yes ,SINGLE,2,1,15,11,16,2,4
-EMP0038,Rahul,Lee,rahul.lee@nexuscorp.com,Female,45.0,Engineering,DevOps Engineer,01/13/2014,,No,64293,Average,2.0,1.0, no ,Married,4,1,11,5,17,0,3
-EMP0463,Hiro,Smith,hiro.smith@nexuscorp.com,Male,21.0,Engineering,Engineering Manager,09/18/2024,,No,"137,779",1.0,1.0,1.0,0,SINGLE,4,3,1,0,7,1,6
-EMP0125,Aarav,Yadav,aarav.yadav@nexuscorp.com,FEMALE,47.0,Mktg,Marketing Specialist,10/27/2022,,N," $42,538.00 ",,4.0,4.0,YES,Divorced,1,2,3,0,10,1,5
-EMP0081,Daniel,Agarwal,daniel.agarwalnexuscorp.com,MALE,29.0,,Accountant,18-06-2021,,N,"$48,687",3,1.0,4.0,1,divorced,1,1,4,1,3,1,4
-EMP0376,Vikram,Smith,vikram.smith@nexuscorp.com,F,36.0,r&d,Research Scientist,2018-05-29,2023/06/27 15:53:06,yes,84 758,2,3.0,1.0,1,Single,2,1,7,0,10,6,2
-EMP0119,Maria,Chandra,maria.chandra@nexuscorp.com,female,21.0,Engg,DevOps Engineer,"Apr 15, 2017",,NO,"$80,187",5,3.0,1.0,Yes,,3,3,8,2,13,1,6
-EMP0603,Varun,Iyer,varun.iyer@nexuscorp.com,FEMALE,41.0,sales,Account Manager,2011/02/18 02:56:01,,no,102164 USD,3,2.0,2.0,1,SINGLE,2,1,14,12,13,1,0
-EMP0069,Akash,Shetty,akash.shetty@nexuscorp.com,M,38.0,engineering,Software Engineer,2024-06-07,23-11-2024,yes,90685,2,1.0,1.0,NO,SINGLE,3,3,1,1,13,2,4
-EMP0424,Zara,Bansal,zara.bansal@nexuscorp.com,Female,59.0, Human Resources ,HR Generalist,2014/05/21 14:33:07,,no,54160,3,4.0,4.0, yes ,married,1,0,11,9,16,5,2
-EMP0499,Meera,Rao,meera.rao@,Male,45.0,Sales,Sales Executive,03/02/2021,,NO," $50,303.00 ",4,2.0,1.0,No,single,2,1,4,3,3,1,3
-EMP0560,Isha,Chandra,isha.chandra@nexuscorp.com,female,44.0,Research and Development,Research Scientist,2025/05/26 13:27:09,,No,110386 USD,Good,4.0,2.0,TRUE,single,1,3,0,0,1,1,5
-EMP0066,Yash,Sharma,yash.sharma@nexuscorp.com,Male,35.0,IT,IT Support Specialist,09/15/2021,,N,47005,4,1.0,3.0, yes ,Married,5,0,4,0,22,3,4
-EMP0033,Vivek,Nair, VIVEK.NAIR@NEXUSCORP.COM ,female,47.0,finance,Accountant,17-11-2023,,N,28284 USD,5,4.0,4.0, yes ,married,5,1,2,2,1,1,3
-EMP0396,Pooja,Dubey,pooja.dubey@nexuscorp.com,M,36.0,Finance ,Accountant,2022/02/26 16:19:40,,No,39537,3,3.0,4.0,TRUE,SINGLE,2,1,3,3,19,4,2
-EMP0082,Sanya,Mishra,sanya.mishra@nexuscorp.com,M,25.0,Finance,Finance Manager,2022-12-09,2024-10-04,Yes,"63,151",4,3.0,1.0,TRUE,divorced,2,3,3,0,15,0,3
-EMP0391,Maria,Nguyen,maria.nguyen@nexuscorp.com,Female,32.0,sales,Sales Executive,2015/11/18 21:06:47,,N,"49,803",2,3.0,2.0,NO,Divorced,1,0,10,1,17,3,5
-EMP0241,Aisha,Wang,aisha.wang@nexuscorp.com,Female,34.0,Finance ,Finance Manager,23-04-2021,,no,110 539,4.0,3.0,1.0,1,Divorced,4,3,4,1,14,1,3
-EMP0520,Farhan,Tiwari,farhan.tiwari@nexuscorp.com,MALE,31.0, Human Resources ,HR Generalist,12/08/2018,,N," $47,690.00 ",2,2.0,3.0, no ,single,4,1,7,6,3,0,2
-EMP0383,Sneha,Shetty,sneha.shetty@nexuscorp.com,FEMALE,36.0,r&d,R&D Engineer,"Oct 21, 2011",,NO," $60,072.00 ",4,2.0,2.0,YES,SINGLE,1,0,14,0,14,3,3
-EMP0419,Chen,Martin,chen.martin@nexuscorp.com,F,35.0,sales,Account Manager,15-06-2018,2021-01-31,yes,64814 USD,3,2.0,1.0,NO,married,5,1,7,3,11,4,4
-EMP0411,Nikhil,Tiwari,nikhil.tiwari@nexuscorp.com,FEMALE,37.0,Research & Development,Research Scientist,06/23/2014,,no,102667,4,4.0,4.0,No,Married,4,0,11,11,6,4,1
-EMP0358,Vidya,Gupta,vidya.gupta@nexuscorp.com,Female,37.0,R&D,Research Scientist,"Jun 16, 2015",,No," $80,584.00 ",5,3.0,1.0,NO,divorced,5,3,10,10,15,4,4
-EMP0207,Deepa,Reddy,deepa.reddy@nexuscorp.com,Male,34.0,Sales,Account Manager,2017-11-22,,N,51 812,3,1.0,,TRUE,SINGLE,4,1,8,3,8,0,0
-EMP0398,Siddharth,Chandra,siddharth.chandra@nexuscorp.com,female,43.0,r&d,Research Scientist,"Dec 25, 2021",,no," $67,104.00 ",60%,1.0,3.0, yes ,divorced,2,0,4,4,13,3,4
- EMP0218 ,Aditi,Gandhi,aditi.gandhi@nexuscorp.com,male,28.0,FINANCE,Accountant,2018/10/23 09:45:34,,NO,"43,231",4,2.0,4.0,NO,married,4,2,7,5,15,1,4
-EMP0172,Zara,Verma,zara.verma@nexuscorp.com,M,,sales,Sales Manager,05/23/2014,,no,91026,4,4.0,2.0,NO,Married,1,1,11,8,5,6,3
-EMP0008,Aditi,Iyer,aditi.iyernexuscorp.com,M,27.0,Mktg,Brand Manager,2017-03-28,2024/02/17 20:48:44,Y,122347,5,2.0,4.0,NO,Single,1,2,8,4,1,1,3
-EMP0568,Aisha,Patel,aisha.patel@nexuscorp.com,Female,33.0,it,Systems Administrator,07/01/2023,,N,45111,3,2.0,4.0,No,Single,5,3,2,1,9,1,6
-EMP0157,Sneha,Iyer,sneha.iyer@nexuscorp.com,FEMALE,31.0,Human Resources,HR Generalist,27-07-2022,,No," $48,930.00 ",80%,2.0,4.0,Yes,Married,2,3,3,1,18,1,3
-EMP0404,Naveen,Iyer,naveen.iyer@nexuscorp.com,FEMALE,31.0, Sales ,Sales Executive,12/23/2011,"Mar 30, 2015",Y,"$50,927",4,4.0,4.0,Yes,divorced,2,1,14,12,7,1,3
-EMP0351,Rohan,Shah,rohan.shah@nexuscorp.com,,47.0,sales,Sales Manager,"Feb 01, 2010",,N," $81,484.00 ",Good,3.0,2.0,1,Married,3,0,15,1,16,4,4
-EMP0431,Gaurav,Singh,gaurav.singh@nexuscorp.com,female,34.0,sales,Account Manager,"Aug 23, 2020",08/03/2022,Yes,"73,628",3,2.0,2.0,YES,single,5,3,5,3,11,1,6
-EMP0167,Pranav,Kumar,pranav.kumar@nexuscorp.com,M,26.0,ENGINEERING,Software Engineer,2010-12-29,2012-04-20,Yes,83737 USD,4,1.0,4.0,NO,Divorced,3,3,15,9,6,4,4
-EMP0219,Vikram,Verma,vikram.verma@nexuscorp.com,Female,32.0,Human Resources,HR Manager,2024-06-03,,no,82 438,80%,3.0,4.0, yes ,Married,3,1,1,0,6,1,1
-EMP0254,Chen,Sinha,chen.sinha@nexuscorp.com,F,39.0,Sales,Sales Executive,17-07-2015,,N,63357 USD,4.0,,2.0, yes ,SINGLE,5,2,10,1,1,1,3
-EMP0045,Ananya,Joshi,ananya.joshi@,MALE,38.0,R&D,Research Scientist,11/05/2015,2019-04-30,Yes,91501,2,1.0,1.0,TRUE,Married,5,2,10,10,1,3,1
-EMP0153,Neha,Kapoor,neha.kapoor@nexuscorp.com,FEMALE,30.0,sales,Account Manager,2025-04-08,,NO,"69,590",4,3.0,3.0,1,married,5,1,0,0,7,5,4
-EMP0334,Aisha,Taylor,aisha.taylor@nexuscorp.com,FEMALE,46.0,engineering,Software Engineer,27-09-2023,,No,90 917,4.0,4.0,2.0,NO,Single,3,2,2,0,12,2,4
-EMP0602,Arjun,Taylor,arjun.taylor@nexuscorp.com,M,28.0,Finance,Financial Analyst,"Feb 11, 2021",,NO," $61,326.00 ",3,1.0,4.0,No,married,5,2,4,2,20,1,3
-EMP0506,Uday,Varma,uday.varma@nexuscorp.com,F,23.0,Research and Development,R&D Engineer,02/14/2010,,No,58339,,3.0,3.0,NO,Single,2,3,15,6,13,0,2
-EMP0050,Meera,Sharma,meera.sharma@nexuscorp.com,Male,47.0,sales,Sales Manager,20-11-2010,,NO,94967,Good,,4.0,1,single,2,0,15,8,4,1,6
-EMP0373,Bhavna,Rao,bhavna.rao@nexuscorp.com,MALE,47.0,Research & Development,R&D Engineer,"Jul 16, 2016",,N," $90,971.00 ",4,4.0,3.0,FALSE,divorced,1,2,9,5,14,3,0
-EMP0099,Aarav,Nguyen,aarav.nguyen@nexuscorp.com,female,32.0,IT,IT Support Specialist,2013/01/15 06:17:47,,N,45854 USD,4,4.0,1.0,FALSE,Divorced,5,0,12,8,1,2,4
-EMP0268,Tanvi,Brown,tanvi.brown@nexuscorp.com,FEMALE,39.0,HR,HR Manager,2016/06/05 09:49:58,,No,,3,,2.0,Yes,divorced,5,2,9,8,8,3,4
-EMP0586,Pooja,Tiwari,pooja.tiwarinexuscorp.com,Female,24.0,IT,IT Support Specialist,"May 25, 2020",,no,"$44,599",80%,3.0,2.0, yes ,married,5,1,5,3,14,2,3
-EMP0337,Sanya,Tiwari,sanya.tiwari@nexuscorp.com,Male,32.0,it,Systems Administrator,2021-10-15,,no,,3,4.0,1.0,0,single,1,3,4,1,7,2,4
-EMP0361,Siddharth,Shah,siddharth.shah@nexuscorp.com,male,34.0,Sales,Sales Executive,08/18/2010,,No,55776 USD,3,4.0,3.0,No,divorced,5,2,15,11,15,0,6
-EMP0371,Priya,Nair, PRIYA.NAIR@NEXUSCORP.COM ,male,41.0,FINANCE,Financial Analyst,"Dec 13, 2014",,N,71749 USD,Average,1.0,3.0,No,SINGLE,5,0,11,9,3,2,5
-EMP0013,Gaurav,Smith,gaurav.smith@nexuscorp.com,FEMALE,23.0,Finance ,Finance Manager,06/18/2022,,no,"110,964",4,2.0,4.0, no ,divorced,2,3,3,1,1,4,0
-EMP0539,Shreya,Gupta,shreya.guptanexuscorp.com,female,38.0,Sales,Sales Manager,03/04/2018,,N,79187 USD,4,3.0,, no ,Single,5,2,7,5,1,2,2
-EMP0504,Akash,Martin,akash.martin@nexuscorp.com,M,36.0,marketing,Brand Manager,2016/02/01 01:11:18,,no,96658,2,1.0,4.0,1,SINGLE,5,3,9,3,16,3,4
-EMP0056,Isha,Gupta,isha.gupta@nexuscorp.com,M,26.0,,Accountant,2011/10/15 17:39:42,,No,"41,784",80%,2.0,1.0, yes ,married,3,1,14,14,7,1,4
-EMP0609,Nikhil,Reddy,nikhil.reddy@nexuscorp.com,M,31.0, Human Resources ,HR Generalist,"Feb 02, 2011",,N,30816,3,2.0,,FALSE,married,2,2,14,3,22,1,3
-EMP0202,Ananya,Nair,ananya.nair@nexuscorp.com,MALE,46.0,Finance ,Accountant,2014-11-09,,N,"$61,771",2,3.0,4.0,FALSE,married,4,0,11,3,6,2,2
-EMP0080,Hiro,Gandhi,hiro.gandhi@nexuscorp.com,male,42.0,Finance,Finance Manager,"Jun 28, 2013",,No,"87,417",5,1.0,4.0, no ,Single,1,1,12,7,13,3,6
-EMP0467,Sourav,Sharma,sourav.sharma@nexuscorp.com,Female,41.0,Finance ,Financial Analyst,06/15/2021,,N," $65,947.00 ",4,2.0,1.0,NO,Single,4,0,4,0,4,4,1
-EMP0320,Vivek,Singh,vivek.singh@nexuscorp.com,,36.0,human resources,HR Generalist,19-01-2018,2020/05/12 04:34:00,YES,52239,3,2.0,1.0,Yes,,3,2,7,6,18,1,0
-EMP0601,Siddharth,Shah,siddharth.shah@nexuscorp.com,F,35.0,Engineering,Engineering Manager,11/24/2020,02/08/2022,yes,"106,789",3,1.0,4.0,No,Single,3,0,5,0,15,2,2
-EMP0596,Sourav,Sharma,sourav.sharma@nexuscorp.com,Female,36.0,IT,IT Support Specialist,01/12/2013,,NO,49 080,80%,4.0,1.0, no ,Single,4,3,12,12,12,0,1
-EMP0552,Chetan,Martin,chetan.martin@nexuscorp.com,Female,26.0,r&d,Product Researcher,26-01-2015,,NO,64978 USD,4,1.0,1.0,FALSE,SINGLE,4,3,10,3,16,2,0
-EMP0346,Nikhil,Menon,nikhil.menon@nexuscorp.com,Male,33.0,I.T.,IT Support Specialist,2018-03-02,,no,46 503,4,2.0,3.0,FALSE,Married,5,3,7,5,7,4,0
-EMP0259,Ritu,Gandhi,ritu.gandhi@nexuscorp.com,Female,39.0,Marketing,Marketing Specialist,2016-06-07,,N," $29,621.00 ",4,1.0,1.0,FALSE,single,5,1,9,1,4,2,5
-EMP0290,Gaurav,Pillai,gaurav.pillai@nexuscorp.com,female,28.0, Sales ,Account Manager,"Jun 03, 2023",,NO,"70,556",4,4.0,4.0,1,SINGLE,5,1,2,0,16,1,1
-EMP0274,Priya,Gupta,priya.guptanexuscorp.com,Male,21.0,Marketing,Content Strategist,01/12/2018,,no," $45,745.00 ",2,4.0,1.0,NO,Married,5,2,7,4,11,1,3
-EMP0010,Chen,Wilson,chen.wilson@nexuscorp.com,FEMALE,49.0,Human Resources,HR Generalist,2023-10-26,,No,44039,Good,2.0,2.0,0,Married,1,3,2,2,9,1,5
-EMP0507,Meera,Kumar,meera.kumar@nexuscorp.com,FEMALE,40.0,Engg,Software Engineer,2016-06-17,,No,"$74,896",4,2.0,2.0,TRUE,Single,2,2,9,4,1,4,3
-EMP0265,Yash,Singh, YASH.SINGH@NEXUSCORP.COM ,Female,30.0,Engg,Engineering Manager,"Oct 19, 2017",,N,141952 USD,5.0,3.0,2.0,1,Single,4,3,8,7,8,2,5
-EMP0074,Siddharth,Mehta,siddharth.mehta@nexuscorp.com,FEMALE,28.0,HR,HR Generalist,02/14/2020,,NO,52461,4,4.0,1.0,TRUE,SINGLE,4,3,5,2,5,0,4
-EMP0042,Kiran,Menon,kiran.menon@nexuscorp.com,MALE,21.0,Finance ,Accountant,09-12-2012,,NO,59533,4,1.0,,NO,single,2,2,13,3,4,3,4
-EMP0354,Aarav,Verma,aarav.verma@nexuscorp.com,FEMALE,28.0,Sales,Sales Manager,2020/04/23 04:03:04,,N,,2,2.0,2.0,0,Married,5,0,5,4,4,1,5
-EMP0458,Kabir,Iyer,kabir.iyer@nexuscorp.com,FEMALE,22.0,r&d,Product Researcher,"Dec 26, 2023",,no,,3.0,2.0,1.0,NO,,3,1,2,1,4,6,3
-EMP0269,Aditi,Malhotra,aditi.malhotra@nexuscorp.com,female,60.0,Engineering,Engineering Manager,2012-04-02,,No,127017 USD,3,2.0,2.0,TRUE,Married,4,2,13,2,23,3,6
-EMP0480,Farhan,Yadav,farhan.yadav@nexuscorp.com,Female,24.0,FINANCE,Finance Manager,2023/10/07 20:33:34,,N,"75,355",Excellent,3.0,1.0,0,Married,2,1,2,0,14,3,6
-EMP0388,Emily,Patel,emily.patel@nexuscorp.com,Female,49.0,SALES,Account Manager,08-03-2015,,NO,,4,1.0,2.0,YES,married,2,0,10,5,16,5,0
-EMP0016,Bhavna,Lee,bhavna.lee@,male,39.0,it,Systems Administrator,06-03-2025,,No,62848 USD,3.0,3.0,4.0,NO,single,4,0,0,0,10,3,4
-EMP0180,Rakesh,Brown,rakesh.brown@nexuscorp.com,FEMALE,39.0,Information Technology,IT Support Specialist,2016-11-25,,N,45860,40%,4.0,,No,Married,1,1,9,0,14,2,6
-EMP0426,Siddharth,Smith,siddharth.smith@nexuscorp.com,FEMALE,39.0,Human Resources,HR Manager,"Jul 10, 2012","Apr 24, 2018",Yes,122 649,4,3.0,2.0,No,divorced,3,1,13,5,1,4,0
-EMP0183,Vivek,Kumar,vivek.kumar@nexuscorp.com,male,40.0,MARKETING,Content Strategist,04/04/2013,,No,"$58,792",4.0,3.0,1.0,NO,Single,5,1,12,2,11,0,1
-EMP0188,Lakshmi,Shetty,lakshmi.shetty@,MALE,38.0, Human Resources ,HR Manager,2017/12/04 18:06:46,,N,"$90,154",3,2.0,2.0,NO,Divorced,3,1,8,0,15,3,2
-EMP0147,Ritu,Shah,ritu.shah@nexuscorp.com,female,44.0,HR,HR Generalist,08-06-2020,14-01-2025,yes,56084 USD,,1.0,,1,married,4,3,5,3,11,1,6
-EMP0546,Akash,Nair,akash.nair@nexuscorp.com,female,40.0,Marketing,Brand Manager,15-07-2024,,N,,5,1.0,4.0, no ,Divorced,4,2,1,1,4,2,6
-EMP0187,Vivek,Shah,vivek.shah@nexuscorp.com,Female,33.0,Marketing,Content Strategist,2016-12-10,,No,48 321,Good,3.0,1.0, yes ,divorced,2,1,9,4,13,1,5
-EMP0617,Arjun,Sharma,arjun.sharma@nexuscorp.com,M,37.0,marketing,Marketing Specialist,04-06-2018,,no,43 961,4.0,2.0,4.0,Yes,Married,2,1,7,5,12,1,3
-EMP0430,Harini,Malhotra,harini.malhotra@nexuscorp.com,Female,42.0,R&D,R&D Engineer,"Apr 22, 2025",,NO,"$90,647",3,4.0,1.0,Yes,SINGLE,2,0,0,0,17,1,4
-EMP0091,Emily,Nguyen,emily.nguyen@nexuscorp.com,female,38.0, Sales ,Sales Manager,2013-03-14,,NO,81755 USD,3,2.0,1.0,TRUE,Single,2,3,12,4,19,4,3
-EMP0476,Meera,Pillai,meera.pillai@nexuscorp.com,female,21.0,Marketing,Marketing Specialist,2013-04-09,,N,62492,80%,1.0,2.0,NO,Married,3,0,12,12,13,3,4
-EMP0204,Hiro,Jain,hiro.jain@nexuscorp.com,MALE,33.0,Sales,Sales Manager,"Jun 14, 2010",,NO,"71,611",Average,4.0,2.0,No,Married,1,1,15,9,15,4,0
-EMP0571,Rohit,Menon,rohit.menon@nexuscorp.com,F,39.0,it,Systems Administrator,2022-01-30,2023/08/17 04:11:13,yes,47 565,4,3.0,1.0,1,Divorced,1,3,3,3,11,3,4
-EMP0063,Meera,Menon,meera.menon@nexuscorp.com,male,55.0, Human Resources ,HR Manager,2010/11/09 18:36:21,,NO,104365,3,4.0,4.0, yes ,Married,1,3,15,1,1,0,0
-EMP0229,Nikhil,Bansal,nikhil.bansal@nexuscorp.com,Male,56.0,Research and Development,R&D Engineer,2020/11/26 10:41:33,,No,71 384,3,1.0,1.0,NO,divorced,3,2,5,3,11,0,4
-EMP0212,James,Verma,james.verma@nexuscorp.com,female,29.0,FINANCE,Financial Analyst,"Dec 05, 2024",,NO,52 682,3,3.0,2.0,TRUE,single,4,1,1,1,4,1,5
-EMP0291,Pooja,Garcia,pooja.garcia@nexuscorp.com,Female,35.0,FINANCE,Financial Analyst,"May 27, 2021",,No,"$57,432",,3.0,4.0,NO,Divorced,5,1,4,3,12,1,0
-EMP0448,Isha,Wilson, ISHA.WILSON@NEXUSCORP.COM ,Male,52.0,Research & Development,R&D Engineer,2017/06/20 10:49:19,,N,,3,3.0,2.0,0,single,2,2,8,1,7,3,6
-EMP0377,Maria,Chandra,maria.chandra@,M,27.0,engineering,DevOps Engineer,"Jun 14, 2015",,NO,"71,637",2,3.0,4.0,FALSE,Single,4,3,10,0,12,1,5
-EMP0225,Chen,Pillai,chen.pillai@nexuscorp.com,MALE,34.0,Engineering,Software Engineer,18-06-2023,,No," $108,004.00 ",4,4.0,2.0,TRUE,Single,4,0,2,0,17,4,0
-EMP0126,Akash,Johnson,akash.johnson@,female,33.0,MARKETING,Marketing Specialist,"Dec 10, 2015",,NO,39505 USD,Good,1.0,1.0, yes ,Single,5,3,10,9,12,2,5
-EMP0349,Bhavna,Smith,bhavna.smith@nexuscorp.com,Male,36.0,ENGINEERING,Engineering Manager,"Apr 06, 2019",,NO,128303,Below Average,3.0,1.0,NO,divorced,5,3,6,5,19,0,4
-EMP0035,Wei,Wang,wei.wang@nexuscorp.com,M,28.0,Information Technology,IT Support Specialist,2025-03-11,,no,29105,2,2.0,4.0,FALSE,married,5,1,0,0,1,3,3
-EMP0149,Bhavna,Clark,bhavna.clark@nexuscorp.com,M,32.0,HR,HR Generalist,2012/04/17 05:33:28,,no,38377,80%,3.0,1.0,YES,single,2,0,13,8,7,2,5
-EMP0534,Emily,Agarwal,emily.agarwal@nexuscorp.com,Female,34.0,I.T.,IT Support Specialist,"May 07, 2014",,No,48992,4,1.0,3.0,Yes,Married,5,3,11,4,15,4,3
-EMP0528,Ishaan,Clark,ishaan.clark@nexuscorp.com,MALE,,Mktg,Marketing Specialist,2016-06-08,,no," $55,319.00 ",3,1.0,3.0,YES,Single,1,3,9,8,10,1,1
-EMP0311,Ritu,Nanda,ritu.nanda@nexuscorp.com,FEMALE,41.0,Engineering,Software Engineer,08/17/2017,2019-04-26,Y,"64,852",3,,2.0,NO,Married,5,0,8,6,5,0,3
-EMP0112,Sanya,Smith,sanya.smith@nexuscorp.com,Female,30.0,FINANCE,Accountant,05-09-2024,,No,40 301,3,,1.0, no ,Divorced,3,3,1,0,12,1,4
-EMP0249,Naveen,Agarwal,naveen.agarwal@nexuscorp.com,FEMALE,41.0,Research and Development,Research Scientist,07/29/2019,,N,"$80,083",3,3.0,,NO,Married,5,3,6,5,10,1,4
-EMP0209,Harini,Verma,harini.verma@nexuscorp.com,FEMALE,31.0,Research and Development,Research Scientist,2025/06/05 11:53:22,,N,77197,4,3.0,4.0,Yes,SINGLE,5,2,0,0,9,1,6
-EMP0352,Kabir,Joshi,kabir.joshi@nexuscorp.com,male,40.0,engineering,Software Engineer,12/03/2011,,no,61352 USD,100%,2.0,4.0, no ,SINGLE,2,3,14,3,15,1,3
-EMP0443,Nikhil,Singh,nikhil.singh@nexuscorp.com,Female,41.0,Sales,Sales Executive,01/18/2011,07-01-2016,Yes,56 862,4,4.0,3.0, yes ,married,1,3,14,4,11,1,5
-EMP0190,Olivia,Menon,olivia.menon@nexuscorp.com,Female,29.0,Finance,Financial Analyst,10/25/2020,,No,62284,3,1.0,3.0,No,divorced,1,2,5,0,10,2,0
-EMP0557,Michael,Shetty,michael.shetty@nexuscorp.com,Female,46.0,Research & Development,Research Scientist,15-11-2017,,no,99767,4.0,1.0,1.0,0,married,5,0,8,3,5,1,2
-EMP0175,Kavya,Patel,kavya.patel@nexuscorp.com,Female,23.0,Research and Development,Research Scientist,12/04/2020,,N,95 857,5,4.0,1.0,0,Divorced,4,1,5,5,1,0,6
-EMP0106,Vikram,Bansal,vikram.bansal@nexuscorp.com,MALE,45.0,ENGINEERING,Engineering Manager,08/30/2017,,No,127915,Good,4.0,4.0,YES,Single,2,2,8,4,7,3,0
-EMP0417,Sourav,Garcia,sourav.garcia@nexuscorp.com,male,29.0,I.T.,IT Support Specialist,05/15/2017,,N," $32,209.00 ",3,1.0,,NO,Married,2,2,8,3,4,0,0
-EMP0170,Aarav,Srinivasan,aarav.srinivasan@nexuscorp.com,FEMALE,53.0,MARKETING,Content Strategist,2014-08-09,,No,80 908,4,4.0,3.0, yes ,Single,3,2,11,10,4,3,1
-EMP0222,Tanvi,Saxena,tanvi.saxena@nexuscorp.com,Male,31.0,HR,Recruiter,"Sep 22, 2014",,N,61771,3,2.0,2.0,FALSE,Divorced,3,0,11,3,12,1,6
-EMP0053,Aditi,Nguyen,aditi.nguyen@nexuscorp.com,FEMALE,48.0,r&d,Research Scientist,"Jul 08, 2012",,N,"$69,010",3,4.0,1.0,Yes,Divorced,1,3,13,13,9,3,1
-EMP0497,Ananya,Patel,ananya.patel@nexuscorp.com,Female,55.0,sales,Account Manager,"Jan 18, 2022","Dec 02, 2023",YES,54638,3,3.0,1.0,NO,divorced,1,1,3,2,31,1,6
-EMP0327,Meera,Gupta,meera.gupta@,Female,38.0,Mktg,Brand Manager,"Mar 15, 2014",,no," $81,520.00 ",3,,2.0, no ,divorced,5,1,11,5,5,1,4
-EMP0618,Neha,Agarwal,neha.agarwal@nexuscorp.com,female,53.0,Human Resources,HR Manager,"Feb 24, 2021",,N," $97,307.00 ",3,3.0,2.0,Yes,married,2,2,4,4,1,1,6
-EMP0591,Nikhil,Shah,nikhil.shah@nexuscorp.com,MALE,29.0,Research & Development,R&D Engineer,"Jul 25, 2019",,N,"131,041",4,3.0,3.0,NO,Married,5,1,6,0,6,1,6
-EMP0292,Nikhil,Reddy,nikhil.reddy@nexuscorp.com,Male,27.0,Finance ,Accountant,2017/06/06 01:55:05,,NO,"62,339",4,3.0,2.0,Yes,Married,4,2,8,3,9,3,1
-EMP0029,Emily,Sinha,emily.sinha@nexuscorp.com,F,33.0,ENGINEERING,Engineering Manager,22-01-2020,,No,124393,3,3.0,3.0,NO,married,5,1,5,5,14,5,0
-EMP0120,Meera,Saxena,meera.saxena@nexuscorp.com,Female,46.0,Human Resources,Recruiter,2017-02-28,,No,"$40,084",1,,1.0,0,Married,5,3,-3,7,22,1,6
-EMP0584,Emily,Martin,emily.martin@nexuscorp.com,MALE,21.0,I.T.,Systems Administrator,2014-10-19,,No,82442 USD,3,1.0,3.0, yes ,,3,2,11,0,20,0,5
-EMP0256,Uday,Lee,uday.lee@nexuscorp.com,Male,22.0,R&D,Research Scientist,08/29/2012,,N,76 372,60%,1.0,,1,single,1,2,13,7,9,0,2
-EMP0007,Vivek,Reddy,vivek.reddy@nexuscorp.com,male,37.0,finance,Finance Manager,2014/10/13 17:56:40,,NO,"100,476",60%,3.0,4.0,FALSE,Divorced,3,3,11,8,21,1,0
-EMP0021,Pranav,Agarwal,pranav.agarwal@nexuscorp.com,MALE,40.0,Research & Development,Research Scientist,2021/06/09 14:54:43,"Jan 13, 2025",YES,"$49,655",3,3.0,2.0,YES,married,4,3,4,4,16,3,4
-EMP0457,Rohan,Joshi,rohan.joshi@nexuscorp.com,male,49.0,MARKETING,Brand Manager,10/06/2010,,no,"$53,907",3,4.0,1.0,TRUE,Single,3,0,15,14,21,3,2
-EMP0545,Olivia,Kumar,olivia.kumar@nexuscorp.com,FEMALE,21.0,MARKETING,Marketing Specialist,2012/03/03 17:39:24,,N,56 321,3,2.0,4.0,YES,Married,2,3,13,7,9,5,0
-EMP0357,Lakshmi,Garcia,lakshmi.garcia@nexuscorp.com,MALE,51.0,engineering,Software Engineer,"Sep 26, 2016",,No,77 044,Average,2.0,4.0, yes ,single,3,0,9,2,6,1,2
-EMP0399,Tanvi,Mishra,tanvi.mishra@nexuscorp.com,male,,R&D,R&D Engineer,29-06-2016,,N,78314,3,1.0,2.0,1,SINGLE,4,3,9,3,10,3,4
- EMP0071 ,Ritu,Kumar,ritu.kumar@nexuscorp.com,male,47.0, Human Resources ,HR Generalist,10-12-2024,,N,52 772,2,1.0,4.0,TRUE,SINGLE,4,3,1,1,1,1,2
-EMP0301,James,Menon,james.menon@nexuscorp.com,Male,27.0,Information Technology,Systems Administrator,2011-02-14,,no,65 212,3,1.0,1.0,0,SINGLE,3,2,14,2,21,4,4
-EMP0609,Nikhil,Reddy,nikhil.reddy@nexuscorp.com,M,31.0, Human Resources ,HR Generalist,"Feb 02, 2011",,N,30816,3,2.0,,FALSE,married,2,2,14,3,22,1,3
-EMP0364,Harini,Bansal,harini.bansal@nexuscorp.com,Male,30.0,it,IT Support Specialist,09/18/2018,,N,"41,681",3,3.0,2.0,1,Married,2,3,7,1,8,0,6
-EMP0318,Manish,Pillai,manish.pillai@nexuscorp.com,M,44.0,HR,HR Generalist,2018/03/03 04:19:39,,No,"45,534",5,4.0,2.0,FALSE,Divorced,2,3,7,6,17,6,4
-EMP0184,Chen,Mishra,chen.mishra@nexuscorp.com,female,53.0,sales,Account Manager,2018-12-03,,No,72 560,3,4.0,4.0,NO,SINGLE,4,3,7,5,21,2,0
-EMP0145,Priya,Agarwal,priya.agarwal@nexuscorp.com,FEMALE,24.0,Sales,Sales Executive,2023-08-25,,N,5083600,Average,1.0,3.0, no ,single,1,0,2,0,1,2,1
-EMP0548,Nikhil,Patel,nikhil.patel@nexuscorp.com,M,51.0,Engineering,DevOps Engineer,10-06-2019,,NO,"90,374",40%,1.0,4.0,Yes,SINGLE,3,1,6,6,10,3,5
-EMP0269,Aditi,Malhotra,aditi.malhotra@nexuscorp.com,female,60.0,Engineering,Engineering Manager,2012-04-02,,No,127017 USD,3,2.0,2.0,TRUE,Married,4,2,13,2,23,3,6
-EMP0278,Varun,Sinha,varun.sinha@nexuscorp.com,M,44.0,it,IT Support Specialist,"May 24, 2020",,No,"$32,846",4,3.0,1.0,No,divorced,2,2,5,4,11,1,2
-EMP0095,Zara,Wang,zara.wang@nexuscorp.com,MALE,26.0,Human Resources,Recruiter,11/14/2019,,No,40 633,,3.0,2.0,No,Single,3,2,6,3,5,1,5
-EMP0416,Pooja,Tiwari,pooja.tiwari@nexuscorp.com,FEMALE,28.0,finance,Financial Analyst,2022/10/19 07:25:20,,NO,"$58,965",3,4.0,4.0,Yes,single,2,2,3,0,15,3,3
-EMP0206,Ritu,Mehta,ritu.mehta@nexuscorp.com,F,,I.T.,IT Support Specialist,2023/06/13 06:00:37,,N,35 291,3,3.0,3.0,Yes,Divorced,5,2,2,0,10,2,5
-EMP0495,Meera,Gandhi, MEERA.GANDHI@NEXUSCORP.COM ,male,46.0,IT,IT Support Specialist,2019/12/19 01:16:20,,No,"$46,689",5,3.0,1.0,YES,divorced,5,2,6,5,8,2,4
-EMP0479,Uday,Yadav,uday.yadav@nexuscorp.com,male,36.0,Engineering,DevOps Engineer,"May 20, 2018",,No,99383,4,4.0,1.0,FALSE,Single,3,3,7,1,11,5,2
-EMP0510,Kavya,Sharma,kavya.sharma@nexuscorp.com,Female,36.0,SALES,Sales Executive,"Sep 29, 2020",19-02-2021,yes,62 868,4,,3.0,YES,married,4,3,5,2,14,2,4
-EMP0567,Ananya,Johnson,ananya.johnson@nexuscorp.com,male,38.0,sales,Sales Manager,12/15/2011,,NO,86381 USD,4,2.0,2.0,0,married,1,1,14,4,9,1,3
-EMP0519,Olivia,Taylor,olivia.taylor@nexuscorp.com,FEMALE,35.0,HR,HR Generalist,"Jan 22, 2025",,No,,3,3.0,2.0,Yes,SINGLE,2,3,0,0,9,1,3
-EMP0143,James,Pillai,james.pillai@nexuscorp.com,Female,,Engineering,DevOps Engineer,2017-03-03,,NO,84 129,3,2.0,2.0,NO,Married,3,1,8,1,15,3,5
-EMP0604,Sourav,Desai,sourav.desai@nexuscorp.com,Female,46.0,FINANCE,Accountant,05/30/2014,2018-01-21,Y," $57,572.00 ",4,3.0,3.0,No,divorced,2,0,11,0,11,2,5
-EMP0324,Nikhil,Martin,nikhil.martin@nexuscorp.com,MALE,22.0,R&D,R&D Engineer,"Nov 13, 2013",,NO,51215,3,1.0,3.0,TRUE,divorced,4,3,12,10,15,1,6
-EMP0332,Aarav,Patel,aarav.patel@nexuscorp.com,Male,38.0,finance,Financial Analyst,"Mar 12, 2010",,No,75 574,Good,2.0,3.0,0,Divorced,4,2,15,1,17,3,3
-EMP0387,Kabir,Khan,kabir.khan@nexuscorp.com,FEMALE,39.0,Human Resources,HR Manager,03/29/2014,,no,,60%,2.0,2.0,0,married,3,0,11,4,22,0,3
-EMP0496,Vivek,Mishra,vivek.mishra@nexuscorp.com,MALE,33.0,finance,Finance Manager,"Jun 20, 2022",,N,81655 USD,3,1.0,1.0,YES,Single,1,2,3,2,1,2,5
-EMP0543,Arjun,Saxena,arjun.saxena@nexuscorp.com,M,36.0,I.T.,IT Support Specialist,03-03-2023,04/05/2025,yes," $55,397.00 ",,2.0,1.0,0,married,3,0,2,2,20,2,4
-EMP0550,Emily,Saxena,emily.saxena@nexuscorp.com,female,40.0,sales,Account Manager,"May 17, 2023",,No,54785,4,2.0,4.0,NO,Divorced,3,3,2,2,19,3,5
-EMP0030,Sneha,Nair,sneha.nair@nexuscorp.com,Female,43.0,human resources,HR Generalist,11/26/2014,2017/02/28 19:01:45,Y,39 711,4,2.0,2.0,Yes,Single,1,2,11,5,11,4,6
-EMP0078,Yash,Shetty,yash.shettynexuscorp.com,MALE,42.0,,Finance Manager,03/12/2013,,NO,93194 USD,80%,2.0,1.0,0,Single,1,0,12,2,15,2,3
-EMP0415,Vikram,Khan,vikram.khan@nexuscorp.com,FEMALE,41.0,Marketing,Brand Manager,05-07-2021,,no,91 614,Below Average,4.0,2.0,TRUE,married,5,2,4,1,8,0,0
-EMP0493,Rohan,Jain,rohan.jain@nexuscorp.com,Female,49.0,Human Resources,Recruiter,2015-06-24,"Jul 17, 2025",YES,45312 USD,4,3.0,3.0,FALSE,single,5,0,10,0,8,0,5
-EMP0098,Yash,Saxena,yash.saxena@nexuscorp.com,Female,40.0,Information Technology,Systems Administrator,05-08-2011,,No,"$47,721",2,1.0,1.0, no ,single,5,0,14,12,1,1,0
-EMP0456,Akash,Yadav,akash.yadav@nexuscorp.com,MALE,43.0,Sales,Sales Executive,07/03/2016,07/03/2020,Yes,61834,3,3.0,4.0,NO,married,2,3,9,9,7,3,1
-EMP0408,Vivek,Singh,vivek.singh@nexuscorp.com,Female,35.0,FINANCE,Financial Analyst,2019-01-16,,No,"$60,377",2,3.0,3.0,YES,Divorced,2,2,6,1,16,4,5
-EMP0578,Yash,Tiwari,yash.tiwari@nexuscorp.com,F,31.0,Finance,Financial Analyst,06/16/2016,,No,"57,298",4,,,Yes,Married,1,3,9,1,12,2,5
-EMP0055,Vikram,Wilson,vikram.wilson@nexuscorp.com,male,36.0,it,IT Support Specialist,2011-08-19,,No,53128 USD,4,2.0,,No,divorced,2,1,14,9,15,1,1
-EMP0127,Shreya,Taylor,shreya.taylor@nexuscorp.com,MALE,32.0,FINANCE,Accountant,2024/07/08 20:06:39,,no,58 963,3,4.0,1.0,1,single,2,0,1,1,3,2,6
-EMP0368,Deepa,Tiwari,deepa.tiwari@nexuscorp.com,FEMALE,32.0,MARKETING,Content Strategist,12-09-2017,,No,59241 USD,4,2.0,3.0, yes ,married,3,0,8,0,24,1,2
-EMP0200,Pooja,Verma,pooja.verma@nexuscorp.com,F,41.0,Sales,Sales Manager,11-02-2010,2013-02-02,Yes,"67,328",,3.0,,No,Married,1,0,15,8,4,2,2
-EMP0224,Sanya,Malhotra,sanya.malhotra@nexuscorp.com,MALE,29.0,Sales,Sales Executive,"Apr 24, 2021",,no,"50,566",100%,2.0,3.0, yes ,Divorced,1,3,4,0,9,4,1
-EMP0169,Sahil,Tiwari,sahil.tiwari@,F,47.0, Human Resources ,HR Generalist,2020-05-02,,No,53173 USD,2,1.0,2.0,FALSE,married,4,1,5,2,4,1,2
-EMP0164,Aisha,Malhotra,aisha.malhotra@nexuscorp.com,female,41.0,human resources,Recruiter,"Oct 05, 2018",17-01-2020,Y,"34,792",3,3.0,4.0, yes ,Divorced,2,0,7,7,6,2,1
-EMP0194,Rahul,Gupta,rahul.gupta@nexuscorp.com,Male,27.0,Research and Development,R&D Engineer,2012/07/13 11:55:32,2014/01/06 06:27:30,yes,"$58,588",Average,1.0,1.0,1,single,1,3,13,13,8,4,1
-EMP0083,James,Saxena,james.saxena@nexuscorp.com,male,29.0,finance,Financial Analyst,30-01-2012,,No,"$68,753",4,4.0,1.0,YES,SINGLE,2,3,13,5,11,0,5
-EMP0319,Deepa,Srinivasan,deepa.srinivasan@nexuscorp.com,F,35.0,marketing,Content Strategist,21-01-2018,,N,65204,3,1.0,1.0, yes ,single,2,2,7,2,7,3,2
-EMP0370,Pooja,Nanda,pooja.nanda@nexuscorp.com,Male,40.0,Research & Development,R&D Engineer,07/19/2019,,No,63 997,4,2.0,1.0, no ,SINGLE,4,1,6,3,12,0,3
-EMP0582,Rahul,Nanda,rahul.nanda@nexuscorp.com,male,35.0,IT,IT Support Specialist,"Nov 03, 2017",,No,"$49,996",,1.0,4.0,NO,single,2,3,8,2,8,5,2
-EMP0003,Divya,Lee,divya.lee@nexuscorp.com,M,40.0,Finance ,Financial Analyst,06-11-2020,16-07-2021,no,"67,716",,4.0,2.0,YES,Single,2,2,5,4,13,1,5
-EMP0293,Kavya,Mishra,kavya.mishra@nexuscorp.com,F,37.0,MARKETING,Content Strategist,"Feb 27, 2015",,N,56031 USD,,3.0,4.0,TRUE,married,5,0,10,2,1,3,6
-EMP0322,Yash,Kulkarni,yash.kulkarni@nexuscorp.com,Female,36.0, Sales ,Sales Manager,25-05-2014,,N," $114,346.00 ",3,1.0,4.0, yes ,divorced,3,2,11,10,1,3,3
-EMP0279,Isha,Singh,isha.singh@nexuscorp.com,female,30.0,FINANCE,Accountant,05/29/2021,,N,"$52,908",4,1.0,,0,divorced,3,1,4,1,17,2,6
-EMP0252,Manish,Singh,manish.singh@nexuscorp.com,male,42.0,IT,IT Support Specialist,09/27/2016,,No,"$38,121",3,4.0,,NO,Divorced,1,0,9,1,14,2,5
-EMP0235,Vidya,Taylor,vidya.taylor@nexuscorp.com,male,35.0,MARKETING,Content Strategist,2010/09/21 11:44:57,,NO,54914 USD,4,2.0,4.0, no ,divorced,4,2,15,10,5,3,2
-EMP0393,Vidya,Mehta,vidya.mehta@nexuscorp.com,F,23.0,Finance,Finance Manager,27-04-2024,,NO,116967 USD,Average,4.0,3.0,0,Divorced,1,0,1,0,12,1,1
-EMP0518,Sahil,Agarwal,sahil.agarwal@nexuscorp.com,MALE,43.0,Engineering,Software Engineer,2020-07-25,29-06-2025,yes,"81,551",3,4.0,1.0, no ,married,4,3,5,2,13,3,4
-EMP0308,Gaurav,Martin, GAURAV.MARTIN@NEXUSCORP.COM ,Female,27.0,HR,HR Generalist,16-09-2020,2021-11-05,yes,58068,,2.0,3.0,No,married,4,2,5,1,11,5,6
-EMP0009,Tanvi,Tiwari,tanvi.tiwari@nexuscorp.com,FEMALE,38.0,sales,Account Manager,2014/05/11 12:02:51,,NO,"$71,641",4,3.0,,YES,single,5,0,11,11,5,4,1
-EMP0522,Emily,Saxena,emily.saxena@nexuscorp.com,M,31.0,,Product Researcher,2012-09-14,,NO,46 851,4,1.0,1.0, yes ,SINGLE,3,2,13,6,12,2,2
-EMP0524,Aisha,Patel,aisha.patel@,Female,44.0,it,IT Support Specialist,"Aug 09, 2013",,No,40755,5,3.0,3.0,TRUE,SINGLE,1,3,12,4,2,3,1
-EMP0394,Harini,Kumar,harini.kumar@nexuscorp.com,female,37.0,,HR Manager,2010-09-21,,NO,80188,Average,3.0,4.0,Yes,single,3,0,15,14,3,0,5
-EMP0133,Michael,Sharma,michael.sharma@nexuscorp.com,female,39.0, Sales ,Account Manager,2016/07/18 21:35:32,,NO,,5,4.0,1.0,FALSE,Married,3,1,9,2,13,3,4
-EMP0020,Farhan,Shah,farhan.shahnexuscorp.com,Male,37.0,marketing,Content Strategist,"Jul 03, 2024",,NO,52106 USD,4,1.0,3.0,YES,Divorced,5,3,1,1,15,2,3
-EMP0001,Arjun,Clark,arjun.clark@nexuscorp.com,Male,42.0,FINANCE,Accountant,2016/10/19 14:42:50,2017-11-23,No,,2,3.0,4.0, yes ,Married,4,3,9,8,11,3,2
-EMP0144,Pranav,Malhotra,pranav.malhotra@nexuscorp.com,MALE,48.0,I.T.,Systems Administrator,23-04-2018,,no," $54,423.00 ",Good,4.0,1.0,1,SINGLE,4,0,7,3,15,2,3
-EMP0470,Sahil,Garcia,sahil.garcia@nexuscorp.com,F,27.0,R&D,Product Researcher,25-11-2019,,N,"$64,119",3,3.0,2.0,1,single,3,1,6,1,1,1,1
-EMP0052,Farhan,Malhotra,farhan.malhotra@nexuscorp.com,F,51.0,Research & Development,R&D Engineer,09/06/2024,,N,73518,4,1.0,3.0,1,Divorced,3,2,1,0,12,2,4
-EMP0299,Divya,Wilson,divya.wilson@nexuscorp.com,male,40.0,Engg,Software Engineer,"Jan 07, 2025",,No,74 366,,3.0,2.0, yes ,Married,4,2,0,0,13,0,5
-EMP0151,Zara,Smith,zara.smith@nexuscorp.com,Female,43.0,I.T.,Systems Administrator,2024-02-28,,no,45415,3,3.0,1.0,YES,Divorced,2,3,1,0,20,3,6
-EMP0109,Shreya,Saxena,shreya.saxena@,MALE,29.0,marketing,Marketing Specialist,08/26/2021,,no,"52,288",Good,2.0,2.0,NO,married,2,3,4,3,10,3,2
-EMP0434,Yash,Malhotra,yash.malhotra@nexuscorp.com,MALE,,Marketing,Marketing Specialist,2021-05-24,,no,48828 USD,4,1.0,1.0,No,Divorced,5,3,4,3,20,0,3
-EMP0043,Pooja,Nanda,pooja.nanda@nexuscorp.com,MALE,38.0,MARKETING,Content Strategist,2011-06-17,,N,"54,284",4,2.0,4.0,0,SINGLE,2,0,14,11,22,3,6
-EMP0048,Isha,Nguyen,isha.nguyen@nexuscorp.com,male,45.0,finance,Finance Manager,2018-11-25,,No," $115,005.00 ",4,4.0,2.0, yes ,SINGLE,2,1,7,3,5,4,1
-EMP0025,Divya,Nanda,divya.nanda@nexuscorp.com,Female,21.0,I.T.,Systems Administrator,16-05-2013,,no," $55,046.00 ",3,2.0,2.0,FALSE,single,1,0,12,10,5,4,1
-EMP0594,Aisha,Shah,aisha.shah@nexuscorp.com,F,39.0,it,IT Support Specialist,21-12-2022,,N,20266,3,4.0,4.0, yes ,SINGLE,4,3,3,2,3,2,5
-EMP0525,Rahul,Jain,rahul.jain@,F,33.0,finance,Accountant,12/15/2010,,N,"$66,051",3,3.0,3.0,No,married,1,0,15,8,19,4,4
-EMP0302,Priya,Wilson,priya.wilsonnexuscorp.com,FEMALE,35.0,Engg,DevOps Engineer,11/04/2023,,NO,100395 USD,Excellent,4.0,1.0,0,Married,4,0,2,1,18,1,0
-EMP0531,Rohit,Patel,rohit.patel@nexuscorp.com,F,40.0,r&d,Research Scientist,2018-12-29,,N,90791 USD,Average,4.0,1.0,1,Single,2,3,7,4,4,1,3
-EMP0359,Sourav,Joshi,sourav.joshi@nexuscorp.com,MALE,33.0,ENGINEERING,Software Engineer,04/14/2018,,no,"$90,025",4,1.0,3.0,Yes,SINGLE,5,1,7,2,12,2,4
-EMP0156,Deepa,Pillai,deepa.pillai@nexuscorp.com,female,29.0,marketing,Content Strategist,09/26/2010,,N,"52,123",4,1.0,1.0,1,single,1,3,15,2,13,3,3
-EMP0544,Siddharth,Bansal,siddharth.bansal@nexuscorp.com,MALE,47.0,it,IT Support Specialist,"Jul 17, 2022",,no,"56,576",4,4.0,3.0,No,married,5,3,3,2,3,3,1
-EMP0107,Sofia,Gandhi,sofia.gandhi@nexuscorp.com,F,33.0,I.T.,IT Support Specialist,2022/10/10 23:10:08,,no," $32,276.00 ",3,1.0,,0,single,2,3,3,2,5,0,2
-EMP0304,Nikhil,Kumar,nikhil.kumar@nexuscorp.com,F,33.0,Human Resources,HR Generalist,07-11-2022,,N,,,2.0,1.0, yes ,Single,2,2,3,1,18,0,0
-EMP0367,Tanvi,Mehta,tanvi.mehta@nexuscorp.com,Female,43.0,,HR Manager,2010/09/26 16:49:33,,NO,"$82,875",5,3.0,2.0,1,Single,1,3,15,14,15,2,0
-EMP0608,Kavya,Gandhi,kavya.gandhi@nexuscorp.com,MALE,33.0,Engineering,Software Engineer,"Feb 19, 2020","Jun 24, 2022",yes,50233,3,3.0,1.0, no ,SINGLE,4,1,5,2,9,6,0
-EMP0193,Ritu,Kumar,ritu.kumar@nexuscorp.com,Female,35.0,marketing,Content Strategist,09/07/2015,,N,60655,,1.0,2.0,YES,married,4,2,10,7,8,1,6
-EMP0137,Aditi,Rao,aditi.rao@nexuscorp.com,Female,49.0,ENGINEERING,DevOps Engineer,2023/10/30 13:39:09,,NO,"$92,612",5,1.0,1.0,NO,Divorced,2,0,2,2,13,2,3
-EMP0365,Vidya,Chandra,vidya.chandra@nexuscorp.com,female,34.0, Sales ,Sales Manager,2021/12/07 05:09:42,,N,100 896,80%,1.0,4.0, no ,Divorced,1,1,4,0,18,1,4
-EMP0321,Rohan,Iyer,rohan.iyer@nexuscorp.com,Female,49.0,human resources,HR Generalist,2024-11-28,,no,"40,988",5,2.0,1.0,FALSE,Divorced,2,3,1,0,17,2,0
-EMP0294,Sahil,Bansal,sahil.bansal@nexuscorp.com,Female,21.0,human resources,Recruiter,04-01-2020,,No,48261,40%,2.0,3.0,YES,,1,0,5,0,21,2,3
-EMP0592,Akash,Jain,akash.jain@nexuscorp.com,MALE,24.0,Sales,Sales Executive,2017-03-05,,no,"60,718",4,3.0,4.0, no ,Single,2,3,8,1,24,0,2
-EMP0028,Zara,Wilson,zara.wilson@nexuscorp.com,FEMALE,47.0,FINANCE,Accountant,"Mar 12, 2012",,no,63095,4,1.0,2.0, yes ,divorced,3,1,13,3,9,2,4
-EMP0246,Varun,Wilson,varun.wilson@nexuscorp.com,M,36.0,ENGINEERING,Engineering Manager,2017/12/10 13:19:19,,N,82726 USD,Poor,1.0,1.0,YES,married,3,0,8,8,19,5,2
-EMP0336,Rakesh,Patel,rakesh.patel@nexuscorp.com,M,33.0,HR,HR Generalist,2019-01-17,04/29/2023,yes,50503,4,4.0,2.0,0,Single,1,2,6,2,11,5,0
-EMP0226,Tanvi,Pillai,tanvi.pillai@nexuscorp.com,MALE,25.0,Information Technology,IT Support Specialist,02/14/2010,,N,36 816,100%,1.0,2.0,Yes,single,4,0,15,9,8,2,2
-EMP0330,Siddharth,Brown, SIDDHARTH.BROWN@NEXUSCORP.COM ,Male,52.0,HR,HR Manager,04-10-2012,,No," $89,417.00 ",4,4.0,4.0,NO,Married,2,2,13,3,11,4,5
-EMP0459,Kavya,Khan,kavya.khan@nexuscorp.com,female,21.0,Human Resources,Recruiter,20-07-2014,,No,32101,4,2.0,2.0,Yes,SINGLE,1,0,11,8,21,2,1
-EMP0441,Maria,Chandra,maria.chandra@nexuscorp.com,male,47.0,FINANCE,Finance Manager,"Oct 21, 2017",,No,"$84,180",4.0,1.0,3.0,No,SINGLE,1,2,8,5,10,0,3
-EMP0096,Chen,Malhotra, CHEN.MALHOTRA@NEXUSCORP.COM ,MALE,37.0,,Account Manager,"Sep 28, 2012",,NO,78468,4,4.0,,FALSE,SINGLE,5,0,13,6,19,1,1
-EMP0305,Chetan,Martin,chetan.martin@nexuscorp.com,male,38.0,SALES,Sales Manager,"Dec 21, 2012",,no,63541 USD,2,3.0,4.0,Yes,Single,3,1,13,1,20,2,0
-EMP0024,Divya,Khan, DIVYA.KHAN@NEXUSCORP.COM ,M,33.0,MARKETING,Content Strategist,25-06-2016,,NO,"48,897",4,3.0,1.0, no ,Divorced,1,1,9,9,14,1,3
-EMP0049,Divya,Iyer,divya.iyer@nexuscorp.com,F,26.0,,R&D Engineer,08/04/2018,,no," $87,693.00 ",4,1.0,4.0,No,married,1,1,7,1,15,2,4
-EMP0262,Rakesh,Dubey,rakesh.dubey@nexuscorp.com,Male,27.0,r&d,Research Scientist,09-09-2018,"Dec 01, 2021",Y,"$100,948",3,2.0,1.0,No,Divorced,1,1,7,4,18,4,1
-EMP0610,Farhan,Tiwari,farhan.tiwari@nexuscorp.com,Female,40.0,Sales,Sales Manager,2023/12/27 20:12:24,,No," $104,675.00 ",Below Average,1.0,4.0,YES,,3,2,2,2,32,4,3
-EMP0040,Naveen,Yadav,naveen.yadav@nexuscorp.com,female,43.0,it,Systems Administrator,"Jun 30, 2018",,NO,"$73,496",4,4.0,3.0,No,married,2,3,7,5,14,1,0
-EMP0260,Neha,Shetty,neha.shetty@nexuscorp.com,FEMALE,27.0, Sales ,Sales Executive,17-04-2015,,no,52839 USD,3,1.0,2.0,YES,single,5,1,10,1,18,1,4
-EMP0093,Wei,Saxena,wei.saxena@nexuscorp.com,male,38.0,engineering,Software Engineer,08/07/2016,"Oct 08, 2018",yes,79886 USD,4,2.0,4.0,No,Married,3,2,9,9,9,1,0
-EMP0289,Vikram,Menon,vikram.menon@nexuscorp.com,Female,21.0,marketing,Content Strategist,"Aug 09, 2020",,NO,33318,,,4.0, yes ,SINGLE,4,3,5,2,11,2,5
-EMP0012,Vidya,Desai,vidya.desai@nexuscorp.com,Male,36.0,FINANCE,Finance Manager,2016-09-21,,N,95849 USD,3,1.0,1.0,No,married,3,2,9,5,21,2,4
-EMP0186,Tanvi,Mehta,tanvi.mehta@nexuscorp.com,F,30.0, Human Resources ,HR Manager,2020/05/20 01:22:28,,NO,"107,043",3,4.0,4.0,YES,Single,3,3,5,5,5,6,4
-EMP0310,Neha,Johnson,neha.johnson@nexuscorp.com,MALE,29.0,Finance ,Financial Analyst,"Mar 27, 2020",,No," $89,957.00 ",3,3.0,3.0,TRUE,Single,4,2,5,2,17,1,3
-EMP0438,Olivia,Shetty,olivia.shetty@nexuscorp.com,MALE,33.0,SALES,Sales Executive,2011-07-30,,N,53717,3,1.0,4.0,No,Married,5,3,14,1,8,0,6
-EMP0362,Deepa,Saxena,deepa.saxena@nexuscorp.com,FEMALE,42.0,FINANCE,Accountant,2010-06-02,,no,54671 USD,5,4.0,2.0,0,Single,1,0,15,10,18,3,3
-EMP0355,Kavya,Gandhi,kavya.gandhi@nexuscorp.com,,41.0, Human Resources ,HR Generalist,31-12-2015,,NO,38175,3.0,2.0,,Yes,SINGLE,4,0,9,7,2,1,1
-EMP0570,Shreya,Gupta,shreya.gupta@nexuscorp.com,MALE,45.0,Human Resources,HR Generalist,18-07-2010,,NO," $47,647.00 ",4,2.0,2.0,YES,single,3,0,15,4,12,2,4
-EMP0422,Sahil,Kapoor,sahil.kapoor@nexuscorp.com,MALE,30.0,,Engineering Manager,2024/12/08 18:50:38,"Apr 16, 2025",Yes,117894,4,1.0,4.0,TRUE,Divorced,4,2,1,1,9,3,5
-EMP0192,Siddharth,Rao,siddharth.rao@nexuscorp.com,M,32.0,r&d,Product Researcher,"Aug 15, 2019",,N,"81,339",3,3.0,3.0,FALSE,Divorced,5,0,6,4,7,3,0
-EMP0442,Shreya,Mehta,shreya.mehta@nexuscorp.com,M,29.0,it,IT Support Specialist,08/03/2020,,N,"$37,586",2,4.0,2.0, no ,divorced,2,0,5,1,11,2,1
-EMP0378,Deepa,Joshi,deepa.joshi@nexuscorp.com,M,27.0,human resources,Recruiter,01/29/2020,,N,30 332,4,2.0,4.0,Yes,Divorced,2,1,5,1,8,1,3
-EMP0059,Daniel,Menon,daniel.menon@nexuscorp.com,M,33.0,HR,HR Generalist,01/04/2011,,N,"$42,869",3,4.0,1.0, no ,Single,1,1,14,8,21,2,2
-EMP0386,Nikhil,Taylor,nikhil.taylor@nexuscorp.com,M,21.0,HR,HR Manager,"Aug 24, 2014",,No,77475 USD,4,,1.0,0,Divorced,3,3,11,2,13,3,1
-EMP0354,Aarav,Verma,aarav.verma@nexuscorp.com,FEMALE,28.0,Sales,Sales Manager,2020/04/23 04:03:04,,N,,2,2.0,2.0,0,Married,5,0,5,4,4,1,5
-EMP0455,Aisha,Patel,aisha.patel@nexuscorp.com,M,28.0,R&D,R&D Engineer,"Mar 09, 2010",,no,"$55,742",4,,2.0,Yes,Single,5,0,15,2,18,5,1
-EMP0559,Lakshmi,Mishra,lakshmi.mishra@nexuscorp.com,male,30.0,Sales,Sales Manager,07/15/2024,,NO,95 850,3,1.0,4.0,TRUE,divorced,4,2,1,1,10,0,2
-EMP0276,Rohan,Mishra,rohan.mishra@nexuscorp.com,MALE,33.0,Sales,Sales Executive,"Aug 11, 2012",,N,"67,129",3.0,3.0,3.0,YES,single,1,1,13,13,22,0,1
-EMP0606,Harini,Joshi,harini.joshi@nexuscorp.com,female,38.0,Engineering,DevOps Engineer,2016-12-05,,no,,5,4.0,3.0, yes ,SINGLE,1,1,9,0,22,2,5
-EMP0161,Varun,Kapoor, VARUN.KAPOOR@NEXUSCORP.COM ,female,37.0,finance,Financial Analyst,2013-12-24,"Sep 15, 2020",YES,67 838,4,3.0,4.0,1,Married,2,3,12,0,6,3,1
-EMP0556,Vivek,Johnson,vivek.johnson@nexuscorp.com,F,30.0,human resources,HR Manager,2023-01-26,,no,77 459,3,4.0,4.0, yes ,SINGLE,1,0,2,0,12,3,5
-EMP0060,Vivek,Dubey,vivek.dubey@nexuscorp.com,M,44.0,r&d,Research Scientist,2012-09-24,,N,87 816,4,4.0,1.0,FALSE,Divorced,5,2,13,3,16,4,4
-EMP0464,Deepa,Srinivasan,deepa.srinivasan@nexuscorp.com,F,30.0,Engineering,DevOps Engineer,06/21/2011,,NO,63109 USD,Below Average,2.0,1.0, no ,divorced,4,1,14,8,1,3,4
-EMP0477,Sneha,Jain,sneha.jain@nexuscorp.com,MALE,30.0,engineering,DevOps Engineer,09/01/2019,"Dec 30, 2023",Y,75837,3,4.0,3.0,1,Married,5,2,6,4,23,1,0
-EMP0366,Sourav,Joshi,sourav.joshi@nexuscorp.com,M,38.0,ENGINEERING,Software Engineer,2011-10-09,,NO," $74,361.00 ",3,4.0,1.0,Yes,single,1,3,14,1,12,2,5
-EMP0512,Pooja,Varma,pooja.varma@nexuscorp.com,Female,33.0, Human Resources ,HR Generalist,01-10-2014,,No,44 929,3,3.0,4.0,1,divorced,1,3,11,5,9,1,5
-EMP0014,Emily,Johnson,emily.johnsonnexuscorp.com,female,26.0,Marketing,Brand Manager,2011-08-19,,No,95 533,5,2.0,2.0,Yes,single,5,0,14,2,17,1,4
-EMP0407,Sofia,Verma,sofia.verma@nexuscorp.com,M,31.0,marketing,Marketing Specialist,2013-01-10,,no,"$55,760",3.0,,3.0,1,Divorced,5,1,12,7,8,4,2
-EMP0590,Maria,Saxena,maria.saxena@nexuscorp.com,M,37.0,Marketing,Marketing Specialist,04/20/2024,"May 23, 2025",YES,"$54,555",3,4.0,3.0,0,Married,3,1,1,0,29,2,3
-EMP0369,Kabir,Gupta,kabir.gupta@nexuscorp.com,M,38.0, Sales ,Sales Executive,"Apr 12, 2014",,No,57497,4,2.0,4.0,Yes,Divorced,3,0,11,10,16,4,0
-EMP0104,Ritu,Mehta,ritu.mehta@nexuscorp.com,male,51.0,sales,Sales Executive,08-06-2017,,NO," $54,899.00 ",5,4.0,2.0,NO,SINGLE,4,2,8,4,7,4,6
-EMP0155,James,Agarwal,james.agarwal@nexuscorp.com,FEMALE,32.0,marketing,Content Strategist,2010/02/10 04:32:57,,No," $49,469.00 ",,3.0,1.0,NO,SINGLE,1,0,15,7,9,2,4
-EMP0561,Kabir,Smith,kabir.smith@,M,27.0,,DevOps Engineer,2011-05-21,,no,63776,4,4.0,4.0,1,married,1,3,14,10,23,2,1
-EMP0461,Chetan,Garcia,chetan.garcia@nexuscorp.com,male,39.0,Finance,Accountant,12/02/2023,10-01-2025,Yes," $50,323.00 ",5,1.0,3.0,1,single,3,1,2,2,17,3,4
-,Hiro,Patel,hiro.patel@nexuscorp.com,male,40.0,Sales,Sales Executive,2015/01/08 03:46:57,,No,60 539,,4.0,1.0, yes ,married,5,3,10,6,3,3,5
-EMP0402,Kavya,Taylor,kavya.taylor@nexuscorp.com,Male,53.0,sales,Account Manager,2016/05/27 04:31:57,,No,"$73,554",Good,2.0,4.0,Yes,Divorced,5,2,9,0,2,2,3
-EMP0435,Kavya,Kapoor,kavya.kapoor@nexuscorp.com,Male,44.0,ENGINEERING,DevOps Engineer,2020-10-30,,no,"$100,755",3,2.0,3.0,FALSE,SINGLE,1,2,5,2,1,1,0
-EMP0240,Wei,Martin,wei.martin@nexuscorp.com,Female,21.0,HR,HR Generalist,2014-12-10,,No,49521 USD,4,4.0,2.0,Yes,single,5,3,11,5,14,1,3
-EMP0057,Farhan,Iyer,farhan.iyer@nexuscorp.com,female,30.0,Research and Development,Product Researcher,10/10/2013,,no,72 272,3,3.0,, no ,divorced,5,0,12,2,23,3,3
-EMP0449,Emily,Sharma,emily.sharma@nexuscorp.com,Male,,Research and Development,Research Scientist,11/24/2019,,no,58581,4,4.0,4.0, no ,divorced,1,0,6,2,12,2,5
-EMP0453,Naveen,Mehta,naveen.mehta@nexuscorp.com,M,32.0,Engg,Engineering Manager,2012-03-09,,NO,"$129,958",,2.0,,Yes,single,4,0,13,13,11,2,5
-EMP0243,Nikhil,Agarwal,nikhil.agarwal@nexuscorp.com,Female,38.0,Research & Development,Research Scientist,02-11-2011,10/05/2019,YES,"80,535",5,2.0,3.0,YES,Married,1,3,14,14,11,0,0
-EMP0018,Siddharth,Yadav,siddharth.yadav@nexuscorp.com,Female,22.0,Engineering,Engineering Manager,24-04-2011,30-10-2022,yes,108 805,5,4.0,2.0,FALSE,SINGLE,4,3,14,7,4,2,5
-EMP0272,Aarav,Patel,aarav.patel@nexuscorp.com,MALE,,it,Systems Administrator,03/12/2020,,NO,67701 USD,3,2.0,1.0,NO,married,1,3,5,4,10,1,1
-EMP0339,Rakesh,Johnson,rakesh.johnson@,Female,41.0,human resources,Recruiter,2016-01-27,,N,45182,2,1.0,3.0,TRUE,married,3,1,9,3,16,3,0
-EMP0061,Varun,Pillai,varun.pillai@nexuscorp.com,Female,32.0, Sales ,Sales Executive,"Jun 04, 2024",,NO,53842,3,3.0,2.0,YES,married,4,0,1,0,6,1,5
-EMP0002,Vivek,Varma,vivek.varma@nexuscorp.com,male,46.0,r&d,R&D Engineer,27-11-2016,"Jan 01, 2018",no,"$70,246",4,4.0,2.0, no ,single,1,2,9,0,15,3,1
-EMP0447,Deepa,Gupta,deepa.gupta@nexuscorp.com,male,38.0, Sales ,Account Manager,"Nov 08, 2021",,N,"59,060",4,4.0,3.0,Yes,Divorced,2,1,4,4,15,2,1
-EMP0540,Farhan,Jain,farhan.jain@nexuscorp.com,female,32.0,Engg,Engineering Manager,2013-02-04,,NO,,4,3.0,4.0,TRUE,married,3,0,12,1,12,2,5
-EMP0027,Emily,Nanda,emily.nanda@nexuscorp.com,female,43.0,Research & Development,R&D Engineer,16-09-2013,2020/12/24 12:22:44,YES," $34,978.00 ",3,1.0,4.0,YES,divorced,3,3,12,2,8,4,4
-EMP0179,Sahil,Lee,sahil.lee@nexuscorp.com,MALE,36.0,human resources,HR Manager,"Oct 03, 2014",07/02/2017,YES," $74,523.00 ",3,2.0,3.0, yes ,Single,2,0,11,0,11,1,5
-EMP0263,Michael,Kulkarni,michael.kulkarni@nexuscorp.com,FEMALE,33.0,MARKETING,Brand Manager,02/20/2017,,N,81730 USD,5,3.0,4.0,No,divorced,1,1,8,3,13,4,2
-EMP0130,Shreya,Mehta,shreya.mehta@nexuscorp.com,F,30.0,R&D,R&D Engineer,2021-04-01,,N,"$85,865",60%,1.0,3.0,TRUE,SINGLE,3,2,4,0,22,4,5
-EMP0341,Uday,Nanda,uday.nanda@nexuscorp.com,M,33.0,marketing,Marketing Specialist,18-03-2022,,No,38 980,,3.0,3.0,FALSE,divorced,2,0,3,3,12,1,0
-EMP0363,Rahul,Varma,rahul.varma@nexuscorp.com,female,35.0,marketing,Brand Manager,2010-02-13,,NO," $105,570.00 ",3,1.0,, no ,single,3,1,15,5,1,1,5
-EMP0338,Chetan,Varma,chetan.varma@nexuscorp.com,female,39.0,human resources,HR Generalist,06/11/2010,,NO,"51,841",4,4.0,2.0,NO,single,4,1,15,4,14,1,6
-EMP0614,Tanvi,Garcia,tanvi.garcia@nexuscorp.com,male,42.0,r&d,R&D Engineer,24-10-2021,,N,"$46,871",5,3.0,2.0,NO,married,3,0,4,0,1,1,0
-EMP0588,Farhan,Chandra,farhan.chandra@nexuscorp.com,FEMALE,,Finance ,Accountant,27-04-2015,,NO," $53,389.00 ",3,2.0,2.0,Yes,single,4,3,10,7,8,4,2
-EMP0589,Sofia,Yadav,sofia.yadav@,male,40.0, Human Resources ,Recruiter,12/23/2019,2025/10/11 02:33:20,Y,45270,5.0,2.0,1.0,1,SINGLE,4,1,6,6,15,2,4
-EMP0011,Naveen,Singh,naveen.singh@nexuscorp.com,FEMALE,47.0,FINANCE,Finance Manager,"Jul 21, 2023",,N,117158 USD,3,2.0,3.0,No,Single,3,0,2,2,14,1,0
-EMP0201,Sofia,Shah,sofia.shah@nexuscorp.com,,16.0,Sales,Sales Executive,12/03/2013,,NO,"63,794",4,3.0,, yes ,Single,4,3,12,7,6,5,1
-EMP0508,Rohan,Yadav,rohan.yadav@nexuscorp.com,Female,35.0,engineering,Software Engineer,2014-02-26,,no,74 475,4,2.0,1.0,Yes,Divorced,2,0,11,2,19,2,3
-EMP0372,Varun,Pillai,varun.pillai@nexuscorp.com,female,45.0,human resources,HR Manager,"Jul 01, 2011",,No," $96,807.00 ",2,1.0,3.0,Yes,SINGLE,3,0,14,13,2,1,6
-EMP0171,Vidya,Gandhi,vidya.gandhi@nexuscorp.com,Female,37.0, Sales ,Sales Manager,2023-03-12,,no,"$99,854",4.0,,1.0,1,,5,3,2,2,10,2,5
-EMP0129,Akash,Wang,akash.wangnexuscorp.com,F,42.0,r&d,Product Researcher,"Sep 05, 2012",,N,83742,5,1.0,3.0,0,married,4,3,13,3,8,1,1
-EMP0100,Olivia,Wang,olivia.wang@nexuscorp.com,Male,43.0,sales,Account Manager,2025-01-11,,N,"64,914",Average,1.0,3.0,TRUE,Single,4,0,0,0,23,2,1
-EMP0128,Divya,Wang,divya.wangnexuscorp.com,MALE,40.0,MARKETING,Content Strategist,09/05/2024,,NO,"$32,984",4,4.0,3.0, yes ,Divorced,4,2,1,1,24,3,0
-EMP0536,Neha,Sinha,neha.sinha@nexuscorp.com,male,34.0,,Content Strategist,"Jan 15, 2019",,N,48959 USD,3,1.0,1.0,0,single,3,1,6,1,15,1,5
-EMP0261,Hiro,Kulkarni,hiro.kulkarni@nexuscorp.com,Female,30.0,finance,Accountant,02/11/2017,,no,"50,897",3,2.0,4.0,Yes,Single,1,0,8,8,5,1,0
-EMP0227,Pooja,Wang,pooja.wangnexuscorp.com,female,47.0,it,IT Support Specialist,2016/05/12 23:39:45,,N,31251,3,3.0,4.0, no ,Single,2,3,9,5,13,2,3
-EMP0139,Naveen,Rao,naveen.rao@nexuscorp.com,M,23.0,IT,IT Support Specialist,2021-12-31,,N," $40,187.00 ",4,1.0,1.0,Yes,married,4,2,3,3,4,6,5
-EMP0215,Deepa,Bansal,deepa.bansal@nexuscorp.com,female,39.0,Mktg,Marketing Specialist,04-01-2024,,no,,4,4.0,1.0,NO,Divorced,1,1,1,0,4,3,0
-EMP0090,Daniel,Yadav,daniel.yadav@nexuscorp.com,male,36.0,Engg,Engineering Manager,07/30/2010,,NO," $119,334.00 ",Average,3.0,4.0,1,married,4,1,15,6,18,1,3
-EMP0199,Hiro,Saxena,hiro.saxena@nexuscorp.com,male,38.0,finance,Finance Manager,2013-01-19,,NO,90718 USD,3,3.0,2.0, no ,single,5,2,12,4,10,2,0
-EMP0619,Sofia,Wang,sofia.wang@nexuscorp.com,Female,36.0,engineering,DevOps Engineer,2024-02-14,,no,84548,Average,2.0,2.0,No,SINGLE,5,1,1,1,10,1,6
- EMP0412 ,Aditi,Taylor,aditi.taylor@nexuscorp.com,Male,43.0,Research and Development,Product Researcher,02/27/2020,,No,999999,2,4.0,4.0,TRUE,Divorced,1,0,5,5,8,3,0
-EMP0509,Bhavna,Patel,bhavna.patel@nexuscorp.com,Male,35.0,finance,Accountant,13-10-2010,,NO,47693,3,4.0,3.0,No,married,3,2,15,15,19,1,4
-EMP0328,Rohan,Tiwari,rohan.tiwari@nexuscorp.com,female,32.0,Human Resources,Recruiter,21-07-2010,,NO,"31,568",4,2.0,4.0,YES,single,2,0,15,2,1,0,5
-EMP0406,Vikram,Bansal,vikram.bansal@nexuscorp.com,M,41.0,Finance,Finance Manager,09/25/2017,,no,,,1.0,2.0, no ,married,4,2,8,6,12,2,2
-EMP0513,Shreya,Kumar,shreya.kumar@nexuscorp.com,FEMALE,27.0,R&D,R&D Engineer,28-09-2014,,N,95785,4,1.0,4.0,0,single,5,2,11,3,1,2,4
-EMP0599,Wei,Khan,wei.khan@nexuscorp.com,Female,33.0, Sales ,Sales Manager,2018/10/03 15:51:44,,No,117369 USD,,1.0,1.0,FALSE,married,5,2,7,6,24,2,4
-EMP0475,Daniel,Nguyen,daniel.nguyen@nexuscorp.com,Female,39.0,Research & Development,Product Researcher,"Aug 03, 2015",23-06-2024,YES,"$70,529",3,4.0,4.0,TRUE,divorced,3,3,10,5,2,1,0
-EMP0542,Nikhil,Shah,nikhil.shah@nexuscorp.com,male,40.0,Finance ,Finance Manager,2014/02/23 09:50:10,"Jun 08, 2022",Y," $87,548.00 ",5,4.0,1.0, yes ,Married,4,3,11,4,11,3,1
-EMP0347,Zara,Shetty,zara.shetty@nexuscorp.com,female,34.0,Research and Development,Product Researcher,12-07-2018,,N,"69,193",4,2.0,1.0, no ,Divorced,2,0,7,5,24,6,6
-EMP0178,Rahul,Nanda,rahul.nanda@nexuscorp.com,male,53.0,engineering,Software Engineer,2012/07/01 18:05:49,,no,100 463,4,1.0,2.0,Yes,single,2,0,13,8,19,5,3
-EMP0390,Uday,Nguyen,uday.nguyen@nexuscorp.com,male,25.0,Research and Development,Product Researcher,16-08-2016,,NO,0,3,,1.0,Yes,Married,2,1,9,3,2,5,3
-EMP0168,Rohan,Sharma,rohan.sharmanexuscorp.com,M,26.0,Marketing,Marketing Specialist,27-12-2023,,no,43762 USD,4,3.0,1.0, no ,single,1,2,2,1,9,4,3
-EMP0333,Vikram,Sinha,vikram.sinha@nexuscorp.com,FEMALE,31.0,sales,Sales Manager,2011-07-20,2022/10/24 20:13:28,YES," $83,684.00 ",3,4.0,3.0,YES,divorced,5,2,14,3,8,4,4
-EMP0076,Kiran,Menon,kiran.menon@nexuscorp.com,M,44.0,r&d,Product Researcher,2020-04-07,,N,"$59,242",Good,3.0,4.0,FALSE,Single,2,2,5,4,2,1,4
-EMP0148,Harini,Patel,harini.patel@nexuscorp.com,M,36.0,ENGINEERING,Engineering Manager,"Apr 29, 2024",,No," $105,365.00 ",3,3.0,4.0, no ,Married,2,2,1,1,1,2,0
-EMP0335,Sofia,Garcia,sofia.garcia@nexuscorp.com,male,45.0,marketing,Marketing Specialist,"Feb 06, 2017",,no," $53,256.00 ",4.0,2.0,4.0,TRUE,SINGLE,5,1,8,4,14,1,3
-EMP0159,Ananya,Clark,ananya.clark@nexuscorp.com,female,42.0,Marketing,Content Strategist,"Jan 11, 2022",,N," $53,442.00 ",4,4.0,1.0,NO,Single,4,0,3,3,18,1,4
-EMP0562,Ishaan,Chandra,ishaan.chandra@nexuscorp.com,MALE,38.0,r&d,R&D Engineer,"Nov 16, 2012",,No,88 223,,2.0,1.0,NO,SINGLE,5,1,13,4,10,1,6
-EMP0427,Chetan,Gupta,chetan.gupta@nexuscorp.com,female,45.0,,Recruiter,"Nov 10, 2018",,no,"$50,823",4,1.0,3.0, yes ,Divorced,3,3,7,1,7,5,5
-EMP0235,Vidya,Taylor,vidya.taylor@nexuscorp.com,male,35.0,MARKETING,Content Strategist,2010/09/21 11:44:57,,NO,54914 USD,4,2.0,4.0, no ,divorced,4,2,15,10,5,3,2
-EMP0410,Tanvi,Nanda,tanvi.nanda@nexuscorp.com,F,31.0,engineering,Software Engineer,"Sep 01, 2019",,N," $109,383.00 ",2,3.0,4.0,NO,divorced,5,3,6,1,14,2,6
-EMP0211,Gaurav,Tiwari,gaurav.tiwari@nexuscorp.com,male,30.0,sales,Sales Manager,2021-07-15,,N,84590 USD,Good,1.0,2.0,YES,single,1,2,4,0,6,1,3
-EMP0409,Tanvi,Garcia,tanvi.garcia@nexuscorp.com,Female,41.0,Finance,Accountant,2023-12-11,,N,65567 USD,3,1.0,1.0, no ,Divorced,3,0,2,2,4,4,3
-EMP0485,Akash,Mishra,akash.mishra@nexuscorp.com,M,25.0,r&d,Research Scientist,05/22/2019,,N,"$84,842",4,3.0,4.0,FALSE,Single,4,1,6,4,11,2,4
-EMP0195,Ritu,Verma,ritu.verma@nexuscorp.com,Female,44.0,ENGINEERING,DevOps Engineer,2024/09/18 20:41:40,,No,"90,520",3,3.0,3.0, yes ,SINGLE,1,1,1,0,9,3,1
-EMP0165,Rohan,Gupta,rohan.gupta@nexuscorp.com,female,39.0,r&d,Research Scientist,19-04-2020,26-08-2020,yes,"$100,619",3,2.0,,TRUE,Divorced,4,0,5,0,16,0,4
-EMP0041,Isha,Gandhi,isha.gandhi@nexuscorp.com,male,26.0,I.T.,IT Support Specialist,2012-03-24,,no,42 456,2,2.0,1.0,Yes,Single,5,0,13,12,24,1,4
-EMP0446,Kavya,Agarwal,kavya.agarwal@nexuscorp.com,FEMALE,46.0,Sales,Sales Manager,2015/05/04 11:08:53,,No,"119,281",5,4.0,2.0,TRUE,married,4,1,10,10,28,1,3
-EMP0483,Kiran,Singh,kiran.singh@nexuscorp.com,MALE,37.0,Sales,Account Manager,17-04-2017,,No,93162,3.0,4.0,1.0,Yes,married,3,0,8,8,1,0,1
-EMP0005,Sahil,Reddy,sahil.reddy@nexuscorp.com,MALE,41.0,IT,IT Support Specialist,05/04/2016,,No,"$36,995",3,2.0,1.0,1,Divorced,1,3,9,9,15,1,5
-EMP0223,Isha,Malhotra,isha.malhotra@nexuscorp.com,female,28.0, Human Resources ,Recruiter,"Jan 31, 2017",,no,"40,209",60%,,3.0,No,married,1,3,8,1,11,2,3
-EMP0023,Aisha,Yadav,aisha.yadav@nexuscorp.com,Female,32.0,sales,Sales Manager,28-12-2012,,NO,"$124,425",2,3.0,1.0,1,single,1,2,13,1,15,2,2
-EMP0248,Rahul,Clark,rahul.clark@nexuscorp.com,male,46.0,IT,Systems Administrator,27-12-2018,,N,"$38,969",3.0,1.0,3.0,Yes,Single,2,3,7,5,6,1,1
-EMP0032,Arjun,Kapoor,arjun.kapoor@nexuscorp.com,F,30.0,engineering,Engineering Manager,2014-02-14,,NO,"129,678",2,4.0,4.0,FALSE,Single,1,1,11,10,13,5,0
-EMP0122,Rohan,Sharma, ROHAN.SHARMA@NEXUSCORP.COM ,F,46.0,Finance ,Finance Manager,"Aug 11, 2014",,No,134672,3,2.0,2.0,No,divorced,1,2,11,2,29,0,2
-EMP0465,Deepa,Dubey,deepa.dubey@nexuscorp.com,female,37.0,Sales,Account Manager,2021/06/21 16:51:25,29-01-2023,yes,80 474,4,3.0,2.0,FALSE,married,3,3,4,4,5,2,0
-EMP0555,Yash,Kapoor,yash.kapoor@nexuscorp.com,Male,49.0,MARKETING,Content Strategist,,,N,47588,5.0,4.0,1.0,YES,,2,1,7,4,10,1,5
-EMP0616,Ishaan,Srinivasan,ishaan.srinivasan@nexuscorp.com,male,31.0,r&d,Product Researcher,2010-02-21,,no,42847,3,1.0,2.0,No,Married,3,0,15,8,27,4,1
-EMP0022,Michael,Bansal,michael.bansal@nexuscorp.com,Female,43.0, Sales ,Sales Executive,"Sep 15, 2022",,N,"40,326",2,3.0,1.0,TRUE,Married,1,2,3,1,10,3,5
-EMP0026,Maria,Gupta,maria.gupta@nexuscorp.com,male,35.0,MARKETING,Content Strategist,05/13/2021,,No,56 027,3.0,3.0,2.0, yes ,married,3,0,4,0,16,1,0
-EMP0102,Harini,Patel,harini.patel@nexuscorp.com,F,33.0,Finance ,Accountant,2016-06-02,,no," $50,942.00 ",5,,2.0,FALSE,Married,2,2,9,2,1,0,3
-EMP0575,Yash,Chandra,yash.chandra@nexuscorp.com,M,21.0,HR,HR Manager,"Dec 03, 2010",03/21/2014,Yes,102732,4,,3.0, yes ,SINGLE,5,3,15,12,8,3,5
-EMP0353,Manish,Kapoor,manish.kapoor@nexuscorp.com,MALE,31.0,Engineering,DevOps Engineer,2010/08/14 02:51:59,,NO,60 975,3,,4.0,NO,Divorced,3,1,15,1,10,0,2
-EMP0553,Isha,Taylor,isha.taylor@nexuscorp.com,Male,31.0,finance,Accountant,2024-04-25,09/20/2025,Y,"43,631",,4.0,2.0,TRUE,Divorced,4,3,1,1,6,3,1
-EMP0466,Lakshmi,Jain,lakshmi.jain@nexuscorp.com,M,35.0, Sales ,Sales Manager,"Jan 15, 2019",,No,96 581,Average,4.0,1.0, no ,Single,2,1,6,0,4,0,5
-EMP0250,Manish,Singh,manish.singh@nexuscorp.com,M,28.0,Finance,Financial Analyst,19-02-2013,"Mar 05, 2024",yes,66 119,Below Average,,3.0,Yes,married,3,1,12,6,3,1,6
-EMP0105,Chen,Kapoor,chen.kapoor@nexuscorp.com,F,41.0,Human Resources,HR Generalist,04-02-2013,,no,"$50,968",3,1.0,2.0,TRUE,Divorced,1,2,12,5,14,2,4
-EMP0400,Aisha,Lee, AISHA.LEE@NEXUSCORP.COM ,M,34.0,Engg,DevOps Engineer,06-11-2024,,No,82699,3.0,2.0,4.0,TRUE,single,2,3,1,1,10,4,1
-EMP0236,Meera,Nguyen,meera.nguyen@nexuscorp.com,M,34.0,Research & Development,R&D Engineer,21-01-2023,17-01-2024,Yes,"78,240",Average,1.0,,1,,3,3,2,1,17,3,5
-EMP0210,Rakesh,Khan,rakesh.khan@nexuscorp.com,F,21.0,Sales,Sales Manager,2025-05-30,,N,102460,3,3.0,4.0,0,Married,1,0,0,0,6,0,6
-EMP0374,Siddharth,Garcia,siddharth.garcia@nexuscorp.com,FEMALE,33.0,Mktg,Marketing Specialist,10/05/2011,,no,57 958,3,3.0,4.0,TRUE,single,3,3,14,11,12,1,6
-EMP0316,Kavya,Patel,kavya.patel@nexuscorp.com,male,46.0,Marketing,Brand Manager,"Jul 04, 2024",,No,"79,605",3,2.0,4.0,NO,married,1,0,1,0,24,2,4
-EMP0462,Nikhil,Wilson,nikhil.wilson@nexuscorp.com,female,29.0,r&d,Product Researcher,2011-10-02,,No,65 901,Average,1.0,2.0,TRUE,Divorced,4,3,14,11,8,1,5
-EMP0492,Siddharth,Menon,siddharth.menon@nexuscorp.com,male,36.0,ENGINEERING,DevOps Engineer,08/28/2011,,no,75607 USD,3,1.0,3.0,1,SINGLE,1,3,14,13,12,3,2
-EMP0534,Emily,Agarwal,emily.agarwal@nexuscorp.com,Female,34.0,I.T.,IT Support Specialist,"May 07, 2014",,No,48992,4,1.0,3.0,Yes,Married,5,3,11,4,15,4,3
-EMP0566,Zara,Bansal,zara.bansal@nexuscorp.com,F,22.0,Research & Development,Product Researcher,2012-04-09,"May 26, 2022",yes,72 812,4,3.0,4.0,No,divorced,1,3,13,2,18,4,5
-EMP0523,Ananya,Reddy,ananya.reddy@nexuscorp.com,female,38.0,Engg,Software Engineer,07/30/2021,,N,97381 USD,4,1.0,2.0,1,single,4,3,4,1,10,1,4
-EMP0547,Nikhil,Agarwal,nikhil.agarwal@nexuscorp.com,female,37.0,Engg,Engineering Manager,12/26/2021,,no,99953,4,4.0,3.0,NO,Married,3,3,4,1,14,2,1
-EMP0521,Olivia,Taylor,olivia.taylor@nexuscorp.com,FEMALE,31.0,R&D,Product Researcher,"Jun 05, 2018",,no,"$55,580",4,2.0,3.0,FALSE,divorced,1,2,7,7,24,0,5
-EMP0306,Sneha,Mishra,sneha.mishra@nexuscorp.com,FEMALE,28.0, Sales ,Account Manager,25-07-2021,,No,85 644,3,1.0,4.0,1,Single,5,0,4,2,11,2,6
-EMP0313,Sahil,Wang,sahil.wang@nexuscorp.com,FEMALE,25.0,FINANCE,Financial Analyst,2016/08/09 16:53:10,,NO,"70,434",Good,1.0,2.0,TRUE,married,5,2,9,4,18,2,6
-EMP0579,Ishaan,Lee,ishaan.lee@nexuscorp.com,M,28.0,it,IT Support Specialist,"Apr 03, 2017",,N,40 401,3,1.0,3.0,YES,Married,2,3,8,3,19,3,5
-EMP0460,Chen,Wang,chen.wang@nexuscorp.com,FEMALE,40.0,Mktg,Brand Manager,2021-03-16,,No,"$62,711",5,1.0,1.0,YES,married,4,1,4,3,16,4,0
-EMP0141,Varun,Shah,varun.shah@nexuscorp.com,M,34.0,Engineering,Engineering Manager,"May 09, 2018",10/08/2024,Y,94 736,,4.0,4.0,No,Single,1,2,7,0,11,4,4
-EMP0576,Chetan,Taylor,chetan.taylor@nexuscorp.com,female,40.0,Finance,Finance Manager,10-12-2020,,N,,2,1.0,2.0,No,SINGLE,5,3,5,4,21,1,3
-EMP0514,Emily,Martin,emily.martin@nexuscorp.com,male,29.0,Research & Development,Research Scientist,2016-08-28,,no,,3,3.0,4.0,FALSE,SINGLE,5,3,9,4,2,4,1
-EMP0286,Rohit,Dubey,rohit.dubey@nexuscorp.com,male,33.0,Research & Development,Product Researcher,2016/12/04 11:14:40,2024-07-26,Y,84 172,3.0,4.0,3.0,Yes,married,2,3,9,1,6,0,2
-EMP0605,Hiro,Malhotra,hiro.malhotra@nexuscorp.com,FEMALE,26.0,sales,Account Manager,14-04-2020,,No,73424,3,,2.0,TRUE,SINGLE,1,3,5,3,5,5,4
-EMP0019,Zara,Saxena,zara.saxena@nexuscorp.com,FEMALE,21.0,Engineering,Software Engineer,2012-02-27,2023/05/03 07:23:31,Y,57225 USD,5,2.0,3.0,No,divorced,4,1,13,5,8,4,5
-EMP0563,Zara,Smith,zara.smith@nexuscorp.com,Female,47.0,Marketing,Content Strategist,2016-09-22,,No," $43,374.00 ",4,3.0,3.0,TRUE,SINGLE,5,1,9,5,6,8,1
-EMP0436,Akash,Pillai,akash.pillai@nexuscorp.com,MALE,21.0,Information Technology,Systems Administrator,"Dec 30, 2022",,No,"$61,038",4,3.0,4.0,0,Divorced,5,2,3,0,11,1,2
-EMP0329,Meera,Gandhi,meera.gandhi@nexuscorp.com,F,27.0,sales,Account Manager,2019/04/07 17:18:00,,No," $57,936.00 ",3,2.0,3.0, no ,married,4,3,6,1,17,3,6
-EMP0145,Priya,Agarwal,priya.agarwal@nexuscorp.com,FEMALE,24.0,sales,Sales Executive,2023-08-25,,N,50836,Average,1.0,3.0, no ,single,1,0,2,0,1,2,1
-EMP0087,Siddharth,Wilson,siddharth.wilson@nexuscorp.com,F,,Engg,Software Engineer,"Sep 09, 2023",,No," $56,743.00 ",,2.0,3.0,NO,SINGLE,5,3,2,1,10,2,4
-EMP0620,Chen,Verma,chen.verma@nexuscorp.com,F,21.0,SALES,Sales Manager,22-10-2017,04-06-2024,yes,85477 USD,3,3.0,2.0, yes ,Divorced,4,1,8,3,1,1,3
-EMP0585,Chen,Sharma,chen.sharma@nexuscorp.com,F,26.0,Sales,Account Manager,2011/09/26 14:07:40,,No,56146,3,4.0,2.0, no ,single,3,3,14,2,10,2,6
-EMP0478,Divya,Varma,divya.varma@nexuscorp.com,M,30.0,ENGINEERING,Software Engineer,2011/11/10 19:53:38,,no,"$56,960",4.0,3.0,4.0, yes ,Divorced,5,3,14,10,20,3,5
-EMP0073,Ananya,Gupta,ananya.gupta@nexuscorp.com,FEMALE,41.0, Human Resources ,HR Generalist,08/24/2015,,no,44 928,4,4.0,3.0,TRUE,Married,5,3,10,5,1,2,4
-EMP0288,Naveen,Tiwari,naveen.tiwari@nexuscorp.com,MALE,30.0,Engineering,DevOps Engineer,2011-01-18,,No,110 981,4,1.0,1.0,Yes,Divorced,4,1,14,9,11,1,2
-EMP0490,Vikram,Johnson,vikram.johnson@nexuscorp.com,MALE,31.0,Marketing,Content Strategist,18-02-2024,,No,51603 USD,4,4.0,4.0,TRUE,single,3,1,1,1,22,2,4
-EMP0421,Uday,Taylor,uday.taylor@nexuscorp.com,female,36.0,FINANCE,Accountant,2015/07/23 17:59:40,,No,40955 USD,2,3.0,3.0,FALSE,divorced,5,3,10,2,4,0,5
-EMP0331,Daniel,Yadav,daniel.yadav@nexuscorp.com,FEMALE,42.0,Sales,Sales Manager,2011-08-21,,no,"105,408",Good,2.0,3.0,YES,Single,3,1,14,1,12,1,5
-EMP0261,Hiro,Kulkarni,hiro.kulkarni@nexuscorp.com,Female,30.0,Sales,Accountant,02/11/2017,,no,5089700,3,2.0,4.0,Yes,Single,1,0,8,8,5,1,0
-EMP0340,Vivek,Khan,vivek.khan@nexuscorp.com,MALE,48.0,IT,Systems Administrator,2011/02/28 17:06:34,,no,58 763,4,3.0,3.0,Yes,SINGLE,4,3,14,4,7,1,1
-EMP0350,Hiro,Malhotra,hiro.malhotra@nexuscorp.com,Male,26.0,Mktg,Brand Manager,"Jun 04, 2022",10-10-2022,YES,81 249,3.0,1.0,2.0,Yes,married,4,3,3,3,11,6,0
-EMP0360,Kabir,Srinivasan,kabir.srinivasan@nexuscorp.com,M,30.0,Research and Development,Research Scientist,2018-09-24,,N," $87,323.00 ",3,3.0,1.0, no ,Divorced,3,1,7,6,6,2,5
-EMP0146,Siddharth,Srinivasan,siddharth.srinivasan@nexuscorp.com,Male,57.0,Sales,Financial Analyst,2021/05/11 19:05:00,,no,7635400,3,1.0,3.0, yes ,Married,3,0,4,3,15,2,2
-EMP0015,Uday,Garcia,uday.garcia@nexuscorp.com,FEMALE,38.0,Research & Development,R&D Engineer,2025-04-02,,NO,65258,4,3.0,2.0,Yes,married,1,3,0,0,26,2,1
-EMP0258,Manish,Mehta,manish.mehta@nexuscorp.com,Female,32.0,it,Systems Administrator,03-01-2022,,No,"$58,162",4,,1.0,TRUE,SINGLE,1,3,3,1,17,0,3
-EMP0058,Sofia,Nanda,sofia.nandanexuscorp.com,Male,48.0,R&D,R&D Engineer,2014/12/25 15:02:54,,NO,59444,3,2.0,1.0,Yes,divorced,3,3,11,0,19,1,1
-EMP0502,Vikram,Rao,vikram.rao@nexuscorp.com,M,34.0,marketing,Brand Manager,2011/06/16 09:30:09,,N,"$84,377",4,2.0,3.0,YES,single,5,0,14,9,8,1,2
-EMP0613,Farhan,Srinivasan,farhan.srinivasan@nexuscorp.com,M,21.0,Research and Development,Product Researcher,2021/11/02 21:45:37,,no,"$68,416",4,3.0,2.0,No,single,5,3,4,4,4,2,0
-EMP0110,Sahil,Shah,sahil.shah@nexuscorp.com,Male,45.0,R&D,Product Researcher,14-12-2024,,no,,4.0,2.0,3.0,FALSE,Married,5,0,1,0,13,2,0
-EMP0228,Gaurav,Bansal,gaurav.bansal@nexuscorp.com,female,24.0,R&D,Product Researcher,05/02/2025,,No,74 197,2,1.0,2.0,FALSE,divorced,1,2,0,0,12,0,3
-EMP0580,Yash,Gupta,yash.gupta@nexuscorp.com,M,35.0,sales,Sales Executive,2012/07/02 00:53:33,,N,48477 USD,3,4.0,2.0, no ,single,4,2,13,5,9,2,0
-EMP0474,Tanvi,Desai,tanvi.desai@nexuscorp.com,Female,25.0,Sales,Account Manager,28-06-2012,2021-09-26,yes,47601,Excellent,4.0,,FALSE,SINGLE,4,2,13,6,4,3,4
-EMP0312,Rohit,Patel,rohit.patel@nexuscorp.com,Male,24.0,Research & Development,Product Researcher,"Nov 21, 2016",,no,73 654,,3.0,1.0,1,single,5,1,9,8,5,3,6
-EMP0152,Lakshmi,Nguyen,lakshmi.nguyen@nexuscorp.com,Male,49.0,ENGINEERING,Software Engineer,"Oct 22, 2021",,no,90454 USD,Good,1.0,1.0,NO,Married,3,1,4,0,9,3,2
-EMP0121,Akash,Mehta,akash.mehta@nexuscorp.com,F,43.0,FINANCE,Finance Manager,"Feb 28, 2023",,no," $66,165.00 ",3,,2.0,YES,Married,3,0,2,1,10,1,6
-EMP0085,Ishaan,Saxena,ishaan.saxena@nexuscorp.com,male,45.0,sales,Sales Manager,23-05-2018,,N,"97,495",3,2.0,1.0, yes ,Divorced,4,0,7,4,1,5,6
-EMP0097,Manish,Shah,manish.shah@nexuscorp.com,M,43.0,Finance,Accountant,04/29/2012,,no,"44,454",2,4.0,4.0,1,,5,1,13,0,17,2,5
-EMP0572,Aisha,Bansal, AISHA.BANSAL@NEXUSCORP.COM ,FEMALE,44.0,SALES,Sales Executive,2011/04/08 09:09:04,17-05-2020,Yes,76631,60%,1.0,4.0,1,Single,5,2,14,10,24,1,4
-EMP0174,Priya,Rao,priya.rao@nexuscorp.com,MALE,35.0,Information Technology,IT Support Specialist,2015/12/28 01:45:45,,no," $38,215.00 ",2,2.0,2.0,YES,single,2,1,10,5,1,2,2
-EMP0420,Sahil,Patel,sahil.patel@nexuscorp.com,FEMALE,37.0,Engg,Engineering Manager,10/08/2018,,No,"$156,868",4,2.0,1.0,0,married,1,2,7,4,7,4,4
+EMP0468,Vivek,Bansal,vivek.bansal@nexuscorp.com,,36.0,HR,Recruiter,02/19/2016,,No,50085 USD,5,3.0,,FALSE,SINGLE,1,1,9,9,19,2,4
+EMP0189,Zara,Menon,zara.menon@nexuscorp.com,Male,37.0,Engineering,Software Engineer,"Sep 28, 2017",,no,"$89,731",Good,1.0,1.0,No,Single,3,1,8,2,4,2,4
+EMP0269,Maria,Patel,maria.patel@nexuscorp.com,FEMALE,42.0,Sales,Brand Manager,2013/09/03 20:03:33,,no,15469500,5,3.0,4.0,0,married,1,1,12,8,11,3,2
+EMP0271,Vidya,Reddy,vidya.reddy@nexuscorp.com,FEMALE,29.0,R&D,R&D Engineer,"Jun 22, 2012",,No,88 784,Average,3.0,3.0, no ,,4,2,13,10,15,2,1
+EMP0392,Gaurav,Iyer,gaurav.iyer@nexuscorp.com,female,36.0,Marketing,Brand Manager,2016-12-05,,No,"$81,672",3,3.0,1.0, no ,Divorced,2,0,9,7,11,1,4
+EMP0537,Neha,Bansal,neha.bansal@nexuscorp.com,FEMALE,21.0,FINANCE,Finance Manager,21-04-2020,01/23/2021,Yes,"$116,660",3,2.0,3.0,FALSE,single,1,0,5,2,15,1,2
+EMP0281,Ritu,Rao,ritu.rao@nexuscorp.com,male,30.0,marketing,Brand Manager,2016-05-14,,No," $94,228.00 ",3,2.0,3.0, no ,Single,3,2,9,4,18,3,0
+EMP0213,Olivia,Kumar,olivia.kumar@nexuscorp.com,MALE,22.0,Engg,Engineering Manager,2024/11/10 22:42:21,,NO," $146,254.00 ",3,1.0,,NO,SINGLE,3,1,1,1,12,4,4
+EMP0414,Chen,Singh,chen.singh@,Female,37.0,marketing,Content Strategist,03/03/2025,,no,51269,100%,2.0,2.0,0,Married,5,3,0,0,16,3,1
+EMP0039,Shreya,Chandra,shreya.chandra@nexuscorp.com,Female,39.0,R&D,Research Scientist,2012-02-22,,NO," $126,944.00 ",2,3.0,3.0,1,Divorced,1,2,13,3,4,1,1
+EMP0198,Lakshmi,Saxena,lakshmi.saxena@nexuscorp.com,FEMALE,33.0,Sales,Account Manager,"Jan 03, 2012",,no,99440,3,3.0,2.0, no ,married,4,1,13,13,8,1,4
+EMP0597,Pranav,Joshi,pranav.joshi@nexuscorp.com,male,33.0,Sales,Sales Executive,2017-07-30,,no," $60,840.00 ",3.0,2.0,2.0,0,SINGLE,1,1,8,0,25,3,2
+EMP0282,Sneha,Patel,sneha.patel@nexuscorp.com,Male,32.0,HR,Recruiter,"Oct 31, 2014",,N,"46,476",3,2.0,,NO,single,4,1,11,1,17,1,2
+EMP0006,Varun,Pillai,varun.pillai@nexuscorp.com,Male,24.0, Human Resources ,Recruiter,03-11-2021,02/09/2022,Y,41 825,3,2.0,2.0,NO,,1,0,4,2,15,1,6
+EMP0273,Rahul,Kulkarni,rahul.kulkarni@nexuscorp.com,female,21.0,human resources,HR Manager,2022-10-23,,NO,89992,4,2.0,2.0,No,Divorced,3,2,3,0,15,2,0
+EMP0303,Vikram,Kapoor,vikram.kapoor@nexuscorp.com,Male,36.0,Information Technology,Systems Administrator,2016-08-06,,N,"79,155",5,2.0,2.0,TRUE,Single,2,2,9,2,5,2,5
+EMP0612,Pooja,Patel,pooja.patel@,male,29.0,I.T.,IT Support Specialist,2020/11/27 22:04:18,,No,51821 USD,2,3.0,3.0,No,Single,3,2,5,1,3,1,4
+EMP0154,Pranav,Pillai,pranav.pillai@nexuscorp.com,M,21.0,Research & Development,R&D Engineer,12-08-2021,,N,106 560,3.0,,3.0,No,SINGLE,2,1,4,4,13,3,5
+EMP0429,Naveen,Malhotra,naveen.malhotra@nexuscorp.com,FEMALE,50.0,ENGINEERING,DevOps Engineer,2014/08/29 01:49:57,,N,"109,161",3,4.0,3.0,No,Divorced,1,1,11,6,22,1,0
+EMP0367,Harini,Chandra,harini.chandra@nexuscorp.com,female,37.0,Sales,Finance Manager,28-07-2010,,NO,14295700,4,4.0,4.0,No,Single,5,2,15,14,20,3,1
+EMP0221,Rohan,Taylor,rohan.taylor@nexuscorp.com,F,34.0,SALES,Sales Executive,2014/06/29 17:48:26,2017/05/03 13:36:45,Y,70 102,5,1.0,2.0,0,married,2,0,11,4,12,1,0
+EMP0551,Isha,Srinivasan,isha.srinivasan@nexuscorp.com,M,44.0,Finance,Finance Manager,"Apr 26, 2010",,N,142562,4,,4.0,NO,single,2,0,15,7,15,3,2
+EMP0343,Vidya,Gupta,vidya.gupta@nexuscorp.com,Female,34.0,Research & Development,Research Scientist,12/17/2013,,No,96267,Excellent,4.0,3.0, no ,Divorced,3,1,12,9,10,1,4
+EMP0505,Sourav,Brown,sourav.brown@nexuscorp.com,F,27.0,sales,Sales Executive,26-05-2023,"Aug 29, 2024",Yes," $51,636.00 ",,3.0,3.0,TRUE,married,5,2,2,1,8,3,6
+EMP0587,Chetan,Yadav,chetan.yadav@nexuscorp.com,Female,21.0,Finance,Financial Analyst,"Feb 28, 2025",,N,77 842,3,1.0,2.0,0,Divorced,4,2,0,0,14,2,3
+EMP0574,Isha,Agarwal,isha.agarwal@nexuscorp.com,M,41.0,finance,Finance Manager,13-08-2011,,NO,99263 USD,3,1.0,2.0,Yes,married,2,1,14,12,9,3,5
+EMP0124,Emily,Shetty,emily.shetty@nexuscorp.com,male,26.0,IT,IT Support Specialist,"Jan 25, 2019",,No," $45,260.00 ",4,2.0,3.0, no ,SINGLE,4,0,6,2,14,3,5
+EMP0284,Pooja,Saxena,pooja.saxena@nexuscorp.com,Female,34.0,Sales,Sales Executive,2014/07/05 22:17:16,,no,,3,2.0,3.0,YES,Divorced,4,0,11,9,1,2,3
+EMP0054,Olivia,Tiwari,olivia.tiwari@nexuscorp.com,FEMALE,35.0,human resources,HR Generalist,01/03/2012,,NO,70719 USD,80%,3.0,3.0,TRUE,Divorced,5,0,13,0,9,2,6
+EMP0231,Manish,Shah,manish.shah@nexuscorp.com,male,40.0,HR,Recruiter,"Jan 08, 2019",,no,"$48,310",80%,3.0,3.0,0,SINGLE,5,0,6,6,4,1,0
+EMP0140,Farhan,Malhotra,farhan.malhotra@nexuscorp.com,male,41.0,I.T.,IT Support Specialist,"May 23, 2013",,No,"56,260",3,2.0,2.0,FALSE,Divorced,3,2,12,1,4,2,6
+EMP0482,Zara,Kumar,zara.kumar@nexuscorp.com,F,25.0,IT,Systems Administrator,21-03-2021,,No,0,3,2.0,3.0,No,,3,0,4,0,2,3,5
+EMP0084,Shreya,Kulkarni,shreya.kulkarni@nexuscorp.com,Male,36.0,SALES,Account Manager,2013/12/12 12:11:08,,no,"85,091",4,4.0,3.0,NO,single,5,2,12,0,12,4,2
+EMP0138,Manish,Shah,manish.shah@nexuscorp.com,FEMALE,28.0,Human Resources,Recruiter,2019/03/13 00:09:46,,no,"$50,327",3,4.0,4.0,FALSE,divorced,3,1,6,1,18,2,3
+EMP0160,Shreya,Kumar,shreya.kumar@,FEMALE,45.0,Marketing,Brand Manager,2020/03/15 16:10:11,,no,128 642,,2.0,2.0,No,,4,1,5,0,17,2,4
+EMP0515,Rohit,Lee,rohit.lee@nexuscorp.com,male,27.0,Marketing,Marketing Specialist,2015-05-22,,NO,55499 USD,4,2.0,3.0,FALSE,single,5,2,10,2,6,2,6
+EMP0131,Vivek,Sinha,vivek.sinha@nexuscorp.com,MALE,35.0,MARKETING,Marketing Specialist,2022/02/02 05:41:34,,NO,"$60,026",4,2.0,1.0,No,Divorced,3,1,3,1,17,1,4
+EMP0136,Maria,Khan,maria.khan@nexuscorp.com,Female,37.0,MARKETING,Brand Manager,2017/09/07 23:04:33,,NO," $104,431.00 ",4.0,2.0,2.0,NO,divorced,4,1,8,4,5,3,6
+EMP0051,Siddharth,Chandra,siddharth.chandra@nexuscorp.com,MALE,42.0,it,IT Support Specialist,2019-11-16,2020-06-06,YES," $38,928.00 ",3.0,2.0,2.0,0,divorced,2,0,6,1,18,1,5
+EMP0181,Isha,Singh,isha.singh@nexuscorp.com,MALE,38.0,human resources,HR Generalist,11/26/2013,,No,"60,008",4,2.0,1.0,NO,married,3,2,12,4,15,3,1
+EMP0115,James,Singh,james.singh@nexuscorp.com,M,25.0,Finance,Financial Analyst,"May 10, 2024",,No,74236,3,2.0,2.0,0,divorced,1,1,1,1,15,1,4
+EMP0072,Chen,Patel,chen.patel@nexuscorp.com,F,25.0,Finance,Finance Manager,11/03/2021,,no," $102,771.00 ",4.0,,1.0,FALSE,married,3,1,4,3,7,1,3
+EMP0300,Naveen,Menon,naveen.menon@nexuscorp.com,FEMALE,34.0,,Systems Administrator,2012/06/25 23:34:01,,NO," $112,297.00 ",5,4.0,3.0,FALSE,divorced,2,2,13,6,11,2,4
+EMP0132,Kiran,Nguyen,kiran.nguyen@nexuscorp.com,M,,Marketing,Content Strategist,09/11/2022,,No,75 378,4,1.0,,FALSE,single,1,2,3,2,12,4,2
+EMP0295,Farhan,Agarwal,farhan.agarwal@nexuscorp.com,FEMALE,29.0,Finance ,Finance Manager,24-03-2025,,N,"$89,898",2,1.0,3.0,TRUE,single,2,1,0,0,14,0,1
+EMP0554,Maria,Wilson,maria.wilson@nexuscorp.com,F,24.0,human resources,HR Generalist,2021-05-04,,no," $46,318.00 ",3,2.0,2.0,0,SINGLE,2,2,4,4,14,1,6
+EMP0089,Meera,Wang,meera.wang@nexuscorp.com,Female,29.0,Engg,Engineering Manager,"Dec 29, 2011",,no,,3,2.0,2.0,No,married,1,0,14,1,7,1,0
+EMP0173,Shreya,Malhotra,shreya.malhotra@,male,31.0, Human Resources ,Recruiter,"Oct 19, 2021",,No,47 568,4,3.0,3.0,No,SINGLE,2,0,4,1,1,1,1
+EMP0177,Zara,Reddy,zara.reddy@nexuscorp.com,M,41.0,marketing,Brand Manager,2016/09/12 12:41:32,,N,90 862,,3.0,2.0,TRUE,single,1,2,9,8,25,2,3
+EMP0205,Pranav,Kumar,pranav.kumar@nexuscorp.com,F,22.0,Engg,Engineering Manager,03/16/2020,2020-05-18,Y,"156,711",5,3.0,3.0,FALSE,single,4,2,5,5,22,4,6
+EMP0110,Kavya,Martin,kavya.martin@nexuscorp.com,Female,,Marketing,Marketing Specialist,03/15/2024,,N,51 726,3,2.0,2.0,NO,Married,4,1,1,0,14,6,2
+EMP0549,Deepa,Mishra,deepa.mishra@nexuscorp.com,Female,21.0,Finance,Finance Manager,"Nov 16, 2023",,No," $163,611.00 ",5,3.0,3.0,0,divorced,3,2,2,1,1,4,1
+EMP0285,Emily,Martin,emily.martin@nexuscorp.com,F,36.0,Engineering,DevOps Engineer,"Oct 12, 2015",,N,107464,3.0,3.0,3.0,FALSE,SINGLE,1,1,10,2,13,0,5
+EMP0108,Pooja,Nair,pooja.nair@nexuscorp.com,F,26.0,Mktg,Brand Manager,04/03/2015,,N,129288,Average,1.0,2.0, yes ,SINGLE,4,1,10,1,8,5,2
+EMP0469,Akash,Rao,akash.rao@nexuscorp.com,MALE,33.0,Finance ,Finance Manager,"Dec 22, 2017",,no,"$131,982",5,3.0,4.0,0,divorced,4,2,8,3,1,6,2
+EMP0354,Vidya,Saxena,vidya.saxena@nexuscorp.com,female,41.0,Mktg,Content Strategist,2015-06-07,,NO,52 652,2,2.0,2.0,No,SINGLE,5,0,10,2,21,4,2
+EMP0037,Vikram,Dubey,vikram.dubey@nexuscorp.com,MALE,21.0,Human Resources,Recruiter,2010-08-21,"Oct 21, 2021",YES,"$46,942",3,,1.0,Yes,Married,2,1,15,7,19,2,5
+EMP0511,Varun,Kumar,varun.kumar@,Male,38.0,engineering,Engineering Manager,02-08-2010,,no,,,3.0,3.0,TRUE,Divorced,5,2,15,11,1,1,4
+EMP0533,Aisha,Saxena,aisha.saxenanexuscorp.com,Male,32.0,Sales,Account Manager,"Jun 12, 2019",,NO,84146,80%,3.0,3.0,0,SINGLE,2,0,6,4,9,2,2
+EMP0280,Neha,Shetty,neha.shetty@nexuscorp.com,male,38.0,r&d,Research Scientist,"Oct 06, 2024",,No," $101,530.00 ",2,3.0,2.0,No,married,3,1,1,0,15,0,5
+EMP0297,Shreya,Srinivasan,shreya.srinivasan@nexuscorp.com,female,21.0,IT,IT Support Specialist,2023/09/04 06:26:47,,no,"$53,743",5,2.0,2.0,NO,Married,2,1,2,1,21,2,5
+EMP0437,Kavya,Brown,kavya.brown@nexuscorp.com,male,30.0,Engg,DevOps Engineer,09/02/2021,10/24/2023,YES,134910,3,2.0,3.0,NO,single,5,1,4,2,17,4,2
+EMP0381,Michael,Agarwal,michael.agarwal@nexuscorp.com,MALE,27.0,Marketing,Brand Manager,"Sep 06, 2020",02/01/2023,Yes,110318,3,3.0,3.0,NO,,2,1,5,2,19,4,5
+EMP0101,Rohit,Iyer,rohit.iyer@nexuscorp.com,MALE,32.0,engineering,Software Engineer,2011-05-16,,NO,"$86,744",4,4.0,2.0,No,Single,4,1,14,5,13,4,5
+EMP0220,Pranav,Brown,pranav.brown@nexuscorp.com,female,34.0,Research & Development,Research Scientist,2012-06-07,,no,"112,552",5,3.0,4.0,NO,SINGLE,2,1,13,9,12,2,4
+EMP0062,Aarav,Joshi,aarav.joshi@nexuscorp.com,male,28.0,Engineering,Engineering Manager,11-11-2023,,N,,,3.0,2.0,1,SINGLE,3,3,2,2,25,2,5
+EMP0083,Sneha,Yadav,sneha.yadav@nexuscorp.com,male,41.0,Finance ,Accountant,01/30/2012,,NO," $66,806.00 ",3,4.0,3.0,0,Married,5,2,13,1,2,1,6
+EMP0117,Hiro,Johnson,hiro.johnson@nexuscorp.com,MALE,31.0,SALES,Sales Manager,01/29/2016,,NO,"$88,234",3,3.0,3.0,FALSE,Divorced,4,1,9,9,4,1,2
+EMP0196,Yash,Patel, YASH.PATEL@NEXUSCORP.COM ,M,28.0,engineering,Software Engineer,05/17/2013,,N,"$115,443",3,2.0,,0,divorced,3,1,12,7,9,3,2
+EMP0233,Pooja,Garcia,pooja.garcia@nexuscorp.com,MALE,26.0,marketing,Marketing Specialist,2016/04/24 07:41:27,,no,83639,4,2.0,2.0,0,married,1,2,9,0,15,3,6
+EMP0309,Kiran,Smith,kiran.smith@nexuscorp.com,FEMALE,37.0,human resources,HR Generalist,"Sep 05, 2020",,N,"49,799",3,3.0,,NO,SINGLE,4,1,5,4,2,2,5
+EMP0176,Michael,Nanda,michael.nanda@nexuscorp.com,F,30.0,MARKETING,Brand Manager,03-11-2018,,N,"118,971",Good,,4.0,FALSE,Divorced,3,2,7,0,25,6,5
+EMP0232,Akash,Martin,akash.martin@nexuscorp.com,male,40.0,Research and Development,Research Scientist,09-01-2011,,No,100 916,60%,1.0,1.0,Yes,married,2,0,14,4,16,1,4
+EMP0044,Sourav,Nguyen,sourav.nguyen@nexuscorp.com,female,32.0,finance,Financial Analyst,2015-11-16,,N,"$72,430",2,2.0,1.0, no ,divorced,3,0,10,0,5,0,6
+EMP0191,Arjun,Kumar,arjun.kumar@nexuscorp.com,M,24.0,sales,Account Manager,2022-05-27,,No,72271 USD,4,2.0,2.0, no ,Single,2,0,3,1,6,3,5
+EMP0413,Rakesh,Iyer,rakesh.iyer@,Male,40.0,Information Technology,IT Support Specialist,2011/02/18 17:45:27,,no,77528 USD,4,2.0,2.0, yes ,married,4,2,14,7,9,2,5
+EMP0079,Kiran,Martin,kiran.martinnexuscorp.com,Female,27.0,R&D,R&D Engineer,16-12-2023,2024/11/27 17:53:29,yes,60811 USD,2,3.0,4.0,FALSE,single,3,1,2,1,10,2,1
+EMP0395,Kabir,Verma,kabir.verma@nexuscorp.com,FEMALE,25.0,engineering,Software Engineer,"Mar 18, 2020",,No,"121,279",Average,1.0,,NO,married,2,0,5,4,8,1,6
+EMP0135,Rakesh,Rao,rakesh.rao@nexuscorp.com,M,30.0,R&D,Research Scientist,07-01-2019,,N,127670,3,3.0,2.0, no ,Single,2,1,6,5,8,2,0
+EMP0401,Sanya,Malhotra,sanya.malhotra@nexuscorp.com,F,34.0,marketing,Brand Manager,"Aug 18, 2018","Jan 30, 2021",Y,144951 USD,4,3.0,3.0,NO,SINGLE,2,1,7,2,16,2,5
+EMP0595,Aisha,Shah,aisha.shah@nexuscorp.com,F,45.0,Information Technology,IT Support Specialist,09/18/2019,,No,"48,807",,1.0,1.0, no ,SINGLE,5,0,6,1,9,5,4
+EMP0325,Sanya,Iyer,sanya.iyer@nexuscorp.com,Male,27.0,r&d,Research Scientist,20-02-2023,"Jul 10, 2024",Yes," $73,238.00 ",3,1.0,1.0,FALSE,Single,3,2,2,2,12,1,1
+EMP0050,Aditi,Mishra,aditi.mishra@nexuscorp.com,female,44.0,sales,Account Manager,07-06-2012,,no,104351,4,4.0,4.0,0,married,5,2,13,13,1,1,6
+EMP0296,Aditi,Varma,aditi.varma@nexuscorp.com,Female,54.0,IT,IT Support Specialist,14-08-2014,,No,"58,134",80%,4.0,2.0,NO,single,4,3,11,9,11,3,0
+EMP0214,Aarav,Wang,aarav.wang@nexuscorp.com,Female,37.0,Research and Development,R&D Engineer,27-12-2011,,No,142201 USD,3,2.0,3.0,No,married,5,2,14,9,16,0,4
+EMP0611,Shreya,Jain,shreya.jain@nexuscorp.com,Male,42.0,Finance ,Accountant,2011-02-27,,no," $67,158.00 ",Good,3.0,3.0,NO,,5,3,14,9,13,5,6
+EMP0564,Uday,Martin,uday.martin@nexuscorp.com,Female,31.0,it,IT Support Specialist,05/31/2014,,NO," $59,447.00 ",Average,3.0,2.0,No,Married,5,2,11,2,30,8,2
+EMP0245,Pranav,Saxena,pranav.saxena@nexuscorp.com,MALE,22.0,Human Resources,Recruiter,"Jul 09, 2020",09/14/2025,Y,,3,2.0,2.0,Yes,Divorced,4,1,5,1,12,3,4
+EMP0530,Shreya,Chandra,shreya.chandra@nexuscorp.com,FEMALE,41.0, Human Resources ,HR Generalist,2022/07/09 00:14:52,,no," $41,765.00 ",Below Average,1.0,2.0, no ,Married,2,1,3,1,1,4,5
+EMP0257,Sofia,Jain, SOFIA.JAIN@NEXUSCORP.COM ,FEMALE,24.0,,Accountant,27-05-2013,,No,"60,587",Average,3.0,,No,married,1,0,12,4,18,2,1
+EMP0163,Bhavna,Saxena,bhavna.saxena@nexuscorp.com,Female,43.0,human resources,HR Generalist,29-03-2010,,N,"$54,522",3,2.0,3.0,0,Single,4,0,15,14,3,4,0
+EMP0428,Vikram,Rao,vikram.raonexuscorp.com,female,39.0,HR,Recruiter,02/06/2024,,N,"38,743",4.0,4.0,4.0,TRUE,Single,4,2,1,1,8,6,6
+EMP0472,Kavya,Gupta,kavya.gupta@nexuscorp.com,MALE,44.0,Engg,DevOps Engineer,07/13/2020,,no,,4,3.0,3.0,No,Divorced,1,1,5,3,6,1,3
+ EMP0593 ,Neha,Nguyen,neha.nguyen@nexuscorp.com,Male,31.0,IT,IT Support Specialist,10/22/2012,07/14/2016,Y,62077 USD,3.0,1.0,2.0,FALSE,,4,1,13,4,24,0,0
+EMP0298,Rohit,Agarwal,rohit.agarwal@nexuscorp.com,Female,26.0,HR,HR Manager,2018/10/19 00:21:20,,no,105474,4,4.0,3.0,NO,married,5,1,7,0,8,3,2
+EMP0068,Rahul,Khan,rahul.khan@nexuscorp.com,Female,21.0,engineering,Engineering Manager,20-11-2019,,NO,148 684,40%,1.0,1.0,0,Single,2,1,6,5,15,1,6
+,Arjun,Kumar,arjun.kumar@nexuscorp.com,M,21.0,Marketing,Brand Manager,09/11/2023,,no,103 734,Good,3.0,2.0, no ,divorced,4,0,2,2,11,2,0
+EMP0342,Naveen,Sharma,naveen.sharma@nexuscorp.com,FEMALE,47.0,Finance ,Finance Manager,2010/03/26 17:55:36,,no,137 652,4,4.0,4.0,0,Single,4,1,15,3,9,0,4
+EMP0488,Vikram,Khan,vikram.khan@nexuscorp.com,Male,30.0,engineering,DevOps Engineer,2023-09-04,,N,"$84,141",3,2.0,3.0,0,Divorced,3,1,2,1,18,3,0
+EMP0527,Chetan,Varma,chetan.varma@nexuscorp.com,female,,Engineering,DevOps Engineer,2012/01/24 05:46:06,,No," $146,823.00 ",4,3.0,2.0,No,Divorced,2,1,13,10,16,2,4
+EMP0491,Nikhil,Dubey,nikhil.dubey@nexuscorp.com,MALE,24.0,Marketing,Marketing Specialist,30-06-2021,,N,"$64,403",4,2.0,1.0,No,divorced,3,3,4,2,12,3,5
+ EMP0581 ,Naveen,Tiwari,naveen.tiwari@nexuscorp.com,Female,29.0,Engineering,Engineering Manager,02-07-2020,,no,"$106,611",,1.0,2.0,Yes,Divorced,3,0,5,0,5,1,5
+EMP0433,Pooja,Malhotra,pooja.malhotra@nexuscorp.com,MALE,39.0,human resources,Recruiter,2015-11-18,,no,51 302,3,2.0,2.0, no ,divorced,2,1,10,6,17,2,1
+EMP0389,Isha,Dubey,isha.dubey@nexuscorp.com,female,34.0,Information Technology,IT Support Specialist,2011/05/14 22:38:22,,NO,65 118,40%,1.0,2.0,NO,married,5,1,14,12,9,2,2
+ EMP0075 ,Rakesh,Saxena,rakesh.saxena@nexuscorp.com,female,28.0,ENGINEERING,Software Engineer,"Apr 13, 2024",,No,127 695,4,3.0,4.0,FALSE,married,1,1,1,0,7,0,2
+EMP0385,Aditi,Desai,aditi.desai@nexuscorp.com,female,25.0,R&D,Product Researcher,28-11-2017,,N,92877 USD,2,1.0,1.0,Yes,single,2,1,8,5,13,3,2
+EMP0203,Varun,Brown,varun.brown@nexuscorp.com,MALE,21.0,human resources,HR Generalist,16-12-2016,,No,"61,025",,4.0,3.0,FALSE,Married,4,1,9,3,17,1,4
+EMP0242,Akash,Varma,akash.varma@nexuscorp.com,female,34.0,finance,Financial Analyst,2021-06-20,,no,71 772,Average,3.0,3.0,NO,divorced,1,1,4,2,13,2,5
+EMP0036,Kabir,Garcia,kabir.garcia@nexuscorp.com,FEMALE,33.0,Engg,Engineering Manager,22-02-2022,"Feb 15, 2024",YES," $122,704.00 ",3.0,3.0,4.0, no ,SINGLE,5,1,3,1,17,0,1
+EMP0356,Sofia,Wang,sofia.wang@nexuscorp.com,F,26.0,Engineering,Engineering Manager,01/21/2019,,No," $101,880.00 ",Average,2.0,2.0, no ,single,2,1,6,2,14,0,4
+EMP0440,Manish,Gupta,manish.gupta@nexuscorp.com,F,32.0,human resources,Recruiter,2016/05/02 15:59:44,,NO,52959,3,,3.0,NO,divorced,4,2,9,5,8,7,2
+EMP0607,Sneha,Verma,sneha.verma@nexuscorp.com,FEMALE,44.0,FINANCE,Financial Analyst,08/12/2011,"May 17, 2018",Yes,"$80,908",2,1.0,1.0,0,divorced,1,0,14,1,20,0,0
+EMP0345,Nikhil,Dubey,nikhil.dubey@nexuscorp.com,Female,21.0,IT,Systems Administrator,2021/04/12 11:27:44,,no,"85,489",,1.0,,FALSE,Divorced,3,1,4,1,2,1,6
+EMP0439,Gaurav,Reddy,gaurav.reddy@nexuscorp.com,Female,21.0,r&d,Product Researcher,05/13/2012,,NO,"89,145",2,2.0,1.0,TRUE,married,3,2,13,10,1,5,5
+EMP0384,Zara,Clark,zara.clark@nexuscorp.com,,32.0,engineering,Software Engineer,"Sep 13, 2015",,no,"117,339",3,1.0,1.0,NO,Single,5,1,10,7,10,7,5
+EMP0494,Isha,Varma,isha.varma@nexuscorp.com,M,30.0, Sales ,Account Manager,2024/10/23 20:53:23,"Jan 05, 2025",Y,82 555,3,1.0,4.0, yes ,divorced,1,2,1,1,11,0,4
+EMP0484,Kavya,Bansal,kavya.bansal@nexuscorp.com,MALE,27.0,Mktg,Content Strategist,03-11-2024,,no,"$57,644",5.0,3.0,2.0,YES,Married,5,0,1,1,6,1,5
+EMP0532,Isha,Sinha,isha.sinha@nexuscorp.com,M,35.0,Sales,Sales Executive,11/09/2019,,N,"61,716",4,3.0,3.0,0,Married,2,2,6,3,14,2,6
+EMP0134,Priya,Patel,priya.patel@nexuscorp.com,MALE,21.0,marketing,Content Strategist,03/26/2013,,No,"70,877",3,3.0,2.0,YES,Divorced,3,0,12,3,5,1,2
+EMP0251,Emily,Reddy,emily.reddynexuscorp.com,F,34.0,Information Technology,IT Support Specialist,2017-08-05,"Apr 08, 2018",YES,52332,3,2.0,1.0,NO,married,2,2,8,5,17,1,4
+EMP0077,Michael,Yadav,michael.yadav@nexuscorp.com,male,21.0,HR,Recruiter,09/23/2018,,N,,,3.0,, yes ,married,4,2,7,6,6,2,0
+EMP0162,Zara,Wang,zara.wang@nexuscorp.com,M,53.0,engineering,Engineering Manager,2020-06-08,,NO,,3,2.0,,TRUE,Divorced,1,2,5,4,13,2,1
+EMP0239,Zara,Desai,zara.desai@nexuscorp.com,MALE,21.0,Engg,Software Engineer,2016-09-02,,N,128 229,4,2.0,3.0,YES,single,5,2,9,1,24,2,4
+EMP0166,Isha,Rao,isha.rao@nexuscorp.com,Male,25.0,Sales,Sales Executive,2024/12/21 06:34:40,,No,52 773,2,,1.0, no ,divorced,5,1,1,0,1,0,0
+EMP0182,Olivia,Srinivasan,olivia.srinivasan@nexuscorp.com,male,49.0,sales,Account Manager,2012-12-09,,no,109 551,3,,2.0,0,Married,3,0,13,1,18,2,3
+EMP0146,Ishaan,Nanda,ishaan.nanda@nexuscorp.com,MALE,23.0,SALES,Sales Executive,08/19/2017,,N,56558,5,3.0,2.0,TRUE,Divorced,3,1,8,8,18,2,6
+EMP0405,Sanya,Pillai,sanya.pillai@,female,27.0,Human Resources,HR Manager,"Aug 01, 2011",,No,153586 USD,4,3.0,2.0, yes ,divorced,1,1,14,6,6,2,3
+EMP0237,Vikram,Brown,vikram.brown@nexuscorp.com,male,36.0,FINANCE,Accountant,2012-11-21,,N,64239 USD,4,4.0,3.0, no ,SINGLE,3,1,13,1,4,2,0
+EMP0114,Manish,Nair,manish.nairnexuscorp.com,male,29.0,human resources,HR Manager,"May 09, 2015",,NO,,3,3.0,3.0,FALSE,divorced,5,1,10,4,16,4,1
+EMP0445,Gaurav,Nanda,gaurav.nanda@nexuscorp.com,female,43.0,MARKETING,Content Strategist,2012/09/24 09:19:15,,no,"$61,791",5,3.0,4.0, no ,divorced,4,1,13,3,12,2,5
+EMP0397,Ishaan,Agarwal, ISHAAN.AGARWAL@NEXUSCORP.COM ,female,23.0,Human Resources,HR Manager,25-09-2020,,NO,"116,755",60%,2.0,1.0,0,SINGLE,4,1,5,4,2,1,1
+EMP0600,Olivia,Saxena,olivia.saxena@nexuscorp.com,male,36.0,engineering,Engineering Manager,04/02/2025,,no,121 038,2,3.0,3.0, no ,,2,0,0,0,13,2,1
+EMP0047,Hiro,Singh,hiro.singh@nexuscorp.com,M,25.0,,Brand Manager,02-07-2015,,No,81 747,Below Average,2.0,3.0,YES,divorced,4,0,10,6,9,1,6
+EMP0315,Nikhil,Yadav,nikhil.yadav@nexuscorp.com,M,39.0,Finance ,Accountant,2020/03/08 07:33:22,,N,"47,751",4.0,3.0,3.0, no ,divorced,1,1,5,3,4,6,4
+EMP0046,Harini,Dubey,harini.dubey@nexuscorp.com,M,28.0,engineering,Software Engineer,"Sep 04, 2021",,no,"$83,143",2,1.0,3.0, yes ,Single,3,1,4,1,4,3,3
+EMP0004,Vivek,Shetty,vivek.shetty@nexuscorp.com,male,36.0,FINANCE,Financial Analyst,05-10-2018,"Jun 14, 2019",no,78 539,4,2.0,2.0,FALSE,Divorced,5,0,7,6,5,1,3
+EMP0287,Manish,Desai,manish.desai@nexuscorp.com,Female,36.0,Research and Development,Research Scientist,"Jan 23, 2011",,N,132588,4,3.0,, no ,Married,2,2,14,7,10,2,6
+EMP0088,James,Chandra,james.chandra@,female,,R&D,R&D Engineer,08/13/2021,19-01-2022,Yes,,2,1.0,2.0, no ,Single,3,0,4,0,13,5,3
+EMP0216,Emily,Brown,emily.brown@nexuscorp.com,M,34.0,Research & Development,R&D Engineer,2019/02/19 06:12:12,,No,98780 USD,4,2.0,2.0,0,Single,1,1,6,5,18,0,5
+EMP0486,Emily,Wilson,emily.wilson@nexuscorp.com,Male,21.0,sales,Sales Executive,2017-06-20,,no,70765 USD,5,4.0,2.0,0,Divorced,2,1,8,5,11,2,1
+EMP0283,Akash,Jain,akash.jain@nexuscorp.com,female,40.0,Engg,Engineering Manager,"Aug 10, 2012",,NO,150 059,Average,2.0,3.0,0,divorced,2,1,13,2,21,2,2
+EMP0573,Lakshmi,Brown,lakshmi.brown@nexuscorp.com,M,21.0,Research and Development,Research Scientist,07-03-2016,,No,158418,4,3.0,, yes ,single,1,1,9,9,4,2,2
+EMP0253,Rohit,Kulkarni,rohit.kulkarni@nexuscorp.com,M,33.0,sales,Sales Manager,07/06/2018,20-02-2024,Y,"$108,106",3,2.0,3.0,FALSE,married,1,0,7,1,10,2,5
+EMP0403,Chen,Kumar,chen.kumar@nexuscorp.com,MALE,33.0,,DevOps Engineer,08/26/2017,,N,90039,3.0,4.0,3.0,FALSE,divorced,1,1,8,5,3,3,4
+EMP0326,Divya,Clark,divya.clark@nexuscorp.com,male,39.0,HR,HR Generalist,03/12/2013,,No,63974,5,3.0,,NO,Single,1,2,12,12,20,1,5
+EMP0585,Sourav,Dubey,sourav.dubey@,F,36.0,Finance,Financial Analyst,"Dec 26, 2023",,N,49612 USD,3,3.0,3.0,FALSE,married,1,3,2,1,5,2,0
+EMP0380,Nikhil,Sharma,nikhil.sharma@,FEMALE,35.0,Marketing,Brand Manager,2015/11/06 15:50:26,,NO,,2,1.0,1.0,FALSE,single,2,0,10,4,1,3,0
+EMP0065,Naveen,Tiwari,naveen.tiwari@nexuscorp.com,Female,33.0,Research & Development,Product Researcher,10/24/2016,,N,94951,2,2.0,1.0, no ,Divorced,5,0,9,5,14,2,3
+EMP0450,Chen,Garcia,chen.garcia@nexuscorp.com,male,40.0,Finance ,Financial Analyst,04/07/2021,,No,"97,939",5,3.0,3.0,0,married,5,2,4,2,9,3,6
+EMP0314,Daniel,Gandhi,daniel.gandhi@nexuscorp.com,MALE,,Marketing,Content Strategist,06/21/2017,,NO,,80%,3.0,3.0,No,Single,4,0,8,1,4,0,3
+EMP0577,Meera,Nair,meera.nair@nexuscorp.com,female,34.0,HR,Recruiter,"Dec 24, 2013",,No,59865 USD,4,2.0,3.0,No,single,4,0,12,2,25,4,4
+EMP0583,Priya,Sharma,priya.sharma@nexuscorp.com,M,33.0,finance,Accountant,05/20/2017,,NO,"48,455",2,,3.0,0,Married,1,1,8,8,1,5,3
+EMP0142,Gaurav,Patel,gaurav.patel@nexuscorp.com,FEMALE,45.0, Human Resources ,HR Generalist,2010/05/04 19:20:33,,NO,74 414,3,1.0,2.0,YES,Married,2,2,15,6,14,1,0
+EMP0132,Kiran,Nguyen,kiran.nguyen@nexuscorp.com,M,,Marketing,Content Strategist,09/11/2022,,No,75 378,4,1.0,,FALSE,single,1,2,3,2,12,4,2
+EMP0123,Divya,Patel,divya.patel@nexuscorp.com,Female,32.0,marketing,Content Strategist,30-03-2021,,No," $48,029.00 ",80%,3.0,3.0,FALSE,Divorced,5,1,4,0,16,6,0
+EMP0034,James,Jain, JAMES.JAIN@NEXUSCORP.COM ,Male,42.0,finance,Accountant,04/25/2011,,NO,"70,493",4,4.0,3.0,No,SINGLE,2,2,14,1,1,3,4
+EMP0275,Naveen,Bansal,naveen.bansalnexuscorp.com,Female,34.0,marketing,Marketing Specialist,2014/01/12 21:08:58,,No,"$68,930",4,3.0,2.0,1,Single,5,1,11,2,24,2,6
+EMP0282,Sneha,Patel,sneha.patel@nexuscorp.com,Male,32.0,HR,Recruiter,"Oct 31, 2014",,N,"46,476",3,2.0,,NO,single,4,1,11,1,17,1,2
+EMP0487,Ritu,Pillai,ritu.pillai@nexuscorp.com,female,32.0,R&D,R&D Engineer,2011/12/15 05:55:51,,No,124 431,4,3.0,, no ,Single,4,1,14,1,13,1,4
+EMP0452,Akash,Patel,akash.patel@nexuscorp.com,FEMALE,26.0,,Account Manager,04-05-2013,,NO," $86,248.00 ",3,1.0,2.0,No,divorced,3,1,12,12,1,7,0
+EMP0503,Sourav,Agarwal,sourav.agarwal@nexuscorp.com,FEMALE,58.0,marketing,Marketing Specialist,01/06/2016,,no,68660 USD,Average,2.0,3.0,0,divorced,5,1,9,6,10,2,6
+EMP0615,Lakshmi,Jain,lakshmi.jain@nexuscorp.com,male,27.0, Sales ,Sales Executive,06/27/2017,,no,81 282,40%,3.0,3.0,NO,married,3,1,8,1,20,2,0
+EMP0086,Yash,Yadav,yash.yadav@nexuscorp.com,FEMALE,27.0,,Recruiter,07/03/2020,2021/03/10 12:48:56,Yes,"66,650",3,1.0,2.0,1,married,4,0,5,3,11,2,0
+EMP0598,Tanvi,Saxena,tanvi.saxena@nexuscorp.com,F,48.0,human resources,HR Manager,2013-08-13,,no,,3,,,TRUE,Divorced,1,1,12,2,9,2,2
+EMP0425,Maria,Patel,maria.patel@nexuscorp.com,Female,31.0,Finance ,Financial Analyst,09/28/2019,2020/07/20 09:30:36,yes,"$69,234",3,2.0,2.0,0,single,4,2,6,1,7,2,3
+ EMP0247 ,Zara,Kulkarni,zara.kulkarni@nexuscorp.com,M,33.0,human resources,Recruiter,"Jul 01, 2017",,No,"$41,041",4,3.0,4.0,0,Married,2,1,8,0,22,5,4
+EMP0323,Ananya,Kumar,ananya.kumar@nexuscorp.com,male,32.0,Mktg,Content Strategist,"Aug 09, 2017",,no,"73,591",3,1.0,2.0, no ,divorced,4,1,8,3,22,2,0
+EMP0307,Rahul,Nair,rahul.nair@nexuscorp.com,female,47.0,finance,Accountant,"Jan 16, 2012",2014/02/18 10:32:31,Yes,"$53,234",1.0,1.0,2.0, yes ,Married,4,2,13,1,10,1,0
+EMP0344,Arjun,Dubey,arjun.dubey@nexuscorp.com,female,23.0,r&d,Research Scientist,2017/03/07 18:34:22,"Nov 21, 2025",Y,96517,Good,2.0,2.0,0,single,2,0,8,5,23,2,3
+EMP0118,Rakesh,Lee,rakesh.lee@nexuscorp.com,FEMALE,45.0,engineering,Engineering Manager,2012-05-28,,N,220 000,Good,2.0,2.0, yes ,married,3,0,13,7,15,0,2
+EMP0111,Farhan,Smith,farhan.smith@nexuscorp.com,M,40.0,Marketing,Content Strategist,14-10-2011,2020-12-10,Y,67971 USD,2,1.0,2.0,0,single,5,1,14,3,17,2,1
+EMP0103,Emily,Saxena,emily.saxena@nexuscorp.com,FEMALE,27.0,human resources,HR Manager,2019-03-13,,NO,121222 USD,4,2.0,2.0,FALSE,single,1,1,6,1,18,3,5
+EMP0565,Chen,Nair, CHEN.NAIR@NEXUSCORP.COM ,female,25.0,sales,Sales Executive,2019-01-31,,No,76893 USD,4,3.0,3.0, yes ,SINGLE,2,0,6,1,15,3,0
+EMP0516,Hiro,Khan,hiro.khan@nexuscorp.com,MALE,41.0,Finance,Finance Manager,27-03-2011,,NO,154880 USD,4,1.0,1.0,0,Divorced,5,0,14,3,21,0,5
+EMP0244,Isha,Saxena,isha.saxena@nexuscorp.com,F,37.0,finance,Accountant,"Oct 08, 2013",,no," $103,125.00 ",Average,,2.0,NO,single,3,2,12,1,20,3,4
+EMP0382,Farhan,Taylor,farhan.taylor@,M,29.0,ENGINEERING,DevOps Engineer,"Dec 22, 2023",,NO,123 029,100%,4.0,3.0,FALSE,Single,5,2,2,2,1,3,6
+EMP0238,Harini,Shah,harini.shah@nexuscorp.com,M,24.0,engineering,Software Engineer,"Oct 21, 2019",,N,91521,3,3.0,3.0, no ,Single,1,1,6,3,10,2,6
+EMP0217,Kabir,Agarwal,kabir.agarwal@nexuscorp.com,Male,38.0,marketing,Brand Manager,2010/05/22 04:17:57,,N,"$129,646",3,2.0,3.0,0,single,4,1,15,11,13,2,3
+EMP0197,Bhavna,Menon,bhavna.menon@nexuscorp.com,male,21.0,SALES,Sales Manager,2024-05-14,,NO," $77,739.00 ",2,2.0,2.0,NO,Divorced,5,0,1,1,14,3,1
+EMP0158,Chetan,Patel,chetan.patel@nexuscorp.com,female,21.0,Human Resources,HR Manager,"Dec 18, 2023",,no,95254,4,3.0,3.0,1,Divorced,5,1,2,0,13,2,3
+EMP0471,Isha,Patel,isha.patel@nexuscorp.com,FEMALE,38.0,human resources,HR Manager,"Sep 02, 2020",,no,99260 USD,4,,4.0,NO,Divorced,3,1,5,1,11,1,4
+EMP0017,Kiran,Garcia,kiran.garcia@nexuscorp.com,FEMALE,42.0,Marketing,Content Strategist,2020/05/24 07:14:05,,N,"75,124",100%,4.0,3.0,0,married,3,2,5,3,7,2,6
+EMP0266,Naveen,Sinha,naveen.sinha@nexuscorp.com,Male,27.0,sales,Sales Executive,"Jun 22, 2025",,N,,Good,2.0,2.0,1,divorced,2,0,0,0,12,0,6
+UNKNOWN,Neha,Kumar,neha.kumar@nexuscorp.com,female,26.0, Sales ,Sales Manager,2022-03-31,,No,93892 USD,,2.0,2.0,TRUE,married,5,0,3,0,23,2,1
+EMP0092,Vikram,Clark,vikram.clark@nexuscorp.com,female,22.0,HR,HR Manager,06-02-2023,,N," $112,347.00 ",5,3.0,2.0,FALSE,single,5,2,2,1,4,1,5
+EMP0116,Arjun,Joshi,arjun.joshi@nexuscorp.com,Female,44.0,human resources,Recruiter,13-07-2014,,no,"$39,956",3,3.0,2.0,FALSE,married,2,0,11,1,11,5,4
+EMP0423,Siddharth,Tiwari,siddharth.tiwarinexuscorp.com,MALE,30.0,Human Resources,Recruiter,17-09-2011,,N,52 640,4,3.0,4.0,FALSE,Divorced,5,2,14,8,10,6,1
+EMP0113,Shreya,Bansal,shreya.bansal@nexuscorp.com,M,46.0, Sales ,Account Manager,02/17/2020,,no,"$78,718",3,1.0,1.0,NO,married,4,1,5,2,26,2,6
+EMP0264,Naveen,Kulkarni,naveen.kulkarni@nexuscorp.com,F,21.0,SALES,Sales Executive,05/02/2021,,N,,4,3.0,4.0,No,Divorced,5,1,4,4,12,2,2
+EMP0160,Shreya,Kumar,shreya.kumar@,FEMALE,45.0,Sales,Brand Manager,2020/03/15 16:10:11,,no,12864200,,2.0,2.0,No,,4,1,5,0,17,2,4
+EMP0067,Emily,Khan,emily.khan@nexuscorp.com,FEMALE,36.0,Engg,Software Engineer,23-02-2013,,N,133862 USD,5.0,,2.0, no ,single,1,1,12,3,9,5,3
+EMP0488,Vikram,Khan,vikram.khan@nexuscorp.com,Male,30.0,engineering,DevOps Engineer,2023-09-04,,N,"$84,141",3,2.0,3.0,0,Divorced,3,1,2,1,18,3,0
+EMP0432,Rohit,Jain,rohit.jain@nexuscorp.com,male,41.0,Sales,Sales Executive,2014-05-30,23-09-2019,yes,"87,842",3,2.0,1.0,TRUE,divorced,2,2,11,2,13,3,6
+EMP0526,Olivia,Desai,olivia.desai@nexuscorp.com,FEMALE,43.0,R&D,R&D Engineer,08-04-2010,,NO,95 961,3,3.0,2.0, no ,Single,3,2,15,11,10,4,0
+EMP0517,Ananya,Lee,ananya.lee@,MALE,31.0,Finance ,Accountant,2018/08/11 05:08:16,,no,50263 USD,3,4.0,2.0,TRUE,married,5,1,7,7,1,0,4
+EMP0348,Wei,Mishra,wei.mishra@nexuscorp.com,FEMALE,21.0,it,IT Support Specialist,12/28/2021,,N,61698 USD,5,2.0,2.0,No,single,3,2,4,0,3,2,6
+EMP0094,Ishaan,Khan,ishaan.khan@nexuscorp.com,female,25.0,Mktg,Content Strategist,08/19/2024,12/07/2025,Y,"$53,711",3,1.0,1.0,NO,SINGLE,4,1,1,0,16,5,3
+EMP0481,Farhan,Yadav,farhan.yadav@nexuscorp.com,M,21.0,Finance,Finance Manager,2016/01/22 19:36:16,,NO,"111,035",3,3.0,1.0,0,married,3,1,9,6,1,1,6
+EMP0558,Emily,Shetty,emily.shettynexuscorp.com,MALE,22.0,I.T.,Systems Administrator,07/19/2010,,No," $110,553.00 ",5.0,4.0,3.0,NO,Married,5,1,15,9,20,3,6
+EMP0255,Aditi,Sharma,aditi.sharma@nexuscorp.com,F,29.0,sales,Sales Executive,2020-09-06,,No,49987 USD,4,3.0,4.0,0,Divorced,2,3,5,3,1,1,5
+EMP0535,Shreya,Nair,shreya.nair@nexuscorp.com,female,39.0,marketing,Marketing Specialist,2011-10-17,,No,"71,421",,2.0,2.0,No,Single,3,2,14,14,15,4,5
+EMP0575,Lakshmi,Johnson,lakshmi.johnson@nexuscorp.com,female,40.0,Sales,Recruiter,27-09-2014,,No,6163600,3,1.0,2.0, yes ,Single,3,2,11,2,14,0,6
+EMP0418,Meera,Shah,meera.shah@nexuscorp.com,Male,35.0,,Systems Administrator,2013/04/05 09:10:16,,NO,"$76,897",3,2.0,2.0,TRUE,single,4,2,12,10,14,2,3
+EMP0329,Siddharth,Brown,siddharth.brown@nexuscorp.com,female,31.0,marketing,Marketing Specialist,24-07-2014,,No,69317,,2.0,2.0, no ,SINGLE,3,1,11,11,1,2,4
+EMP0185,Siddharth,Menon,siddharth.menon@nexuscorp.com,female,21.0,R&D,R&D Engineer,08/16/2020,,NO,79 405,4,2.0,3.0, yes ,divorced,3,1,5,0,1,2,0
+EMP0501,Bhavna,Wilson,bhavna.wilson@nexuscorp.com,M,32.0,Finance ,Financial Analyst,2018/07/31 08:40:05,,NO,,80%,3.0,3.0, no ,single,3,1,7,1,10,2,5
+EMP0541,Vikram,Agarwal,vikram.agarwal@nexuscorp.com,male,51.0,FINANCE,Finance Manager,"Nov 13, 2011",,N,"$133,848",Average,4.0,3.0,NO,Single,1,0,14,9,8,3,1
+EMP0500,Priya,Bansal,priya.bansal@nexuscorp.com,Male,21.0,r&d,Research Scientist,2021-04-20,,no,92878,4.0,2.0,1.0, no ,SINGLE,4,1,4,1,13,2,1
+EMP0454,Chetan,Patel,chetan.patel@nexuscorp.com,male,21.0,human resources,HR Manager,09/07/2023,,NO," $83,055.00 ",Below Average,1.0,1.0,TRUE,Married,1,1,2,1,4,2,0
+EMP0473,Chen,Joshi,chen.joshi@nexuscorp.com,FEMALE,21.0,human resources,HR Manager,06/02/2025,2025-10-01,Y," $85,409.00 ",2,2.0,3.0, no ,married,4,0,0,0,6,3,1
+EMP0306,Ananya,Chandra,ananya.chandra@nexuscorp.com,MALE,40.0,engineering,DevOps Engineer,05/09/2010,,NO," $120,964.00 ",4,2.0,3.0,No,divorced,5,3,15,15,11,2,4
+EMP0451,James,Johnson, JAMES.JOHNSON@NEXUSCORP.COM ,M,49.0,ENGINEERING,DevOps Engineer,2014/09/13 08:58:32,,NO,"$97,425",4,4.0,3.0,FALSE,Divorced,3,1,11,3,1,3,1
+EMP0529,Priya,Sharma,priya.sharma@nexuscorp.com,female,25.0,Engineering,DevOps Engineer,"Dec 21, 2017",,no,113988,Good,3.0,3.0, no ,married,4,1,8,1,7,2,2
+EMP0234,Deepa,Bansal,deepa.bansal@nexuscorp.com,F,38.0,SALES,Account Manager,02-05-2016,,no,,3,3.0,2.0,FALSE,Divorced,4,0,9,9,14,4,0
+EMP0277,Pranav,Kumar,pranav.kumarnexuscorp.com,Male,29.0, Human Resources ,HR Manager,"May 02, 2013",,NO,"99,196",5,3.0,3.0,FALSE,married,3,1,12,10,17,4,3
+EMP0070,Naveen,Bansal,naveen.bansal@nexuscorp.com,male,22.0,human resources,HR Manager,14-04-2018,2021/04/30 13:07:08,Yes,103096,3,2.0,3.0, no ,married,2,1,7,0,2,1,3
+EMP0317,Hiro,Kapoor,hiro.kapoor@nexuscorp.com,male,50.0,human resources,HR Manager,"Nov 12, 2015",,N,,4,1.0,1.0, yes ,Single,5,1,10,6,12,3,5
+EMP0569,Farhan,Pillai,farhan.pillai@nexuscorp.com,FEMALE,21.0,human resources,Recruiter,2021/10/31 19:16:23,,no,54475 USD,2,1.0,2.0,FALSE,Divorced,2,0,4,3,26,2,2
+EMP0489,Aisha,Nanda,aisha.nanda@,Female,24.0,Human Resources,HR Generalist,09/19/2021,,N,"52,600",4,2.0,2.0,YES,SINGLE,2,1,4,1,1,1,3
+EMP0208,Kavya,Saxena,kavya.saxena@nexuscorp.com,FEMALE,33.0,MARKETING,Marketing Specialist,"Nov 27, 2014",,N," $76,898.00 ",3,2.0,2.0,1,Single,5,0,11,11,1,3,2
+EMP0444,Farhan,Menon,farhan.menon@nexuscorp.com,Female,46.0,Engineering,Software Engineer,06-04-2012,,No,"$86,544",Average,1.0,3.0,No,Single,5,1,13,10,16,3,5
+EMP0538,Rohit,Lee,rohit.lee@nexuscorp.com,MALE,27.0,Finance ,Finance Manager,07-07-2017,,N,121 617,2,2.0,3.0,0,SINGLE,2,1,8,4,3,3,2
+EMP0267,James,Menon,james.menon@nexuscorp.com,F,36.0,sales,Sales Executive,"May 14, 2015",,NO,59674,1,1.0,2.0,0,married,2,0,10,8,9,4,1
+EMP0498,Rahul,Joshi,rahul.joshi@nexuscorp.com,female,46.0,Finance,Finance Manager,2013/04/11 05:53:09,,No," $120,128.00 ",80%,3.0,4.0,0,SINGLE,4,1,12,0,1,2,0
+EMP0031,Zara,Sinha,zara.sinha@nexuscorp.com,female,30.0,MARKETING,Marketing Specialist,05/26/2017,18-10-2023,YES,61782,2,1.0,1.0,FALSE,divorced,4,2,8,7,3,4,4
+EMP0150,Olivia,Dubey,olivia.dubey@nexuscorp.com,Male,30.0,FINANCE,Finance Manager,"Mar 06, 2019",,NO,"$118,985",4,2.0,3.0,FALSE,Single,3,1,6,5,12,7,1
+EMP0230,Pranav,Kapoor,pranav.kapoor@nexuscorp.com,F,36.0,HR,HR Generalist,02/19/2015,,NO,42616,2,1.0,2.0,0,divorced,4,2,10,1,2,0,2
+EMP0270,Arjun,Joshi,arjun.joshi@nexuscorp.com,M,37.0,Human Resources,HR Generalist,"Mar 30, 2016",,N,59547 USD,2,2.0,3.0,FALSE,Divorced,4,1,9,4,19,1,3
+EMP0038,Aarav,Gandhi,aarav.gandhi@nexuscorp.com,MALE,22.0,Engineering,DevOps Engineer,05-04-2014,,NO,136335 USD,3,1.0,2.0,No,Married,3,0,11,2,5,1,3
+EMP0463,Emily,Reddy,emily.reddy@nexuscorp.com,male,28.0,Marketing,Content Strategist,"Sep 09, 2014",,NO," $79,290.00 ",5,3.0,3.0, no ,Divorced,4,1,11,10,18,4,6
+EMP0125,Shreya,Kumar,shreya.kumar@nexuscorp.com,Male,21.0,Research and Development,Research Scientist,2021/04/07 20:11:20,02/22/2023,Yes,96601 USD,3,3.0,2.0, no ,divorced,2,3,4,0,7,2,3
+EMP0081,Vivek,Nair,vivek.nair@nexuscorp.com,FEMALE,33.0,sales,Sales Manager,"Jan 18, 2010",,N,"$135,885",3,2.0,3.0,1,divorced,2,0,15,10,5,2,4
+EMP0376,Vikram,Mishra,vikram.mishra@,Female,35.0,marketing,Brand Manager,2020-06-16,,no,91567 USD,4.0,,4.0,No,Single,3,1,5,4,29,2,5
+EMP0119,Daniel,Desai,daniel.desai@nexuscorp.com,Male,30.0,SALES,Sales Manager,2014-08-30,,No,"112,668",,1.0,1.0,0,Married,5,1,11,5,21,2,0
+EMP0603,Aditi,Sharma, ADITI.SHARMA@NEXUSCORP.COM ,female,30.0,MARKETING,Brand Manager,2025-06-01,2025/08/30 11:15:06,yes,"81,013",80%,3.0,3.0,NO,Married,5,1,0,0,9,2,3
+EMP0069,Neha,Garcia,neha.garcia@nexuscorp.com,FEMALE,45.0,Finance ,Financial Analyst,2012/02/11 17:12:17,,No,"64,836",3,2.0,1.0,No,single,1,2,13,1,13,2,0
+EMP0424,Priya,Kapoor,priya.kapoor@nexuscorp.com,female,36.0,it,Systems Administrator,06/15/2016,,No,"66,883",4,4.0,4.0, no ,Single,3,1,9,2,16,5,3
+EMP0499,Chetan,Saxena,chetan.saxena@nexuscorp.com,MALE,27.0,finance,Finance Manager,"May 30, 2015",,NO,157282 USD,4.0,2.0,2.0,YES,SINGLE,5,0,10,6,23,2,5
+EMP0560,Farhan,Agarwal,farhan.agarwal@nexuscorp.com,female,21.0,Engg,DevOps Engineer,2025-03-03,,N,113 591,4.0,2.0,3.0,YES,Married,2,3,0,0,12,3,4
+EMP0066,James,Kapoor,james.kapoor@nexuscorp.com,female,30.0,Information Technology,IT Support Specialist,20-09-2018,,No,63481,,,1.0,Yes,Married,3,2,7,4,9,2,1
+EMP0033,Vikram,Yadav,vikram.yadav@nexuscorp.com,M,29.0,,R&D Engineer,30-05-2022,,N,74011 USD,3.0,2.0,3.0,TRUE,SINGLE,1,1,3,3,8,4,3
+EMP0396,Wei,Johnson,wei.johnson@nexuscorp.com,Female,21.0,Sales,Sales Executive,2017/11/20 13:40:01,,No,85701,3,,3.0,0,single,5,1,8,7,22,3,3
+EMP0082,Sanya,Mishra,sanya.mishra@nexuscorp.com,male,,FINANCE,Finance Manager,09-12-2022,,No,116360 USD,4,1.0,3.0,TRUE,single,1,2,3,0,7,2,6
+EMP0391,Zara,Gupta,zara.gupta@nexuscorp.com,Female,28.0,Marketing,Marketing Specialist,2020/08/28 02:45:56,2025-10-28,YES,64 134,3.0,2.0,, no ,married,4,1,5,2,8,1,4
+EMP0241,Sofia,Tiwari,sofia.tiwari@nexuscorp.com,F,47.0,Research and Development,Product Researcher,"Jun 12, 2010",,NO," $95,898.00 ",2,2.0,3.0,No,Divorced,3,1,15,10,14,1,0
+EMP0520,Varun,Gupta,varun.guptanexuscorp.com,male,30.0,,Content Strategist,12/29/2012,,N,93740,5,3.0,3.0,0,SINGLE,4,2,13,13,11,3,4
+EMP0383,Meera,Nair,meera.nair@nexuscorp.com,FEMALE,28.0,Mktg,Brand Manager,"Nov 30, 2014",,N,124 183,Good,2.0,1.0,0,single,1,2,11,9,13,1,6
+EMP0419,Pranav,Mishra,pranav.mishra@nexuscorp.com,MALE,48.0,,R&D Engineer,31-07-2018,,No,"$75,271",2,1.0,2.0,TRUE,Married,1,0,7,3,9,4,2
+EMP0411,Nikhil,Tiwari,nikhil.tiwari@nexuscorp.com,M,21.0,,Research Scientist,2023-01-25,,no," $129,963.00 ",5.0,4.0,4.0,No,divorced,1,3,2,0,1,2,4
+EMP0358,Meera,Menon,meera.menon@nexuscorp.com,M,24.0,it,IT Support Specialist,2015-06-16,,no,"60,962",4,2.0,4.0,No,SINGLE,1,0,10,8,23,1,5
+EMP0207,Aarav,Saxena,aarav.saxena@,Male,150.0,I.T.,IT Support Specialist,09-07-2010,,No,,4,3.0,3.0,NO,married,4,2,15,6,16,1,0
+EMP0398,Aarav,Nanda,aarav.nanda@nexuscorp.com,male,36.0,marketing,Marketing Specialist,06/12/2014,,NO,"$63,117",2,2.0,,0,single,1,2,11,3,11,0,0
+EMP0218,Lakshmi,Varma,lakshmi.varma@nexuscorp.com,Male,41.0,Engineering,Software Engineer,2019/09/19 16:31:51,,NO,"112,197",4.0,4.0,3.0,0,divorced,4,1,6,4,6,1,5
+EMP0172,Ishaan,Patel, ISHAAN.PATEL@NEXUSCORP.COM ,male,44.0,FINANCE,Financial Analyst,2010/12/29 10:23:17,,No,"$93,127",3.0,2.0,3.0,No,married,2,1,15,2,5,6,5
+EMP0008,Tanvi,Reddy,tanvi.reddy@nexuscorp.com,M,21.0,Research & Development,Product Researcher,"Nov 10, 2018",,no,97 831,3,1.0,1.0,1,Divorced,3,1,7,5,10,1,5
+EMP0568,Ishaan,Jain,ishaan.jain@nexuscorp.com,M,32.0,Finance ,Finance Manager,09/22/2016,,N,"$103,139",3,2.0,2.0,No,married,5,1,9,3,13,1,0
+EMP0157,Kiran,Varma,kiran.varma@nexuscorp.com,M,33.0,human resources,Recruiter,10/28/2015,,no,51812,3,2.0,3.0,0,SINGLE,5,1,10,3,15,2,4
+EMP0404,Deepa,Kulkarni,deepa.kulkarni@nexuscorp.com,F,43.0,Marketing,Brand Manager,11-06-2010,,no,133 164,4,2.0,3.0,YES,Married,5,0,15,3,1,2,2
+EMP0351,Sanya,Saxena,sanya.saxena@nexuscorp.com,Female,49.0,Engineering,DevOps Engineer,02/21/2011,,NO,"114,517",3,2.0,4.0,1,divorced,5,2,14,3,9,4,5
+EMP0431,Arjun,Smith,arjun.smith@nexuscorp.com,Male,37.0,Human Resources,HR Generalist,25-04-2019,,NO,"57,506",4,4.0,4.0,NO,Single,2,2,6,6,11,1,5
+EMP0167,Siddharth,Patel,siddharth.patel@nexuscorp.com,MALE,22.0,HR,Recruiter,"Jul 10, 2017",,N,52386,3.0,1.0,1.0,YES,Married,4,0,8,6,2,4,0
+EMP0219,Gaurav,Yadav,gaurav.yadav@nexuscorp.com,male,34.0,MARKETING,Marketing Specialist,2013-07-04,,NO,63693 USD,1,3.0,2.0,0,Married,3,0,12,3,23,2,0
+EMP0254,Hiro,Singh,hiro.singh@nexuscorp.com,Male,33.0, Human Resources ,HR Manager,2016/03/04 23:05:01,,no,123924 USD,3,2.0,3.0,No,SINGLE,2,1,9,0,7,3,3
+EMP0045,Vidya,Smith,vidya.smith@nexuscorp.com,M,32.0,MARKETING,Marketing Specialist,2019-09-29,,No,55263 USD,4,2.0,3.0,0,Married,3,2,6,3,12,1,2
+EMP0153,Sahil,Jain,sahil.jain@nexuscorp.com,Female,34.0,r&d,Research Scientist,2016/06/05 22:54:36,,No,93628 USD,3,2.0,2.0,0,divorced,2,0,9,2,21,2,0
+EMP0334,Aisha,Taylor,aisha.taylor@nexuscorp.com,Female,49.0,ENGINEERING,Software Engineer,2011-03-06,,No," $105,770.00 ",4,3.0,3.0,No,divorced,1,1,14,2,14,0,1
+EMP0602,Naveen,Clark,naveen.clark@nexuscorp.com,FEMALE,25.0,MARKETING,Content Strategist,"Nov 29, 2024",2025/12/13 14:28:49,Yes,55373,3,1.0,3.0, yes ,Single,2,1,1,0,1,0,2
+EMP0506,Sofia,Gupta,sofia.gupta@nexuscorp.com,F,30.0,Engineering,DevOps Engineer,24-06-2014,,N,118593 USD,,1.0,1.0,YES,single,2,1,11,3,16,1,3
+EMP0050,Aditi,Mishra,aditi.mishra@nexuscorp.com,female,44.0,sales,Account Manager,07-06-2012,,no,104351,4,4.0,4.0,0,married,5,2,13,13,1,1,6
+EMP0373,Emily,Verma,emily.verma@nexuscorp.com,MALE,41.0,Finance,Finance Manager,21-05-2012,,N,162 548,4,3.0,2.0,No,,2,2,13,4,1,3,3
+EMP0099,Rohan,Taylor,rohan.taylor@nexuscorp.com,Male,40.0,ENGINEERING,DevOps Engineer,"Mar 10, 2010",,No,"$81,221",4,2.0,3.0, no ,divorced,3,2,15,10,1,2,1
+EMP0268,Emily,Malhotra,emily.malhotra@nexuscorp.com,female,22.0,Research & Development,R&D Engineer,2011-01-28,,N," $103,959.00 ",4,4.0,3.0,No,single,5,2,14,4,9,3,3
+EMP0586,Chetan,Jain,chetan.jain@nexuscorp.com,male,26.0,ENGINEERING,Software Engineer,04/18/2023,,N,"63,748",1,1.0,1.0,0,Single,5,0,2,2,8,3,0
+EMP0337,Neha,Mehta,neha.mehta@nexuscorp.com,M,35.0,Sales,Sales Executive,"Nov 18, 2013",,N,83098,4.0,2.0,3.0,No,Divorced,3,0,12,1,9,3,1
+EMP0361,Maria,Singh,maria.singh@nexuscorp.com,female,31.0,Mktg,Brand Manager,03/26/2016,,No,,3,3.0,2.0,TRUE,Married,3,0,9,9,15,0,4
+EMP0371,Ritu,Kapoor, RITU.KAPOOR@NEXUSCORP.COM ,male,150.0,Engineering,DevOps Engineer,15-07-2022,30-12-2025,YES,"$113,332",60%,3.0,2.0,FALSE,Married,4,0,3,0,14,3,0
+EMP0013,Yash,Lee,yash.lee@nexuscorp.com,F,31.0,SALES,Sales Executive,2011-09-10,,NO," $64,895.00 ",3,2.0,1.0,No,Divorced,4,1,14,14,1,2,5
+EMP0539,Bhavna,Rao,bhavna.raonexuscorp.com,FEMALE,24.0,R&D,R&D Engineer,2021/07/13 02:33:22,2023-09-18,Yes," $110,561.00 ",4,2.0,1.0,FALSE,Married,2,1,4,4,10,0,6
+EMP0504,Isha,Sharma,isha.sharma@nexuscorp.com,Male,42.0,Engineering,Engineering Manager,2012-09-17,,no,"160,342",4,2.0,,0,Divorced,1,1,13,9,15,2,4
+EMP0056,Nikhil,Kumar,nikhil.kumar@nexuscorp.com,Male,38.0,HR,HR Manager,09-03-2020,,no,"129,885",3,1.0,2.0,YES,SINGLE,2,1,5,0,4,2,5
+EMP0609,Sanya,Dubey,sanya.dubey@nexuscorp.com,male,21.0,FINANCE,Finance Manager,"Dec 06, 2015",,no,115931 USD,3,2.0,2.0,Yes,SINGLE,3,1,10,5,12,4,3
+EMP0202,Rohan,Mishra,rohan.mishra@nexuscorp.com,FEMALE,21.0,Sales,Sales Executive,09/24/2022,,no,55734 USD,3,2.0,3.0, no ,,3,1,3,0,1,5,5
+EMP0080,Vivek,Shah,vivek.shah@nexuscorp.com,M,42.0,Finance,Financial Analyst,2022-12-18,02/09/2024,YES,"$70,759",4,1.0,3.0,1,SINGLE,5,2,3,3,13,3,5
+EMP0467,Nikhil,Malhotra,nikhil.malhotra@nexuscorp.com,M,22.0,IT,Systems Administrator,21-02-2025,,no,62943,2,2.0,3.0,0,Single,1,0,0,0,14,1,4
+EMP0320,Pooja,Gupta,pooja.gupta@nexuscorp.com,male,36.0,Engineering,DevOps Engineer,"Sep 13, 2019",2021/05/19 18:27:33,Y,"87,044",Good,3.0,4.0,TRUE,married,4,0,6,0,8,1,3
+EMP0601,Rohan,Verma,rohan.verma@nexuscorp.com,Male,33.0,Finance,Finance Manager,05-01-2025,05/05/2025,Yes," $91,527.00 ",2,2.0,2.0, no ,Married,3,1,0,0,16,2,4
+EMP0596,Rakesh,Menon,rakesh.menon@nexuscorp.com,F,22.0,Information Technology,IT Support Specialist,"Mar 17, 2021",,No,"44,800",Average,2.0,4.0,No,divorced,1,2,4,2,9,3,2
+EMP0552,Aisha,Clark,aisha.clark@nexuscorp.com,M,21.0,MARKETING,Marketing Specialist,2020-04-22,,No,"$51,580",3.0,3.0,2.0,YES,Single,3,0,5,1,19,2,3
+EMP0346,Yash,Saxena,yash.saxena@nexuscorp.com,Female,21.0,FINANCE,Finance Manager,"Oct 12, 2020","Dec 23, 2023",Y,106639,4,4.0,3.0,0,single,5,0,5,0,22,5,5
+EMP0259,Daniel,Taylor,daniel.taylor@nexuscorp.com,M,36.0,Sales,Sales Executive,"Jul 08, 2021",2025/07/04 08:44:44,Y,"57,461",3,2.0,2.0,YES,married,3,1,4,1,4,0,1
+EMP0290,Neha,Wilson,neha.wilson@nexuscorp.com,FEMALE,21.0,Mktg,Marketing Specialist,2025-05-29,11/06/2025,Y,"38,744",3,1.0,2.0,0,SINGLE,5,2,0,0,16,1,5
+EMP0274,Ananya,Mehta,ananya.mehta@nexuscorp.com,female,38.0,Information Technology,Systems Administrator,"Mar 22, 2012",,N,66715,3.0,2.0,1.0,NO,SINGLE,4,1,13,2,11,1,5
+EMP0010,Vikram,Lee,vikram.lee@nexuscorp.com,FEMALE,38.0,Marketing,Marketing Specialist,"Jun 18, 2013",,N,"$71,231",4,2.0,3.0,0,SINGLE,4,1,12,9,3,1,6
+EMP0507,Kabir,Joshi,kabir.joshi@nexuscorp.com,MALE,21.0,R&D,Research Scientist,2020-09-16,,No,90449 USD,3,,3.0,Yes,divorced,2,1,5,5,15,4,2
+EMP0265,Wei,Joshi,wei.joshi@nexuscorp.com,Female,39.0,IT,IT Support Specialist,"Sep 28, 2011",,N,85 895,80%,1.0,2.0,No,Single,2,2,14,12,11,3,5
+EMP0074,Chetan,Shah,chetan.shah@nexuscorp.com,Female,47.0,,Product Researcher,31-10-2012,,N," $110,588.00 ",4,3.0,2.0,FALSE,Single,2,1,13,8,5,0,5
+EMP0042,Pooja,Shah,pooja.shah@nexuscorp.com,female,28.0,human resources,HR Generalist,"Aug 20, 2019",2022/06/13 19:33:28,yes,48 331,2,2.0,1.0,TRUE,divorced,4,1,6,3,19,3,2
+EMP0354,Vidya,Saxena,vidya.saxena@nexuscorp.com,female,41.0,Mktg,Content Strategist,2015-06-07,,NO,52 652,2,2.0,2.0,No,SINGLE,5,0,10,2,21,4,2
+EMP0458,Uday,Wilson,uday.wilson@nexuscorp.com,Female,37.0,Engineering,Engineering Manager,"Jan 18, 2016",,N,121997 USD,3,2.0,1.0,NO,divorced,3,1,9,0,11,4,3
+EMP0269,Maria,Patel,maria.patel@nexuscorp.com,FEMALE,42.0,Mktg,Brand Manager,2013/09/03 20:03:33,,no,"$154,695",5,3.0,4.0,0,married,1,1,12,8,11,3,2
+EMP0480,Chen,Nair,chen.nair@nexuscorp.com,Male,39.0,I.T.,Systems Administrator,2012-10-31,,no,77105,5,4.0,2.0,FALSE,Single,2,2,13,2,29,0,1
+EMP0388,Kabir,Joshi,kabir.joshi@nexuscorp.com,Male,25.0,marketing,Content Strategist,02/17/2019,,no," $63,797.00 ",2,4.0,,FALSE,Single,5,1,6,2,11,2,5
+EMP0016,Sneha,Srinivasan,sneha.srinivasan@nexuscorp.com,M,26.0,FINANCE,Financial Analyst,01/26/2022,,N,77463 USD,4,4.0,3.0,NO,Married,3,2,3,1,9,2,5
+EMP0180,Zara,Wilson,zara.wilson@nexuscorp.com,FEMALE,36.0,Research & Development,R&D Engineer,08-10-2011,,no," $85,828.00 ",80%,2.0,3.0,No,Married,2,2,14,0,14,2,3
+EMP0426,Kiran,Wang,kiran.wang@nexuscorp.com,MALE,32.0,Engineering,Engineering Manager,2010/02/24 19:10:41,2013/05/01 04:48:26,Yes,"$205,851",1,2.0,2.0,Yes,divorced,4,1,15,15,10,4,3
+EMP0183,Neha,Kulkarni,neha.kulkarni@nexuscorp.com,M,38.0,Human Resources,HR Manager,08/31/2016,,N,132769,4,3.0,3.0,Yes,married,3,1,9,1,7,4,6
+EMP0188,Sneha,Pillai,sneha.pillai@nexuscorp.com,FEMALE,35.0,R&D,R&D Engineer,2015/04/30 15:42:34,,No,130281 USD,3,3.0,3.0,1,single,5,0,10,3,16,3,1
+EMP0147,Tanvi,Srinivasan,tanvi.srinivasan@nexuscorp.com,F,29.0, Human Resources ,Recruiter,30-12-2024,07/17/2025,Yes,43938,2,1.0,2.0,0,married,1,1,0,0,10,2,6
+EMP0546,Vidya,Rao,vidya.rao@nexuscorp.com,female,23.0,r&d,R&D Engineer,2021/12/15 19:22:45,,NO,79304 USD,2,3.0,3.0,No,married,4,1,4,3,11,1,2
+EMP0187,Sanya,Patel,sanya.patel@nexuscorp.com,F,28.0,Human Resources,HR Generalist,"Apr 23, 2021",,No,"58,600",4,3.0,3.0,No,divorced,1,1,4,4,25,3,6
+EMP0617,Siddharth,Nair,siddharth.nair@nexuscorp.com,M,24.0, Human Resources ,HR Manager,"Feb 06, 2020",,No,"$104,968",2.0,1.0,2.0,Yes,married,1,3,5,1,21,3,2
+EMP0430,James,Shah,james.shah@nexuscorp.com,female,42.0,Information Technology,IT Support Specialist,14-10-2010,,no,64140 USD,60%,2.0,3.0, no ,,2,1,15,9,17,1,6
+EMP0091,Priya,Varma,priya.varma@,MALE,21.0,,Accountant,2024-02-05,,N," $49,298.00 ",5,4.0,4.0,NO,divorced,4,2,1,1,3,2,1
+EMP0476,Aisha,Saxena,aisha.saxena@nexuscorp.com,Male,27.0,Marketing,Brand Manager,2011/05/01 12:52:11,,No," $126,708.00 ",3,1.0,2.0, no ,single,2,1,14,3,8,3,0
+EMP0204,Naveen,Mehta,naveen.mehta@nexuscorp.com,male,27.0,human resources,Recruiter,2014-07-20,,NO,"56,648",3,2.0,2.0,FALSE,SINGLE,4,2,11,2,10,2,5
+EMP0571,Divya,Kulkarni,divya.kulkarni@nexuscorp.com,female,28.0,Sales,Sales Manager,01-01-2021,,No,"$128,554",4.0,2.0,3.0,1,divorced,3,1,4,1,12,2,6
+EMP0063,Gaurav,Mehta,gaurav.mehta@nexuscorp.com,F,26.0,Research and Development,Research Scientist,"Aug 04, 2015",,No,95557,3,3.0,3.0, no ,Married,2,0,10,4,2,1,2
+EMP0229,Pranav,Lee,pranav.lee@nexuscorp.com,female,30.0,IT,Systems Administrator,12/14/2012,,no,77281 USD,4,2.0,3.0,YES,SINGLE,4,2,13,12,14,5,4
+EMP0212,Yash,Wilson,yash.wilson@nexuscorp.com,female,38.0,IT,Systems Administrator,2012/02/02 08:15:05,,No,102051,3,1.0,3.0,FALSE,SINGLE,4,0,13,11,7,1,3
+EMP0291,Rohan,Tiwari,rohan.tiwari@nexuscorp.com,female,35.0,engineering,Engineering Manager,20-02-2016,02/28/2025,Y,"162,629",Average,3.0,3.0,FALSE,Married,3,1,9,6,14,2,4
+EMP0448,Aarav,Sinha,aarav.sinha@nexuscorp.com,F,33.0,Finance,Financial Analyst,2016-05-23,,No,81323,3,3.0,2.0,0,divorced,3,1,9,3,7,3,1
+EMP0377,Ishaan,Sharma,ishaan.sharma@nexuscorp.com,MALE,29.0,Information Technology,IT Support Specialist,"Sep 11, 2020",,No,51795 USD,3,2.0,,YES,SINGLE,2,2,5,2,11,1,5
+EMP0225,Vikram,Gandhi,vikram.gandhi@nexuscorp.com,male,45.0,sales,Sales Executive,"Mar 16, 2014",,NO,66114,3,1.0,2.0,NO,divorced,4,0,11,9,3,1,0
+EMP0126,Sanya,Gandhi,sanya.gandhi@nexuscorp.com,FEMALE,22.0,marketing,Content Strategist,2019/06/07 09:43:58,,no,54 669,4.0,3.0,4.0,FALSE,SINGLE,5,2,6,4,17,1,6
+EMP0349,Nikhil,Tiwari,nikhil.tiwari@nexuscorp.com,Male,25.0,SALES,Sales Manager,08-06-2024,11/28/2024,Y,"$118,961",,2.0,, no ,Divorced,5,2,1,1,11,3,3
+EMP0035,Sneha,Nguyen,sneha.nguyen@nexuscorp.com,M,21.0,Research & Development,Research Scientist,2016-07-06,,No,76734 USD,Below Average,,2.0,No,single,5,1,9,8,8,3,2
+EMP0149,Farhan,Tiwari,farhan.tiwarinexuscorp.com,M,35.0,Human Resources,Recruiter,"Jul 14, 2021",,no," $50,909.00 ",4,3.0,4.0,0,SINGLE,1,1,4,0,9,1,2
+EMP0534,Kiran,Desai, KIRAN.DESAI@NEXUSCORP.COM ,female,42.0,IT,IT Support Specialist,2016-12-14,,No,40 597,4.0,4.0,3.0,FALSE,Single,3,1,9,8,7,7,6
+EMP0528,Divya,Sharma,divya.sharma@nexuscorp.com,MALE,27.0,Engg,DevOps Engineer,2018-04-04,,No,95 215,Below Average,2.0,1.0,YES,SINGLE,4,2,7,5,4,4,1
+EMP0311,Divya,Wilson,divya.wilson@nexuscorp.com,M,23.0,engineering,Software Engineer,"Dec 11, 2024",,N,"69,384",,3.0,3.0,No,married,2,2,1,0,8,1,6
+EMP0112,Divya,Verma,divya.verma@nexuscorp.com,Female,32.0,SALES,Account Manager,2021/03/07 03:09:48,,N,"$136,532",5,3.0,3.0,0,Single,3,1,4,4,7,2,6
+EMP0249,Sanya,Nanda,sanya.nanda@nexuscorp.com,MALE,26.0,Research & Development,Product Researcher,12/05/2010,,N," $100,171.00 ",2,2.0,2.0,FALSE,Divorced,4,1,15,2,5,2,3
+EMP0209,Maria,Varma,maria.varma@nexuscorp.com,male,28.0,Research and Development,Research Scientist,2017-07-03,,No,112 562,3,3.0,4.0,NO,divorced,1,0,8,0,15,3,1
+EMP0352,Aarav,Singh,aarav.singh@nexuscorp.com,Male,53.0, Human Resources ,HR Manager,2014/02/19 11:22:42,,N," $124,616.00 ",,1.0,2.0,YES,Divorced,2,2,11,11,7,0,1
+EMP0443,Lakshmi,Joshi,lakshmi.joshi@nexuscorp.com,Male,37.0,Engg,Engineering Manager,04/25/2013,,NO," $165,648.00 ",3,2.0,1.0, no ,married,3,1,12,0,16,2,3
+EMP0190,Sahil,Gandhi,sahil.gandhi@nexuscorp.com,male,34.0,Finance,Accountant,"Jun 07, 2018",,NO,51807 USD,3,,3.0, no ,Divorced,3,1,7,1,15,5,4
+EMP0557,Uday,Saxena,uday.saxena@nexuscorp.com,male,39.0, Sales ,Account Manager,03/10/2021,,NO,"$87,163",5,3.0,,FALSE,divorced,5,1,4,1,10,2,0
+EMP0175,Sofia,Kumar,sofia.kumar@nexuscorp.com,male,43.0,ENGINEERING,Engineering Manager,"May 24, 2014",,No,185 954,5,3.0,2.0,FALSE,divorced,4,0,11,5,11,2,3
+EMP0106,Meera,Malhotra,meera.malhotra@nexuscorp.com,FEMALE,21.0,Finance ,Finance Manager,02/17/2017,,N,"113,071",4,3.0,3.0,FALSE,married,4,0,8,0,20,2,3
+EMP0417,Vivek,Kapoor,vivek.kapoor@nexuscorp.com,female,39.0,marketing,Marketing Specialist,2020-11-01,2021-03-16,Yes,"$43,909",2,2.0,2.0,FALSE,SINGLE,4,1,5,0,16,1,0
+EMP0170,Vidya,Nanda,vidya.nanda@nexuscorp.com,female,43.0,Finance,Financial Analyst,2010/02/27 07:43:33,,NO,"103,446",4,3.0,3.0,No,SINGLE,5,2,15,14,4,3,0
+EMP0222,Aarav,Sharma,aarav.sharma@nexuscorp.com,F,34.0,I.T.,Systems Administrator,2022/11/03 19:49:03,,No,"62,198",3,2.0,2.0,0,Divorced,2,0,3,2,19,2,1
+EMP0053,Vidya,Shetty,vidya.shetty@nexuscorp.com,F,34.0,Engineering,DevOps Engineer,2021-03-27,,no,103 940,4,2.0,2.0,0,Married,5,2,4,0,9,1,6
+EMP0497,Deepa,Kumar,deepa.kumar@nexuscorp.com,FEMALE,33.0,sales,Sales Executive,2014/03/24 15:01:00,2016/10/11 17:11:31,Y,64 966,2,1.0,2.0,FALSE,married,4,1,11,11,17,2,4
+EMP0327,Kiran,Kulkarni,kiran.kulkarni@nexuscorp.com,FEMALE,21.0,,Product Researcher,2025-05-17,,N,"72,539",3,3.0,3.0, yes ,Married,1,0,0,0,13,3,3
+EMP0618,Gaurav,Khan,gaurav.khan@nexuscorp.com,F,25.0,human resources,HR Generalist,03/15/2011,2020/10/12 15:40:23,Y,77005 USD,3,2.0,,FALSE,Married,3,0,14,11,12,1,0
+EMP0591,Arjun,Patel,arjun.patel@nexuscorp.com,Male,25.0,Engg,Software Engineer,2014-02-19,,NO,"$123,551",4,3.0,3.0,NO,divorced,1,1,11,2,15,3,5
+EMP0292,Manish,Menon,manish.menon@nexuscorp.com,Female,26.0,Research & Development,Research Scientist,2016-05-09,,No," $96,427.00 ",4,3.0,1.0, no ,SINGLE,2,3,9,3,9,3,3
+EMP0029,Hiro,Shetty,hiro.shetty@nexuscorp.com,F,25.0,finance,Finance Manager,23-08-2017,,NO,116930 USD,2,1.0,1.0, yes ,,4,1,8,4,4,3,3
+EMP0120,Daniel,Nanda, DANIEL.NANDA@NEXUSCORP.COM ,male,31.0,,Sales Manager,2015-09-06,,No,"129,800",3,4.0,4.0,NO,divorced,2,0,10,10,22,1,5
+EMP0584,Akash,Brown,akash.brown@nexuscorp.com,MALE,38.0,Human Resources,HR Generalist,05-02-2013,,no,"46,775",4,3.0,2.0,No,divorced,3,2,12,0,9,1,6
+EMP0256,Sofia,Desai,sofia.desai@nexuscorp.com,Male,47.0,Sales,Account Manager,"May 21, 2010",,NO," $93,385.00 ",3,3.0,3.0,No,Divorced,1,0,15,6,14,0,6
+EMP0007,Deepa,Shetty,deepa.shetty@nexuscorp.com,FEMALE,21.0,sales,Sales Manager,26-01-2020,01-03-2021,NO,145435 USD,Good,4.0,3.0,NO,single,2,0,5,1,7,3,1
+EMP0021,Pranav,Kumar,pranav.kumarnexuscorp.com,female,26.0,Marketing,Brand Manager,"Feb 07, 2017",,No,"104,866",2,3.0,3.0,No,SINGLE,1,0,8,5,15,0,3
+EMP0457,Aditi,Taylor,aditi.taylor@nexuscorp.com,male,28.0,Finance,Finance Manager,13-07-2013,,No,189711,5,3.0,3.0,YES,Single,3,1,12,2,1,4,1
+EMP0545,Pranav,Bansal,pranav.bansal@nexuscorp.com,F,40.0,Marketing,Content Strategist,2011-08-13,,NO,,4,1.0,,FALSE,,2,1,14,9,17,7,6
+EMP0357,Emily,Martin,emily.martin@nexuscorp.com,F,40.0,R&D,Product Researcher,2014-09-20,,no,82 246,2,2.0,, no ,Married,2,0,11,4,24,1,0
+EMP0399,Farhan,Gupta,farhan.gupta@nexuscorp.com,Female,21.0,Information Technology,Systems Administrator,"Jul 01, 2020","Aug 06, 2021",Yes,"$71,232",3,1.0,1.0,1,SINGLE,4,1,5,0,10,6,3
+EMP0071,Nikhil,Garcia,nikhil.garcia@nexuscorp.com,F,21.0,R&D,Product Researcher,29-04-2025,2025-11-15,YES,83191 USD,2,2.0,2.0,FALSE,Married,4,1,0,0,1,3,0
+EMP0301,Sanya,Taylor,sanya.taylor@nexuscorp.com,Female,48.0,IT,Systems Administrator,"Dec 24, 2010",,No,74481,2.0,2.0,3.0, no ,single,5,1,15,13,26,2,6
+EMP0609,Sanya,Dubey,sanya.dubey@nexuscorp.com,male,21.0,FINANCE,Finance Manager,"Dec 06, 2015",,no,115931 USD,3,2.0,2.0,Yes,SINGLE,3,1,10,5,12,4,3
+EMP0364,Daniel,Smith,daniel.smith@nexuscorp.com,Female,30.0,ENGINEERING,DevOps Engineer,31-03-2013,,N,83 753,2,2.0,3.0,Yes,Single,2,0,12,11,14,3,0
+EMP0318,Maria,Mehta,maria.mehta@nexuscorp.com,FEMALE,31.0,ENGINEERING,Software Engineer,20-05-2016,,no,97044,3,2.0,2.0, no ,Divorced,2,1,9,4,6,2,1
+EMP0184,Maria,Menon, MARIA.MENON@NEXUSCORP.COM ,male,31.0,Information Technology,Systems Administrator,2019-06-19,,No,,4,2.0,2.0,NO,,2,1,6,5,29,1,2
+EMP0145,Sourav,Sharma,sourav.sharma@nexuscorp.com,Male,25.0,Sales,Recruiter,02-06-2024,,N,3756400,3,2.0,1.0,NO,Divorced,2,1,1,0,9,1,3
+EMP0548,Rohit,Varma,rohit.varma@nexuscorp.com,FEMALE,27.0, Sales ,Account Manager,2017-12-30,,No,96376 USD,4.0,3.0,3.0,No,divorced,5,1,8,3,14,1,3
+EMP0269,Maria,Patel,maria.patel@nexuscorp.com,FEMALE,42.0,Mktg,Brand Manager,2013/09/03 20:03:33,,no,"$154,695",5,3.0,4.0,0,married,1,1,12,8,11,3,2
+EMP0278,Akash,Shah,akash.shah@nexuscorp.com,M,25.0,Engineering,Engineering Manager,11/05/2010,,N," $192,398.00 ",3,3.0,4.0,0,Single,4,1,15,2,11,1,6
+EMP0095,Priya,Wilson,priya.wilson@nexuscorp.com,male,31.0,MARKETING,Content Strategist,2024/01/15 15:48:09,,NO," $56,495.00 ",3.0,2.0,1.0,Yes,divorced,3,1,1,1,22,1,0
+EMP0416,Vivek,Lee,vivek.lee@,Male,40.0, Sales ,Account Manager,2017/01/12 07:19:18,,N,83239,4,2.0,,FALSE,SINGLE,1,2,8,2,8,3,4
+EMP0206,Zara,Shetty,zara.shetty@nexuscorp.com,Male,23.0,Mktg,Marketing Specialist,"Apr 08, 2016",,No,61 237,3,3.0,3.0,1,Divorced,4,1,9,7,7,2,2
+EMP0495,Pooja,Varma,pooja.varma@nexuscorp.com,FEMALE,29.0,Research and Development,Research Scientist,06/14/2011,,no,"$117,739",5.0,4.0,3.0,NO,Divorced,5,2,14,11,2,0,1
+EMP0479,Ishaan,Chandra,ishaan.chandra@nexuscorp.com,female,46.0,MARKETING,Brand Manager,24-06-2013,,N,"$128,324",80%,4.0,,NO,married,3,2,12,10,14,4,1
+EMP0510,Meera,Smith,meera.smith@nexuscorp.com,F,32.0,Research & Development,R&D Engineer,22-08-2016,,no,109245 USD,3,3.0,3.0,FALSE,Married,4,2,9,7,10,1,4
+EMP0567,Chen,Dubey,chen.dubey@nexuscorp.com,MALE,27.0,Sales,Sales Manager,2019-02-07,,No,,3,1.0,1.0,TRUE,divorced,2,2,6,1,22,3,2
+EMP0519,Isha,Garcia,isha.garcia@nexuscorp.com,MALE,21.0,SALES,Sales Executive,2018-07-06,,NO,,3,2.0,3.0, no ,married,3,2,7,0,17,0,0
+EMP0143,Daniel,Johnson,daniel.johnson@nexuscorp.com,MALE,42.0,ENGINEERING,DevOps Engineer,30-05-2021,,No,100 808,4,3.0,3.0,NO,married,4,1,4,0,30,0,5
+EMP0604,Neha,Menon,neha.menon@nexuscorp.com,Male,35.0,Engineering,Software Engineer,"Mar 08, 2013",,No,103304 USD,4,2.0,3.0,1,divorced,5,0,12,5,21,2,2
+EMP0324,Nikhil,Chandra,nikhil.chandranexuscorp.com,M,32.0,Finance ,Financial Analyst,11/07/2021,,no,"$108,755",5,2.0,2.0,YES,divorced,4,1,4,3,5,4,6
+EMP0332,Harini,Mishra,harini.mishra@nexuscorp.com,Female,35.0,Finance,Accountant,"Apr 07, 2020",,No,91324 USD,4,3.0,2.0,No,Single,5,2,5,4,13,0,4
+EMP0387,Naveen,Iyer,naveen.iyer@nexuscorp.com,female,24.0,IT,IT Support Specialist,02/24/2020,,N,"57,619",5,4.0,4.0, no ,divorced,2,2,5,0,16,5,3
+EMP0496,Sahil,Kumar,sahil.kumar@nexuscorp.com,MALE,31.0,R&D,Product Researcher,2015-06-19,"May 01, 2025",YES,"$137,198",4,3.0,3.0,Yes,Divorced,1,2,10,10,8,2,0
+EMP0543,Uday,Johnson,uday.johnson@nexuscorp.com,,40.0,finance,Accountant,"Feb 02, 2012","Jan 29, 2016",yes," $67,523.00 ",4,1.0,2.0,No,Married,2,2,13,0,3,2,3
+EMP0550,Manish,Gandhi,manish.gandhi@nexuscorp.com,MALE,24.0,R&D,Product Researcher,2022/07/05 22:33:49,2025/02/14 18:45:28,yes,84 872,3,2.0,3.0, no ,single,5,2,3,3,5,2,4
+EMP0030,Emily,Nair,emily.nairnexuscorp.com,MALE,26.0,R&D,Research Scientist,2019-01-12,,No,88 296,3,2.0,2.0,1,SINGLE,1,2,6,2,10,3,3
+EMP0078,Divya,Desai,divya.desai@nexuscorp.com,M,34.0,Research & Development,Product Researcher,06/15/2017,,N,105012 USD,3,2.0,3.0,No,married,5,1,8,8,10,1,3
+EMP0415,Divya,Nair,divya.nair@nexuscorp.com,female,35.0,Research & Development,R&D Engineer,03/05/2024,,NO," $67,214.00 ",4,3.0,3.0,YES,divorced,3,1,1,0,10,1,0
+EMP0493,Rohan,Iyer,rohan.iyer@nexuscorp.com,male,37.0,Engg,DevOps Engineer,"Aug 28, 2011",,N," $119,768.00 ",3.0,,2.0,YES,SINGLE,2,1,14,11,15,2,1
+EMP0098,Sourav,Khan,sourav.khan@nexuscorp.com,FEMALE,21.0,finance,Financial Analyst,01/13/2022,,N,"64,691",Below Average,3.0,4.0,NO,SINGLE,4,0,3,0,1,1,4
+EMP0456,Zara,Martin,zara.martin@nexuscorp.com,MALE,38.0,Mktg,Brand Manager,"May 28, 2015",,NO,95 544,3.0,3.0,3.0,0,single,2,1,10,4,16,1,2
+EMP0408,Daniel,Patel,daniel.patel@nexuscorp.com,FEMALE,32.0,sales,Sales Manager,18-04-2019,,no,145 553,2,1.0,3.0,FALSE,SINGLE,4,2,6,1,5,2,3
+EMP0578,Vikram,Shetty,vikram.shetty@nexuscorp.com,FEMALE,21.0,human resources,HR Manager,"Nov 25, 2022",,No,"112,842",3,2.0,3.0, no ,Married,1,1,3,3,15,3,5
+EMP0055,Varun,Nguyen,varun.nguyen@nexuscorp.com,Female,40.0,MARKETING,Brand Manager,"Aug 14, 2015",,N,"$121,554",4.0,3.0,2.0,FALSE,Divorced,5,1,10,3,8,7,3
+EMP0127,Sourav,Taylor,sourav.taylor@nexuscorp.com,M,31.0,SALES,Sales Manager,"Apr 01, 2018",,N,"$86,857",Below Average,1.0,2.0, no ,SINGLE,1,1,7,3,3,2,1
+EMP0368,Rohit,Reddy,rohit.reddy@nexuscorp.com,M,35.0,Human Resources,Recruiter,2019-10-15,,NO,"$50,141",,2.0,3.0,FALSE,single,2,1,6,0,8,3,6
+EMP0200,Meera,Gupta,meera.gupta@nexuscorp.com,Female,21.0,Human Resources,HR Generalist,04-01-2020,,NO,"36,171",3,3.0,,0,Married,4,1,5,0,7,1,5
+EMP0224,Akash,Taylor,akash.taylor@nexuscorp.com,F,28.0,ENGINEERING,Software Engineer,2011/09/27 02:08:27,,no,"100,400",2,1.0,3.0,YES,SINGLE,5,0,14,11,25,2,4
+EMP0169,Sahil,Sharma,sahil.sharmanexuscorp.com,FEMALE,38.0,MARKETING,Content Strategist,2017-06-12,,no," $74,940.00 ",Average,3.0,4.0,NO,single,3,1,8,3,4,1,1
+EMP0164,Kavya,Garcia,kavya.garcia@nexuscorp.com,Female,32.0,Sales,Sales Manager,"Jul 29, 2011",,No,122 073,3,2.0,3.0,0,single,4,0,14,14,2,3,1
+EMP0194,Divya,Taylor,divya.taylor@nexuscorp.com,Female,35.0, Sales ,Account Manager,24-04-2010,,No," $78,833.00 ",4,3.0,2.0, no ,divorced,3,0,15,13,17,1,6
+EMP0083,Sneha,Yadav,sneha.yadav@nexuscorp.com,male,41.0,Finance ,Accountant,01/30/2012,,NO," $66,806.00 ",3,4.0,3.0,0,Married,5,2,13,1,2,1,6
+EMP0319,Sneha,Patel,sneha.patel@nexuscorp.com,Female,28.0,HR,HR Manager,2015-12-13,,No,113441,4,3.0,4.0,NO,Married,4,1,10,9,18,4,3
+EMP0370,Neha,Sinha,neha.sinha@nexuscorp.com,male,46.0,Mktg,Content Strategist,2013/03/10 16:52:46,,NO,"57,312",,2.0,2.0,NO,divorced,5,1,12,3,5,4,0
+EMP0582,Meera,Mehta,meera.mehta@nexuscorp.com,female,34.0,Research and Development,Research Scientist,"Dec 03, 2022",2025/11/19 09:41:31,yes,101 113,2,,2.0,0,Divorced,2,0,3,3,12,3,5
+EMP0003,Divya,Lee,divya.lee@nexuscorp.com,Male,32.0,finance,Financial Analyst,"Nov 06, 2020",2021/12/11 00:00:00,N,"84,400",5,3.0,3.0,FALSE,Single,2,2,5,0,12,5,6
+EMP0293,Rahul,Desai,rahul.desai@nexuscorp.com,MALE,26.0,Human Resources,HR Generalist,"Jul 20, 2024","Mar 14, 2025",yes,53 566,3,3.0,3.0,0,single,4,1,1,0,29,1,2
+EMP0322,Deepa,Smith,deepa.smith@nexuscorp.com,Female,21.0,R&D,Product Researcher,2019-03-07,,No,,4,,4.0,No,Divorced,5,2,6,5,1,4,3
+EMP0279,Kavya,Jain,kavya.jain@nexuscorp.com,female,33.0,Marketing,Content Strategist,2024/06/14 09:50:27,,No,58 353,3,2.0,2.0,0,single,5,1,1,0,2,1,3
+EMP0252,Isha,Joshi,isha.joshi@nexuscorp.com,male,21.0,Research and Development,R&D Engineer,17-11-2023,,no,85849 USD,80%,3.0,3.0,FALSE,divorced,1,0,2,1,2,2,1
+EMP0235,Farhan,Rao,farhan.rao@nexuscorp.com,male,35.0,HR,HR Manager,"Feb 18, 2018",2025/10/25 18:12:23,Yes,123351 USD,3,2.0,4.0, no ,Single,2,2,7,3,13,1,6
+EMP0393,Priya,Kapoor,priya.kapoor@nexuscorp.com,MALE,23.0,Sales,Sales Executive,"Nov 23, 2020",,N,71 918,,3.0,2.0, no ,Married,2,3,5,4,13,2,0
+EMP0518,Naveen,Malhotra,naveen.malhotra@nexuscorp.com,F,29.0,it,Systems Administrator,03-02-2014,,no,92368,5,3.0,2.0,FALSE,married,4,1,11,9,9,2,3
+EMP0308,Kavya,Taylor,kavya.taylor@nexuscorp.com,MALE,34.0,Finance,Accountant,2012-12-14,,No,"53,144",3.0,2.0,1.0,NO,Single,1,1,13,13,11,5,5
+EMP0009,Chetan,Singh,chetan.singh@nexuscorp.com,Male,21.0,marketing,Content Strategist,09-02-2025,,No," $48,533.00 ",4,3.0,4.0, no ,Single,2,2,0,0,10,2,1
+EMP0522,Shreya,Clark,shreya.clark@nexuscorp.com,Female,23.0,Research and Development,Product Researcher,06-08-2016,,NO,92 899,3,,2.0,Yes,SINGLE,3,0,9,0,15,2,1
+EMP0524,Lakshmi,Pillai,lakshmi.pillai@nexuscorp.com,F,21.0,,Accountant,2022/04/11 16:09:35,,No,"$67,800",4,3.0,4.0,No,Single,3,1,3,1,13,1,1
+EMP0394,Emily,Shetty,emily.shetty@nexuscorp.com,female,26.0,Finance,Accountant,2020-10-03,,N,"55,568",2.0,1.0,2.0,YES,Married,3,1,5,0,13,2,3
+EMP0133,Daniel,Nguyen, DANIEL.NGUYEN@NEXUSCORP.COM ,FEMALE,32.0,Engineering,DevOps Engineer,07-10-2019,,NO,"$118,747",3,3.0,2.0, no ,Single,5,1,6,1,14,5,1
+EMP0020,Neha,Gupta,neha.gupta@nexuscorp.com,Male,30.0,FINANCE,Finance Manager,22-09-2012,,No,178022,5,3.0,3.0,0,divorced,5,2,13,13,28,1,3
+EMP0001,Arjun,Clark,arjun.clark@nexuscorp.com,Male,38.0,Finance ,Accountant,2016/10/19 14:42:50,2018-09-23,Yes,"$61,330",3,1.0,1.0,0,married,4,0,9,0,18,4,5
+EMP0144,Maria,Kapoor,maria.kapoor@nexuscorp.com,M,39.0,ENGINEERING,Engineering Manager,2010-12-30,,No,171080 USD,4.0,2.0,3.0, no ,Divorced,5,1,15,10,8,3,2
+EMP0470,Deepa,Nair,deepa.nair@nexuscorp.com,,21.0,Finance,Finance Manager,11/14/2023,,No,"100,048",4,3.0,4.0,FALSE,Single,4,3,2,1,8,0,4
+EMP0052,Priya,Malhotra,priya.malhotra@nexuscorp.com,M,,FINANCE,Accountant,"Apr 17, 2019",,NO,64593 USD,3,2.0,1.0,FALSE,Married,4,0,-3,2,14,4,0
+EMP0299,Zara,Shah,zara.shah@nexuscorp.com,Female,,sales,Sales Manager,2011/03/03 00:44:23,,NO,"$160,324",Good,3.0,3.0,0,divorced,3,3,14,5,9,3,6
+EMP0151,Wei,Shah,wei.shah@nexuscorp.com,Female,26.0,marketing,Content Strategist,06/26/2012,,no,"$59,130",80%,3.0,2.0,NO,divorced,3,1,13,8,6,1,6
+EMP0109,Pranav,Clark,pranav.clark@nexuscorp.com,M,32.0,SALES,Sales Executive,06/12/2011,,No," $62,385.00 ",2,1.0,2.0,TRUE,Married,4,1,14,9,14,0,5
+EMP0434,Tanvi,Varma,tanvi.varma@nexuscorp.com,F,24.0,human resources,HR Generalist,08-02-2012,,no,"$61,566",3,2.0,4.0,No,single,1,1,13,9,19,2,5
+EMP0043,Hiro,Iyer,hiro.iyer@nexuscorp.com,FEMALE,23.0,Research and Development,Product Researcher,04/27/2024,,NO,"$76,659",3,,3.0, no ,divorced,4,1,1,0,13,2,3
+EMP0048,Nikhil,Gandhi,nikhil.gandhi@nexuscorp.com,male,51.0,Information Technology,IT Support Specialist,20-06-2010,,N," $58,961.00 ",60%,3.0,4.0,FALSE,divorced,1,0,15,13,14,1,5
+EMP0025,Lakshmi,Singh,lakshmi.singh@nexuscorp.com,Female,27.0,r&d,Product Researcher,04-03-2022,2022-11-06,Yes,"57,083",1,1.0,2.0,0,Divorced,5,0,3,0,25,2,4
+EMP0594,Zara,Wilson,zara.wilson@nexuscorp.com,male,21.0,SALES,Sales Executive,08/31/2020,2021-06-09,YES," $77,992.00 ",4.0,1.0,2.0, yes ,divorced,2,1,5,2,10,4,1
+EMP0525,Kabir,Desai,kabir.desai@nexuscorp.com,F,24.0,human resources,Recruiter,2025/05/24 03:42:43,2025-08-08,Y,54 578,3,2.0,1.0,YES,married,3,2,0,0,16,3,4
+EMP0302,Vikram,Verma,vikram.vermanexuscorp.com,FEMALE,29.0,Mktg,Content Strategist,03/10/2017,,No," $74,703.00 ",5,2.0,2.0,Yes,Married,4,2,8,1,10,2,6
+EMP0531,Gaurav,Nguyen,gaurav.nguyen@nexuscorp.com,F,50.0, Sales ,Account Manager,"Mar 14, 2012",,No,"133,584",3,2.0,3.0,0,SINGLE,5,2,13,10,13,3,3
+EMP0359,Ananya,Nanda,ananya.nanda@nexuscorp.com,M,24.0,Research and Development,Research Scientist,14-02-2021,,N,95731 USD,4,2.0,2.0,0,Married,3,0,4,2,12,2,1
+EMP0156,Lakshmi,Smith,lakshmi.smith@nexuscorp.com,Female,40.0,HR,HR Manager,"Mar 13, 2017",,NO,,4,1.0,1.0, no ,Married,2,1,8,0,12,4,3
+EMP0544,Vivek,Reddy, VIVEK.REDDY@NEXUSCORP.COM ,MALE,33.0,Human Resources,HR Generalist,"Mar 13, 2015",08/06/2016,Yes,99 427,Good,3.0,3.0,YES,divorced,2,1,10,8,6,1,6
+EMP0107,Uday,Wilson,uday.wilson@nexuscorp.com,M,36.0,Engg,Software Engineer,2015-04-17,,NO,110397 USD,3.0,2.0,2.0, no ,Divorced,4,1,10,8,9,0,3
+EMP0304,Maria,Yadav,maria.yadavnexuscorp.com,Male,23.0,Finance,Financial Analyst,2023-08-18,,no,56 283,3,4.0,4.0,0,married,1,1,2,0,18,0,2
+EMP0367,Harini,Chandra,harini.chandra@nexuscorp.com,female,37.0,Finance ,Finance Manager,28-07-2010,,NO,142957,4,4.0,4.0,No,Single,5,2,15,14,20,3,1
+EMP0608,Emily,Chandra,emily.chandra@nexuscorp.com,male,44.0,Human Resources,Recruiter,12/12/2013,,no,52633,3,2.0,2.0,NO,Single,2,0,12,3,19,3,3
+EMP0193,Varun,Patel,varun.patel@nexuscorp.com,F,42.0,Sales,Sales Manager,01-04-2010,,N," $142,512.00 ",3,,4.0,NO,Single,1,0,15,4,14,1,3
+EMP0137,Deepa,Bansal,deepa.bansal@nexuscorp.com,Female,24.0,Mktg,Marketing Specialist,2024/11/24 05:34:39,,NO,52998,,2.0,3.0,FALSE,Single,2,0,1,0,9,2,1
+EMP0365,Vidya,Iyer,vidya.iyer@nexuscorp.com,female,40.0,IT,IT Support Specialist,2012-01-22,,N,"72,014",4,3.0,3.0, no ,Married,3,1,13,8,1,1,2
+EMP0321,Deepa,Joshi,deepa.joshi@nexuscorp.com,Male,37.0,R&D,Product Researcher,2010-04-12,,No,"$89,894",5,3.0,4.0,NO,SINGLE,1,2,15,4,4,3,6
+EMP0294,Pranav,Sharma,pranav.sharma@nexuscorp.com,male,60.0,Marketing,Content Strategist,2013-11-29,11/13/2016,Yes,57691,4,1.0,2.0,TRUE,single,4,0,12,7,12,2,6
+EMP0592,Maria,Jain,maria.jain@,male,38.0,human resources,HR Manager,11-04-2017,,no,220 000,80%,1.0,1.0,FALSE,,4,2,8,3,15,2,2
+EMP0028,Varun,Iyer,varun.iyer@nexuscorp.com,FEMALE,,Research and Development,Product Researcher,2022-12-16,,N,"77,888",,3.0,2.0,No,single,1,3,3,1,12,2,4
+EMP0246,Michael,Taylor,michael.taylor@nexuscorp.com,female,37.0,marketing,Marketing Specialist,01/08/2015,,NO,"66,720",3,2.0,3.0,0,married,3,1,10,7,18,1,0
+EMP0336,Chen,Chandra,chen.chandra@nexuscorp.com,Male,25.0,sales,Account Manager,04/20/2015,,no,98907 USD,3.0,1.0,2.0,TRUE,Single,4,1,10,9,11,5,3
+EMP0226,Ritu,Martin,ritu.martin@nexuscorp.com,Female,35.0,MARKETING,Marketing Specialist,"Feb 06, 2025",,N,"42,719",3,2.0,3.0,NO,SINGLE,4,1,0,0,14,5,0
+EMP0330,Manish,Saxena, MANISH.SAXENA@NEXUSCORP.COM ,Male,47.0,FINANCE,Accountant,2013/12/09 05:56:49,,no,67157,3,3.0,2.0,NO,Single,2,1,12,10,22,1,6
+EMP0459,Deepa,Wilson,deepa.wilson@nexuscorp.com,male,41.0,ENGINEERING,Software Engineer,2021/07/23 21:20:24,,NO,91 680,3,1.0,3.0,FALSE,Single,2,0,4,3,13,2,0
+EMP0441,Sneha,Brown,sneha.brown@nexuscorp.com,female,24.0,finance,Finance Manager,"May 17, 2025","Jul 19, 2025",Yes," $99,235.00 ",5,3.0,4.0,No,Single,4,1,0,0,3,1,6
+EMP0096,Hiro,Sharma,hiro.sharma@nexuscorp.com,MALE,44.0,HR,HR Generalist,2010-04-30,"Dec 05, 2017",Yes,59147 USD,4,2.0,2.0, yes ,Single,1,1,15,3,19,1,4
+EMP0305,Sourav,Menon,sourav.menon@,Female,29.0,Marketing,Marketing Specialist,"Jan 24, 2011",,N,"$69,267",2,2.0,2.0, yes ,single,1,0,14,0,20,2,4
+EMP0024,Yash,Jain,yash.jain@nexuscorp.com,FEMALE,33.0,R&D,R&D Engineer,2019-03-04,,NO,92254,Excellent,3.0,3.0,NO,Single,3,2,6,4,9,2,3
+EMP0049,Isha,Mehta,isha.mehta@nexuscorp.com,male,27.0,Human Resources,HR Manager,08/03/2014,,no,"118,762",4,2.0,2.0,NO,SINGLE,2,1,11,6,12,2,1
+EMP0262,Sofia,Gupta,sofia.gupta@nexuscorp.com,Female,32.0,sales,Sales Manager,2010-01-26,,N," $127,924.00 ",3.0,2.0,2.0, yes ,Married,3,1,15,11,17,0,1
+EMP0610,James,Nanda,james.nanda@nexuscorp.com,M,32.0,Engg,Software Engineer,"Jul 11, 2012",,N,"110,365",3,1.0,1.0,0,SINGLE,1,2,13,9,15,1,0
+EMP0040,Kabir,Khan,kabir.khannexuscorp.com,female,47.0,marketing,Content Strategist,08/18/2018,,no,71965,80%,3.0,4.0,0,divorced,1,2,7,4,16,1,3
+EMP0260,Vikram,Singh,vikram.singh@nexuscorp.com,male,38.0,human resources,HR Manager,2020-07-24,,N," $114,184.00 ",5,4.0,3.0,No,Married,3,2,5,1,12,1,4
+EMP0093,Chen,Wang,chen.wang@nexuscorp.com,M,34.0,engineering,DevOps Engineer,"Dec 24, 2016",,No,"$75,768",2,,1.0,TRUE,Married,3,0,9,4,9,2,4
+EMP0289,Arjun,Khan,arjun.khan@,female,41.0,MARKETING,Content Strategist,"May 01, 2015",,no,"83,993",3,4.0,3.0, no ,Single,5,2,10,8,11,2,5
+EMP0012,Arjun,Nair,arjun.nair@nexuscorp.com,Female,42.0,Marketing,Brand Manager,,,no,126 670,4,3.0,4.0, no ,married,5,1,11,0,4,1,6
+EMP0186,Vidya,Martin,vidya.martin@nexuscorp.com,F,,human resources,HR Generalist,2021/10/01 15:05:20,,NO,"$63,535",4,3.0,2.0, no ,married,4,1,4,2,11,6,2
+EMP0310,Pranav,Bansal,pranav.bansal@nexuscorp.com,MALE,21.0,SALES,Sales Executive,2025-01-31,,NO,61826,5,3.0,2.0,FALSE,married,4,1,0,0,17,1,3
+EMP0438,Farhan,Iyer,farhan.iyer@nexuscorp.com,FEMALE,47.0,r&d,R&D Engineer,"Dec 28, 2012",,No,116806 USD,3,3.0,2.0,1,Single,2,2,13,13,8,0,5
+EMP0362,Divya,Saxena,divya.saxena@nexuscorp.com,M,37.0,Information Technology,IT Support Specialist,2017/12/03 10:29:45,2021/08/24 16:47:00,yes,"60,914",5.0,3.0,3.0,1,married,1,2,8,1,1,3,4
+EMP0355,Manish,Nair,manish.nair@nexuscorp.com,Male,23.0,Engg,Software Engineer,"Nov 22, 2018",,NO," $79,158.00 ",80%,2.0,2.0,FALSE,Married,3,1,7,6,19,2,4
+EMP0570,Lakshmi,Saxena,lakshmi.saxena@nexuscorp.com,Male,32.0,SALES,Sales Manager,2012-11-29,,no,121674 USD,2,2.0,3.0,1,SINGLE,5,0,13,7,9,1,0
+EMP0422,Rohan,Garcia,rohan.garcianexuscorp.com,M,25.0,engineering,Engineering Manager,17-08-2013,,No," $167,840.00 ",Good,3.0,3.0,No,single,5,1,12,8,9,3,3
+EMP0192,Vivek,Garcia,vivek.garcia@nexuscorp.com,Female,41.0,R&D,Product Researcher,05/21/2014,,no,67862 USD,3,2.0,2.0, no ,married,4,1,11,10,17,1,2
+EMP0442,Gaurav,Nair,gaurav.nair@nexuscorp.com,Female,39.0,Sales,Account Manager,07/05/2015,,No," $89,328.00 ",5,3.0,2.0, no ,Married,1,2,10,10,9,1,1
+EMP0378,Rahul,Shah,rahul.shah@nexuscorp.com,FEMALE,31.0,Mktg,Content Strategist,2014/09/24 22:51:55,,NO,71769,3.0,2.0,3.0,Yes,single,5,2,11,7,16,2,2
+EMP0059,Pranav,Lee,pranav.lee@nexuscorp.com,male,35.0,I.T.,IT Support Specialist,14-07-2011,13-06-2022,yes,46 838,2,3.0,3.0,NO,Divorced,3,0,14,8,21,2,0
+EMP0386,Naveen,Clark,naveen.clark@nexuscorp.com,F,44.0,Finance ,Finance Manager,08/07/2016,,NO," $116,798.00 ",3,2.0,2.0, yes ,married,5,0,9,5,22,0,1
+EMP0354,Vidya,Saxena,vidya.saxena@nexuscorp.com,female,41.0,Sales,Content Strategist,2015-06-07,,NO,5265200,2,2.0,2.0,No,SINGLE,5,0,10,2,21,4,2
+EMP0455,Rahul,Khan,rahul.khan@nexuscorp.com,FEMALE,35.0,FINANCE,Finance Manager,2018/11/21 13:42:52,,no," $113,639.00 ",4,3.0,3.0,YES,SINGLE,1,0,7,2,2,2,5
+EMP0559,Sofia,Menon,sofia.menon@nexuscorp.com,male,42.0,Engineering,DevOps Engineer,2018/04/18 00:54:56,,no,100 518,2.0,2.0,3.0,No,Divorced,1,0,7,4,8,1,1
+EMP0276,Rahul,Sinha,rahul.sinha@nexuscorp.com,male,37.0,R&D,Research Scientist,2023-07-23,2024/07/12 02:00:52,Y,81035 USD,3,3.0,2.0,Yes,married,3,1,2,0,22,0,1
+EMP0606,James,Jain,james.jain@nexuscorp.com,Female,28.0,Engineering,DevOps Engineer,07-04-2021,,no," $79,184.00 ",4,,3.0,FALSE,single,1,1,4,0,18,2,3
+EMP0161,Sanya,Kumar,sanya.kumar@nexuscorp.com,Male,,,Recruiter,2013-01-08,,no,"60,991",4,2.0,2.0,NO,SINGLE,2,1,12,3,15,6,5
+EMP0556,Lakshmi,Iyer,lakshmi.iyer@nexuscorp.com,Male,24.0,R&D,R&D Engineer,01/29/2010,2020/08/29 21:58:44,yes,82 176,80%,2.0,2.0,No,Divorced,2,1,15,12,23,2,1
+EMP0060,Pooja,Kapoor,pooja.kapoor@nexuscorp.com,MALE,34.0,FINANCE,Financial Analyst,2020/01/19 20:43:58,,NO,,4,3.0,2.0,Yes,single,4,2,5,5,8,5,5
+EMP0464,Gaurav,Desai,gaurav.desai@nexuscorp.com,Male,29.0,Mktg,Content Strategist,12-04-2016,,N,"67,356",5,2.0,2.0, no ,single,2,2,9,8,7,2,3
+EMP0477,Rohan,Bansal,rohan.bansal@nexuscorp.com,M,34.0,ENGINEERING,Engineering Manager,2010-08-08,,No,"128,623",4,2.0,3.0,0,married,1,1,15,10,9,0,1
+EMP0366,Priya,Brown,priya.brown@nexuscorp.com,F,41.0,Finance ,Accountant,2011-10-09,2014/03/05 07:16:07,Yes," $67,987.00 ",3,2.0,2.0,0,Divorced,1,1,14,5,9,2,6
+EMP0512,Varun,Kulkarni,varun.kulkarni@nexuscorp.com,Male,34.0,MARKETING,Marketing Specialist,2022/02/09 05:11:00,,N,45430,5,3.0,2.0,0,divorced,1,0,3,3,17,0,2
+EMP0014,Divya,Joshi,divya.joshi@nexuscorp.com,Female,32.0,I.T.,Systems Administrator,2014/12/09 15:48:19,,NO,61464 USD,Average,,3.0,FALSE,divorced,3,1,11,0,13,0,2
+EMP0407,Pranav,Smith,pranav.smith@nexuscorp.com,F,29.0,FINANCE,Financial Analyst,"May 01, 2024",,NO,"73,758",Good,3.0,3.0,NO,Single,3,0,1,1,16,1,6
+EMP0590,Chetan,Wilson,chetan.wilson@nexuscorp.com,male,36.0, Sales ,Sales Executive,2017-07-14,,no,,4,3.0,3.0, no ,married,3,1,8,6,9,2,6
+EMP0369,Vidya,Clark,vidya.clark@nexuscorp.com,FEMALE,30.0,finance,Finance Manager,25-11-2023,,N,93087 USD,3,,3.0,YES,married,4,2,2,0,5,3,5
+EMP0104,Divya,Garcia,divya.garcia@nexuscorp.com,Male,37.0,Research and Development,Research Scientist,"Jun 04, 2011",,NO,"154,111",3,4.0,4.0, no ,Married,2,1,14,7,23,2,6
+EMP0155,Lakshmi,Mishra,lakshmi.mishra@nexuscorp.com,Male,26.0,Sales,Sales Manager,"Nov 29, 2016",2019/08/13 17:29:24,yes,"$144,449",5,4.0,4.0,1,single,1,3,9,2,1,4,2
+EMP0561,Bhavna,Kumar,bhavna.kumar@nexuscorp.com,Male,23.0,I.T.,Systems Administrator,12-02-2021,,N,92615 USD,4,,,0,Married,1,2,4,0,20,2,3
+EMP0461,Hiro,Agarwal,hiro.agarwalnexuscorp.com,F,27.0,it,IT Support Specialist,2022/03/15 14:54:15,"May 07, 2023",YES,64674 USD,3,2.0,2.0,TRUE,single,2,2,3,1,4,3,5
+EMP0064,Hiro,Patel,hiro.patel@nexuscorp.com,male,39.0,SALES,Sales Executive,2016-03-20,,No,56 633,3,3.0,3.0, no ,married,1,1,9,6,14,1,6
+EMP0402,James,Shetty,james.shetty@nexuscorp.com,MALE,40.0,sales,Sales Executive,2019/02/28 07:14:46,,no,60 230,4,3.0,3.0,NO,Married,5,2,6,4,18,1,4
+EMP0435,Farhan,Kapoor,farhan.kapoor@nexuscorp.com,Male,30.0, Sales ,Account Manager,07/30/2016,,No,96536,5.0,4.0,4.0,Yes,married,3,1,9,0,1,1,1
+EMP0240,Lakshmi,Kapoor,lakshmi.kapoor@nexuscorp.com,Female,21.0,Human Resources,HR Generalist,25-06-2025,,no,"$41,083",3,2.0,3.0,0,Divorced,2,0,0,0,1,2,1
+EMP0057,Sneha,Desai,sneha.desai@nexuscorp.com,FEMALE,40.0,marketing,Content Strategist,02/20/2012,,no,"$73,456",2,,2.0,TRUE,Married,1,0,13,9,7,6,3
+EMP0449,Kiran,Sinha,kiran.sinha@,MALE,38.0,Information Technology,IT Support Specialist,2018/04/02 09:02:36,2024-10-20,YES,41697,3,1.0,1.0, no ,Single,4,1,7,6,12,2,6
+EMP0453,Lakshmi,Joshi,lakshmi.joshi@nexuscorp.com,Male,21.0,Research and Development,R&D Engineer,05/07/2019,,N,82 286,,1.0,2.0,FALSE,divorced,2,0,6,3,26,1,4
+EMP0243,Arjun,Garcia,arjun.garcia@nexuscorp.com,male,31.0,Research & Development,Research Scientist,11-12-2011,,no," $119,166.00 ",4,3.0,3.0,0,single,1,1,14,8,10,2,4
+EMP0018,Arjun,Saxena,arjun.saxenanexuscorp.com,Female,27.0,marketing,Content Strategist,17-02-2012,,NO,74 267,4,4.0,4.0,FALSE,SINGLE,4,0,13,1,7,1,6
+EMP0272,Sourav,Smith,sourav.smith@nexuscorp.com,MALE,42.0,Mktg,Brand Manager,2014-08-05,,No,116 091,4,4.0,,NO,SINGLE,2,2,11,8,5,2,5
+EMP0339,Aisha,Srinivasan,aisha.srinivasan@nexuscorp.com,MALE,36.0,Sales,Sales Executive,11/22/2022,,NO,"50,428",80%,3.0,2.0,FALSE,married,3,1,3,2,11,2,0
+EMP0061,Vikram,Shah,vikram.shah@nexuscorp.com,,41.0,R&D,R&D Engineer,02-11-2022,07/29/2024,yes,"68,983",60%,1.0,2.0,YES,Single,3,1,3,0,1,2,2
+EMP0002,Meera,Desai,meera.desai@nexuscorp.com,female,29.0,marketing,Brand Manager,11/27/2016,01-01-2018,no,"$124,842",4,3.0,3.0, yes ,single,5,1,9,7,8,2,6
+EMP0447,Kiran,Smith,kiran.smith@nexuscorp.com,MALE,44.0,FINANCE,Accountant,02/22/2012,,No,"$90,135",4,2.0,2.0,1,single,4,1,13,2,15,2,3
+EMP0540,Divya,Mishra,divya.mishra@nexuscorp.com,female,33.0,engineering,Engineering Manager,2022-03-07,,no,137 375,60%,1.0,2.0,No,married,3,1,3,2,5,2,1
+EMP0027,Farhan,Yadav,farhan.yadav@nexuscorp.com,M,35.0,Research & Development,Research Scientist,"Jan 12, 2011",,No,"$109,826",4,3.0,1.0,FALSE,Married,4,0,14,1,8,5,5
+EMP0179,Zara,Martin,zara.martin@nexuscorp.com,F,37.0, Sales ,Sales Executive,25-06-2017,,N,"63,765",3,3.0,3.0,0,SINGLE,2,1,8,0,22,2,1
+EMP0263,Hiro,Pillai,hiro.pillai@nexuscorp.com,female,28.0,marketing,Marketing Specialist,13-02-2020,,N,58843 USD,4,3.0,3.0,Yes,divorced,3,1,5,3,12,3,0
+EMP0130,Neha,Agarwal,neha.agarwal@nexuscorp.com,M,30.0,Finance,Accountant,2018-08-22,,N,"$60,351",4,1.0,,FALSE,divorced,4,0,7,4,25,1,1
+EMP0341,Kavya,Clark,kavya.clark@nexuscorp.com,female,37.0,Information Technology,IT Support Specialist,2018/02/26 06:42:33,,NO,"$45,685",3.0,3.0,3.0,0,married,2,1,7,0,6,2,4
+EMP0363,Aisha,Bansal,aisha.bansal@nexuscorp.com,MALE,27.0,Engg,Software Engineer,2020/11/11 07:08:21,03/22/2022,YES,95 978,Good,3.0,2.0, yes ,single,2,0,5,5,16,0,6
+EMP0338,Siddharth,Dubey,siddharth.dubey@,M,23.0,ENGINEERING,DevOps Engineer,17-12-2021,2022-11-22,Y," $110,895.00 ",3,2.0,2.0,1,,5,0,4,0,12,1,3
+EMP0614,Ishaan,Patel,ishaan.patel@nexuscorp.com,FEMALE,35.0,FINANCE,Financial Analyst,"Jul 15, 2012",,N,92092 USD,3,2.0,3.0, no ,single,4,1,13,6,4,2,4
+EMP0588,Harini,Reddy,harini.reddy@nexuscorp.com,M,33.0,Research & Development,Product Researcher,"Apr 18, 2015",2024-03-12,yes,85102,4,2.0,2.0,Yes,SINGLE,2,2,10,0,14,3,4
+EMP0589,Sneha,Wang,sneha.wang@nexuscorp.com,F,21.0,Finance ,Accountant,20-02-2023,,N," $52,287.00 ",4,4.0,4.0, no ,,3,2,2,2,8,4,1
+EMP0011,Akash,Joshi,akash.joshinexuscorp.com,female,39.0,Human Resources,Recruiter,"Oct 23, 2014",,no,57 647,5,3.0,3.0,FALSE,SINGLE,1,2,11,10,1,3,6
+EMP0201,Aisha,Pillai,aisha.pillai@nexuscorp.com,Female,26.0,Mktg,Brand Manager,2011-05-12,,N,146570,3.0,1.0,1.0, yes ,divorced,5,1,14,11,13,3,2
+EMP0508,Pooja,Malhotra,pooja.malhotra@nexuscorp.com,FEMALE,25.0,Mktg,Content Strategist,2021-07-15,,no,"$58,488",4,3.0,3.0,NO,Divorced,1,2,4,4,13,1,0
+EMP0372,Vikram,Reddy,vikram.reddy@nexuscorp.com,Male,32.0,Human Resources,HR Generalist,16-09-2020,25-11-2023,yes," $43,653.00 ",3,1.0,2.0,0,divorced,4,1,5,0,9,0,6
+EMP0171,Olivia,Martin,olivia.martin@nexuscorp.com,FEMALE,25.0,Sales,Sales Manager,22-04-2021,,No,"122,968",4.0,,3.0,NO,married,1,1,4,4,10,2,0
+EMP0129,Siddharth,Mehta,siddharth.mehta@nexuscorp.com,MALE,48.0,Marketing,Content Strategist,"Jul 11, 2018",,no,71131,4,1.0,1.0,No,SINGLE,2,2,7,2,15,4,3
+EMP0100,Ritu,Shah,ritu.shah@nexuscorp.com,MALE,21.0,Research and Development,Research Scientist,2024-05-17,,no,"$77,035",3,1.0,3.0,0,SINGLE,3,0,1,1,23,2,6
+EMP0128,Akash,Patel,akash.patel@nexuscorp.com,male,21.0,,Content Strategist,2013/12/14 00:37:36,,NO,65223 USD,5,3.0,3.0,FALSE,Married,1,2,12,10,11,3,4
+EMP0536,Neha,Sharma,neha.sharma@nexuscorp.com,FEMALE,39.0, Sales ,Sales Executive,09/08/2012,2015-07-08,yes,80864 USD,2,1.0,2.0,TRUE,SINGLE,5,1,13,4,14,1,4
+EMP0261,Arjun,Yadav,arjun.yadav@nexuscorp.com,F,21.0,Sales,Sales Manager,09-12-2023,,no,99871,3,3.0,3.0,0,single,4,1,2,0,19,0,3
+EMP0227,Rahul,Reddy,rahul.reddy@nexuscorp.com,female,32.0,Engineering,DevOps Engineer,2020-04-28,,NO,81402 USD,40%,2.0,3.0,No,divorced,5,1,5,1,1,2,2
+EMP0139,Chetan,Desai,chetan.desai@nexuscorp.com,MALE,22.0,Engineering,Engineering Manager,"Sep 01, 2023",,N,116714,4,4.0,4.0, no ,Married,3,2,2,1,4,0,3
+EMP0215,Hiro,Shah,hiro.shah@nexuscorp.com,Male,21.0,HR,Recruiter,"Aug 29, 2020",,N,55129 USD,4,4.0,4.0, no ,Single,1,2,5,4,9,3,5
+EMP0090,Nikhil,Nguyen,nikhil.nguyen@nexuscorp.com,F,27.0,Research and Development,Research Scientist,2019-11-23,,NO," $85,926.00 ",Average,3.0,2.0,0,Married,3,1,6,6,9,2,1
+EMP0199,Naveen,Dubey,naveen.dubeynexuscorp.com,male,22.0,Engineering,Engineering Manager,2016-10-31,04/23/2019,YES,105 460,1,1.0,1.0,Yes,divorced,2,2,9,8,7,1,3
+EMP0619,Ananya,Reddy,ananya.reddy@nexuscorp.com,,47.0, Sales ,Sales Manager,2012/12/20 04:11:21,,No,135 363,3,4.0,3.0,0,SINGLE,2,1,13,9,6,2,2
+EMP0412,Varun,Iyer,varun.iyer@nexuscorp.com,male,40.0, Human Resources ,HR Generalist,05/05/2010,08/04/2019,YES,61847 USD,2,1.0,1.0,YES,Married,1,0,15,1,12,2,6
+EMP0509,Arjun,Saxena,arjun.saxena@nexuscorp.com,female,31.0,Finance,Finance Manager,"May 08, 2017",,N,"$124,360",3,3.0,,0,Single,4,2,8,0,19,1,1
+EMP0328,Kiran,Martin,kiran.martin@nexuscorp.com,MALE,23.0,Research and Development,R&D Engineer,"Sep 21, 2013",,NO,97 856,3,2.0,2.0,TRUE,married,5,3,12,6,10,1,3
+EMP0406,Gaurav,Singh,gaurav.singh@,M,24.0,R&D,R&D Engineer,01-05-2019,,N,85 047,5,4.0,3.0,1,SINGLE,1,0,6,6,9,4,6
+EMP0513,Michael,Patel,michael.patel@nexuscorp.com,Female,31.0,Research and Development,Research Scientist,11-06-2016,,No,"$128,583",3,3.0,3.0,NO,divorced,1,1,9,9,1,2,4
+EMP0599,Siddharth,Smith,siddharth.smith@nexuscorp.com,Female,26.0,Engineering,DevOps Engineer,08-07-2019,2019/11/21 16:18:13,Yes,86529 USD,1.0,2.0,2.0, no ,Single,1,0,6,5,22,0,2
+EMP0475,Sneha,Shetty,sneha.shetty@nexuscorp.com,FEMALE,42.0,Finance,Financial Analyst,2013/05/14 22:58:23,,NO," $62,213.00 ",2,2.0,2.0, no ,Single,1,1,12,7,11,4,1
+EMP0542,Varun,Martin,varun.martin@nexuscorp.com,male,22.0, Sales ,Account Manager,22-08-2024,,No," $83,730.00 ",4,2.0,1.0,0,Single,4,1,1,1,14,2,5
+EMP0347,Ritu,Shah,ritu.shah@nexuscorp.com,M,35.0,r&d,Research Scientist,2013/06/16 03:51:10,,NO,150857 USD,4,1.0,2.0,NO,married,5,1,12,7,9,3,1
+EMP0178,Ishaan,Gupta,ishaan.gupta@nexuscorp.com,Male,33.0,Research and Development,Research Scientist,2020/02/14 23:41:22,,No,"$119,470",4,2.0,4.0,NO,divorced,2,1,5,2,19,5,3
+EMP0390,Aditi,Reddy,aditi.reddy@nexuscorp.com,Female,25.0,Mktg,Marketing Specialist,"Jun 11, 2022",,NO,,4,3.0,4.0, no ,Single,5,1,3,0,1,1,2
+EMP0168,Meera,Mehta,meera.mehta@nexuscorp.com,FEMALE,22.0,,DevOps Engineer,2018-09-20,,No,"$70,677",4,3.0,4.0,NO,Divorced,4,1,7,4,6,3,6
+EMP0333,Aarav,Desai,aarav.desai@nexuscorp.com,male,37.0, Human Resources ,Recruiter,2010/05/26 10:59:00,,NO," $54,993.00 ",,3.0,2.0,NO,divorced,4,1,15,11,6,3,4
+EMP0076,Gaurav,Martin,gaurav.martin@nexuscorp.com,male,44.0,it,IT Support Specialist,2019-10-12,,no,59971 USD,,3.0,4.0,0,Married,2,1,6,4,2,1,4
+EMP0148,Ananya,Iyer,ananya.iyer@nexuscorp.com,female,29.0,Engineering,Engineering Manager,2013-12-16,,N," $199,394.00 ",3,1.0,2.0, no ,SINGLE,4,1,12,11,1,1,4
+EMP0335,Rohit,Kapoor,rohit.kapoor@nexuscorp.com,female,37.0,r&d,Research Scientist,20-06-2015,,N," $123,254.00 ",5,4.0,4.0,NO,single,3,2,10,5,18,1,4
+EMP0159,Gaurav,Mehta,gaurav.mehta@nexuscorp.com,Male,26.0, Sales ,Sales Executive,07/23/2012,,no,67584,60%,,2.0,Yes,divorced,4,2,13,12,3,2,4
+EMP0562,Priya,Smith,priya.smith@nexuscorp.com,female,26.0, Human Resources ,HR Manager,27-03-2023,,no,"83,619",100%,3.0,2.0,No,Divorced,4,2,2,1,15,2,3
+EMP0427,Sneha,Kapoor,sneha.kapoor@nexuscorp.com,female,50.0,IT,Systems Administrator,"Sep 23, 2011",,NO,97 844,2,3.0,2.0,Yes,SINGLE,1,2,14,3,11,5,4
+EMP0235,Farhan,Rao,farhan.rao@nexuscorp.com,male,35.0,HR,HR Manager,"Feb 18, 2018",2025/10/25 18:12:23,Yes,123351 USD,3,2.0,4.0, no ,Single,2,2,7,3,13,1,6
+EMP0410,Naveen,Tiwari,naveen.tiwari@nexuscorp.com,F,27.0,R&D,Product Researcher,"Sep 12, 2017",,No,"92,786",Good,2.0,4.0,NO,divorced,1,2,8,4,20,1,4
+EMP0211,Lakshmi,Agarwal,lakshmi.agarwal@nexuscorp.com,MALE,31.0,Finance ,Finance Manager,2015/03/08 17:24:43,,N,139128 USD,4,2.0,1.0,TRUE,married,1,0,10,6,7,2,6
+EMP0409,Michael,Joshi,michael.joshi@nexuscorp.com,Female,47.0,Human Resources,HR Generalist,2016-02-02,,No,"59,305",4,3.0,3.0,NO,SINGLE,1,1,9,9,14,1,1
+EMP0485,Meera,Desai,meera.desai@nexuscorp.com,M,43.0,FINANCE,Financial Analyst,2011-10-15,,no,"95,887",Average,2.0,2.0,Yes,divorced,4,0,14,9,5,3,2
+EMP0195,Lakshmi,Bansal,lakshmi.bansal@nexuscorp.com,male,29.0,R&D,Product Researcher,05-07-2023,2023-10-08,Yes,"84,443",2,1.0,2.0,YES,married,1,1,2,2,13,4,0
+EMP0165,Aisha,Jain,aisha.jain@nexuscorp.com,MALE,41.0,engineering,Software Engineer,"Jun 14, 2016",,No,116 670,3,2.0,2.0,TRUE,single,1,1,9,1,11,1,3
+EMP0041,Varun,Malhotra,varun.malhotra@nexuscorp.com,Female,28.0,FINANCE,Finance Manager,10/19/2022,,no,120831,3,3.0,3.0,No,SINGLE,4,0,3,2,11,0,2
+EMP0446,Rahul,Nanda,rahul.nanda@nexuscorp.com,F,28.0,finance,Accountant,2021/07/30 13:29:50,,No," $62,186.00 ",5,3.0,4.0,FALSE,single,4,0,4,2,28,1,1
+EMP0483,Nikhil,Sinha,nikhil.sinha@nexuscorp.com,male,33.0,r&d,R&D Engineer,29-07-2015,,NO,108580 USD,4,1.0,2.0,FALSE,married,5,1,10,9,6,3,5
+EMP0005,Pooja,Johnson,pooja.johnson@nexuscorp.com,Male,,R&D,Research Scientist,2012-08-02,08/12/2018,YES,122571 USD,3,2.0,1.0, yes ,single,1,1,13,8,16,2,5
+EMP0223,Rohan,Khan,rohan.khan@nexuscorp.com,FEMALE,21.0,Research & Development,Research Scientist,2020-07-16,11/10/2020,Y," $89,915.00 ",3,2.0,1.0,1,Single,2,1,5,5,14,1,1
+EMP0023,Priya,Bansal,priya.bansalnexuscorp.com,Male,47.0,Engineering,Software Engineer,2013/02/15 21:14:20,,N,99854 USD,60%,2.0,2.0,NO,Single,4,2,12,0,24,1,5
+EMP0248,Sofia,Khan,sofia.khan@nexuscorp.com,female,21.0,Research and Development,Product Researcher,2023-04-22,,N,"$61,644",4,4.0,4.0,NO,SINGLE,1,0,2,1,11,2,4
+EMP0032,Wei,Reddy,wei.reddy@nexuscorp.com,FEMALE,21.0,MARKETING,Marketing Specialist,"Apr 28, 2023",02/05/2024,Yes,46 251,3,3.0,2.0,No,SINGLE,2,2,2,2,15,1,3
+EMP0122,Aisha,Joshi,aisha.joshi@nexuscorp.com,F,33.0,Human Resources,HR Manager,2018-02-28,,NO,"$101,732",3,4.0,4.0, no ,Single,1,3,7,4,22,2,3
+EMP0465,Meera,Smith,meera.smith@nexuscorp.com,FEMALE,24.0,finance,Financial Analyst,"Oct 13, 2021",2022/06/28 02:02:24,Yes,"73,697",3,3.0,3.0, yes ,Single,5,1,4,1,15,2,1
+EMP0555,James,Kapoor,james.kapoor@nexuscorp.com,Male,47.0,human resources,HR Generalist,06/25/2012,,No,51 585,4,3.0,4.0, no ,single,4,1,13,5,16,2,5
+EMP0616,Meera,Varma,meera.varma@nexuscorp.com,male,36.0,human resources,HR Generalist,2014/09/02 00:03:30,,No," $55,122.00 ",2,4.0,2.0,TRUE,divorced,4,1,11,7,10,1,0
+EMP0022,Aditi,Khan,aditi.khan@nexuscorp.com,FEMALE,34.0, Human Resources ,HR Manager,2017-01-09,,NO,108 134,3,2.0,2.0, yes ,divorced,1,0,8,0,2,2,1
+EMP0026,Rohit,Joshi, ROHIT.JOSHI@NEXUSCORP.COM ,F,52.0,Research and Development,Product Researcher,2018/03/17 08:48:12,,N,87433,80%,3.0,,NO,single,4,1,7,4,15,2,4
+EMP0102,Akash,Shah,akash.shah@nexuscorp.com,M,29.0,HR,Recruiter,01/17/2017,,NO,64216 USD,3,,2.0,No,Divorced,2,2,8,3,1,0,0
+EMP0575,Lakshmi,Johnson,lakshmi.johnson@nexuscorp.com,female,40.0,Human Resources,Recruiter,27-09-2014,,No," $61,636.00 ",3,1.0,2.0, yes ,Single,3,2,11,2,14,0,6
+EMP0353,Pooja,Reddy, POOJA.REDDY@NEXUSCORP.COM ,M,25.0,Engineering,Software Engineer,2014-07-09,,N,78360 USD,3,1.0,1.0,YES,SINGLE,1,1,11,10,17,1,0
+EMP0553,Meera,Mehta,meera.mehta@nexuscorp.com,FEMALE,21.0,MARKETING,Marketing Specialist,"Oct 31, 2023",,NO,"$43,712",3,4.0,4.0,No,Divorced,4,2,2,2,9,2,3
+EMP0466,Ritu,Chandra,ritu.chandra@nexuscorp.com,F,21.0,marketing,Marketing Specialist,04/26/2019,,N,60 394,3,2.0,2.0,0,Single,5,0,6,5,14,0,1
+EMP0250,Tanvi,Shetty,tanvi.shetty@nexuscorp.com,Female,32.0,Research & Development,Research Scientist,06/19/2013,,NO," $116,594.00 ",,3.0,3.0,No,Divorced,2,0,12,2,10,4,2
+EMP0105,Maria,Reddy,maria.reddy@nexuscorp.com,male,16.0,FINANCE,Finance Manager,"Apr 27, 2023",2025-12-29,YES,,4,1.0,1.0,YES,Divorced,3,2,2,2,9,1,2
+EMP0400,Emily,Tiwari,emily.tiwarinexuscorp.com,female,31.0,engineering,Software Engineer,14-04-2023,,N,"$88,042",4,3.0,4.0, no ,Married,1,0,2,2,2,4,3
+EMP0236,Gaurav,Lee,gaurav.lee@nexuscorp.com,MALE,33.0,Research and Development,Research Scientist,2016-07-10,,No,999999,Average,2.0,3.0, yes ,Divorced,4,0,9,0,8,2,4
+EMP0210,Bhavna,Dubey,bhavna.dubey@nexuscorp.com,M,39.0,Finance,Financial Analyst,2010-06-12,,no," $83,677.00 ",4,2.0,3.0,TRUE,Married,2,2,15,5,18,1,5
+EMP0374,Wei,Menon,wei.menon@nexuscorp.com,Female,33.0, Sales ,Sales Executive,07/26/2020,,no," $87,554.00 ",4,3.0,4.0,No,,5,1,5,2,14,2,1
+EMP0316,Harini,Taylor,harini.taylor@nexuscorp.com,Male,21.0,ENGINEERING,Software Engineer,01/28/2023,,No,126 604,4,2.0,2.0,0,married,1,1,2,2,4,2,3
+EMP0462,Wei,Mishra,wei.mishra@nexuscorp.com,F,21.0,R&D,R&D Engineer,2019-09-02,"Apr 25, 2025",Y,"$76,196",4,1.0,1.0,1,divorced,4,1,6,5,12,3,6
+EMP0492,Ritu,Wang,ritu.wang@nexuscorp.com,Male,45.0,ENGINEERING,Software Engineer,2019-03-21,2019/07/25 10:32:44,Y," $91,455.00 ",2,1.0,2.0,1,Divorced,3,1,6,5,15,2,3
+EMP0534,Kiran,Desai, KIRAN.DESAI@NEXUSCORP.COM ,female,42.0,IT,IT Support Specialist,2016-12-14,,No,40 597,4.0,4.0,3.0,FALSE,Single,3,1,9,8,7,7,6
+EMP0566,Siddharth,Smith,siddharth.smith@nexuscorp.com,Female,30.0,Marketing,Brand Manager,"May 26, 2016",,NO,117894,3,1.0,2.0,Yes,Divorced,3,2,9,2,15,1,3
+EMP0523,Arjun,Kapoor,arjun.kapoor@nexuscorp.com,female,38.0,sales,Sales Executive,22-03-2024,,NO," $52,854.00 ",2,,3.0, no ,Married,5,1,1,1,8,3,1
+EMP0547,Kabir,Smith,kabir.smith@nexuscorp.com,male,28.0,Mktg,Brand Manager,2017-05-08,,no," $147,202.00 ",4,3.0,2.0, no ,divorced,5,1,8,3,18,6,4
+EMP0521,Sourav,Rao,sourav.rao@nexuscorp.com,Female,25.0,HR,Recruiter,2021/09/09 17:32:57,2022/08/12 04:55:25,Y,"52,677",,2.0,2.0,TRUE,Single,4,1,4,0,8,1,3
+EMP0306,Ananya,Chandra,ananya.chandra@nexuscorp.com,MALE,40.0,engineering,DevOps Engineer,05/09/2010,,NO," $120,964.00 ",4,2.0,3.0,No,divorced,5,3,15,15,11,2,4
+EMP0313,Tanvi,Dubey,tanvi.dubey@nexuscorp.com,M,33.0,it,Systems Administrator,09/08/2017,,No," $85,269.00 ",3,1.0,2.0, yes ,married,2,0,8,8,18,2,3
+EMP0579,Yash,Nanda,yash.nanda@nexuscorp.com,male,37.0, Human Resources ,HR Manager,2013-09-01,,no,132205 USD,3,,2.0,0,divorced,2,0,12,12,18,1,6
+EMP0460,Aditi,Clark, ADITI.CLARK@NEXUSCORP.COM ,M,31.0,IT,Systems Administrator,"Jan 03, 2025",,N,62507 USD,3,2.0,1.0,Yes,SINGLE,3,1,0,0,3,5,4
+EMP0141,Rohit,Lee,rohit.lee@nexuscorp.com,Male,28.0,finance,Finance Manager,03/02/2011,,no,"123,746",3,3.0,4.0,NO,divorced,4,1,14,6,29,1,3
+EMP0576,Ishaan,Yadav,ishaan.yadav@nexuscorp.com,F,36.0,MARKETING,Content Strategist,12/11/2021,,no,39 742,3,3.0,3.0,0,married,4,2,4,1,16,2,5
+EMP0514,Emily,Singh,emily.singh@nexuscorp.com,FEMALE,26.0,,Recruiter,28-06-2015,,NO,"52,956",5,4.0,3.0,Yes,divorced,1,0,10,3,19,2,3
+EMP0286,Tanvi,Martin,tanvi.martin@nexuscorp.com,F,42.0,Engineering,Engineering Manager,2010/10/31 23:24:21,,N,156642,3,1.0,1.0,1,divorced,3,0,15,6,16,5,4
+EMP0605,Kiran,Iyer,kiran.iyernexuscorp.com,Female,27.0,Marketing,Brand Manager,2019-10-14,,No,106610 USD,3,2.0,1.0,NO,Married,2,2,6,4,6,3,4
+EMP0019,Zara,Saxena,zara.saxena@nexuscorp.com,male,25.0,Engg,Software Engineer,2019-04-17,08/24/2025,Yes,89944,4,2.0,1.0, yes ,divorced,4,2,6,3,19,3,3
+EMP0563,Deepa,Martin,deepa.martin@nexuscorp.com,F,25.0,Engineering,Engineering Manager,12/27/2019,,NO,"126,949",4,2.0,2.0,1,Single,2,3,6,0,10,1,4
+EMP0436,Ananya,Dubey,ananya.dubeynexuscorp.com,Female,31.0,ENGINEERING,DevOps Engineer,05/26/2025,,no,95 280,3,2.0,1.0,FALSE,Single,5,0,0,0,11,1,0
+EMP0329,Siddharth,Brown,siddharth.brown@nexuscorp.com,female,31.0,marketing,Marketing Specialist,24-07-2014,,No,69317,,2.0,2.0, no ,SINGLE,3,1,11,11,1,2,4
+EMP0145,Sourav,Sharma,sourav.sharma@nexuscorp.com,Male,25.0,HR,Recruiter,02-06-2024,,N,"$37,564",3,2.0,1.0,NO,Divorced,2,1,1,0,9,1,3
+EMP0087,Chen,Rao,chen.rao@nexuscorp.com,F,25.0,Mktg,Marketing Specialist,"Jan 31, 2022",,NO,53152,4,4.0,4.0,FALSE,SINGLE,3,0,3,0,8,1,2
+EMP0620,Sofia,Taylor,sofia.taylor@nexuscorp.com,FEMALE,43.0,,Sales Executive,2019/10/07 05:16:26,,no,"65,726",3.0,3.0,3.0,No,divorced,1,1,6,6,10,1,4
+EMP0585,Sourav,Dubey,sourav.dubey@,F,36.0,Finance,Financial Analyst,"Dec 26, 2023",,N,49612 USD,3,3.0,3.0,FALSE,married,1,3,2,1,5,2,0
+EMP0478,Harini,Gupta,harini.gupta@nexuscorp.com,male,38.0,Engineering,DevOps Engineer,"Nov 21, 2010",09-08-2014,YES,124099 USD,3,3.0,2.0,NO,married,5,0,15,1,8,2,4
+EMP0073,Sofia,Martin,sofia.martin@nexuscorp.com,MALE,36.0,marketing,Brand Manager,"Aug 19, 2010",,No," $129,777.00 ",3,1.0,2.0,YES,divorced,2,1,15,8,15,5,1
+EMP0288,Vidya,Bansal,vidya.bansal@nexuscorp.com,male,27.0,Finance,Financial Analyst,"May 24, 2023",,N,87321 USD,3,2.0,3.0,No,married,1,1,2,2,11,2,5
+EMP0490,Ananya,Jain,ananya.jain@,M,46.0,Research and Development,Product Researcher,01/17/2015,,N,"$100,577",Average,3.0,4.0,No,married,2,1,10,0,12,2,0
+EMP0421,Kiran,Verma,kiran.vermanexuscorp.com,F,21.0,MARKETING,Marketing Specialist,"Aug 21, 2023","Jul 06, 2025",YES,"41,358",Average,3.0,3.0,NO,single,2,1,2,0,4,1,4
+EMP0331,Rakesh,Verma,rakesh.verma@nexuscorp.com,Male,35.0,Research & Development,Product Researcher,2013/12/23 04:39:35,,N," $109,162.00 ",4,2.0,3.0,1,Divorced,3,2,12,0,9,1,2
+EMP0261,Arjun,Yadav,arjun.yadav@nexuscorp.com,F,21.0,Sales,Sales Manager,09-12-2023,,no,9987100,3,3.0,3.0,0,single,4,1,2,0,19,0,3
+EMP0340,Arjun,Reddy,arjun.reddy@nexuscorp.com,M,28.0,,Sales Manager,12/06/2019,,N,113332 USD,4,4.0,4.0,No,SINGLE,1,1,6,3,8,1,5
+EMP0350,Hiro,Sinha,hiro.sinhanexuscorp.com,FEMALE,32.0,human resources,HR Generalist,06-04-2019,,NO," $48,672.00 ",Below Average,2.0,2.0,YES,Single,2,0,6,1,28,6,0
+EMP0360,Ananya,Bansal,ananya.bansal@nexuscorp.com,female,21.0,Research & Development,Product Researcher,06/03/2025,09/15/2025,Yes,63874 USD,3.0,2.0,2.0,TRUE,SINGLE,1,1,0,0,6,2,1
+EMP0146,Ishaan,Nanda,ishaan.nanda@nexuscorp.com,MALE,23.0,Sales,Sales Executive,08/19/2017,,N,5655800,5,3.0,2.0,TRUE,Divorced,3,1,8,8,18,2,6
+EMP0015,Maria,Garcia,maria.garcia@nexuscorp.com,F,30.0,Mktg,Marketing Specialist,04/25/2018,,no,,,3.0,3.0,TRUE,divorced,1,1,7,6,15,0,0
+EMP0258,Divya,Dubey,divya.dubey@nexuscorp.com,Male,46.0,Mktg,Brand Manager,05/14/2013,,No,"85,920",2,1.0,3.0,1,married,3,0,12,3,12,3,2
+EMP0058,Akash,Mishra,akash.mishra@nexuscorp.com,M,33.0,FINANCE,Accountant,10/28/2021,,N,73904,4,3.0,2.0,No,Single,4,0,4,4,10,2,2
+EMP0502,Sofia,Menon,sofia.menonnexuscorp.com,M,21.0,MARKETING,Marketing Specialist,2024/07/18 16:13:53,,No,39119 USD,3,2.0,3.0,FALSE,Married,4,1,1,0,15,2,4
+EMP0613,Meera,Yadav,meera.yadav@nexuscorp.com,FEMALE,29.0,r&d,R&D Engineer,11/25/2016,,NO,73610 USD,,3.0,,0,single,1,1,9,1,12,1,5
+EMP0110,Kavya,Martin,kavya.martin@nexuscorp.com,Female,,Marketing,Marketing Specialist,03/15/2024,,N,51 726,3,2.0,2.0,NO,Married,4,1,1,0,14,6,2
+EMP0228,James,Clark,james.clark@nexuscorp.com,Female,31.0,ENGINEERING,DevOps Engineer,03/21/2021,,NO,101911,Average,3.0,4.0,0,Divorced,2,1,4,3,11,0,0
+EMP0580,Bhavna,Mishra,bhavna.mishra@nexuscorp.com,male,30.0,sales,Sales Executive,14-03-2020,,NO,"$64,847",2,1.0,2.0,Yes,Divorced,2,0,5,0,25,3,0
+EMP0474,Vikram,Wang,vikram.wang@nexuscorp.com,Male,22.0, Human Resources ,Recruiter,2025/02/12 16:48:53,,No,44085 USD,5,3.0,3.0,NO,divorced,3,0,0,0,10,0,4
+EMP0312,Rohan,Menon,rohan.menon@nexuscorp.com,F,25.0,Finance,Accountant,02-11-2015,,No,66995 USD,80%,3.0,,FALSE,divorced,4,3,10,1,5,3,1
+EMP0152,Sourav,Shetty,sourav.shetty@nexuscorp.com,male,47.0,,DevOps Engineer,09/19/2011,,no,134796 USD,4,2.0,2.0,0,Single,4,2,14,8,20,0,3
+EMP0121,Farhan,Wilson,farhan.wilson@nexuscorp.com,Female,47.0,Human Resources,Recruiter,"Sep 11, 2010",,N,62 972,3,2.0,,1,Divorced,2,0,15,6,10,1,5
+EMP0085,Vivek,Singh,vivek.singh@nexuscorp.com,F,46.0,sales,Account Manager,2011/11/21 01:36:26,,no,78 946,4,,4.0,0,Married,1,0,14,12,16,2,5
+EMP0097,Aarav,Shah,aarav.shah@,Male,27.0,HR,HR Generalist,16-03-2019,,no,43 485,3.0,2.0,3.0,TRUE,single,5,0,6,6,17,2,6
+EMP0572,Kabir,Patel,kabir.patel@nexuscorp.com,Male,26.0,FINANCE,Accountant,2017/03/09 05:44:11,,no,69898 USD,2,1.0,1.0,No,divorced,3,0,8,0,11,3,3
+EMP0174,Aditi,Agarwal,aditi.agarwal@nexuscorp.com,Female,42.0,,Sales Manager,09-04-2022,,no,81 050,3,3.0,3.0, no ,Married,4,1,3,1,4,3,5
+EMP0420,Meera,Nair,meera.nair@nexuscorp.com,Female,38.0,SALES,Account Manager,"Jan 30, 2025",,No," $86,949.00 ",5,3.0,3.0,NO,Married,3,1,0,0,19,5,0
