@@ -1,0 +1,45 @@
+{
+  "target": "AttritionFlag",
+  "numeric_features": [
+    "Age",
+    "TenureMonths",
+    "YearsAtCompany",
+    "MonthlyIncome",
+    "PerformanceRating",
+    "JobSatisfaction",
+    "WorkLifeBalance",
+    "DistanceFromHome",
+    "NumCompaniesWorked",
+    "TrainingTimesLastYear",
+    "EducationLevel",
+    "StockOptionLevel",
+    "YearsInCurrentRole"
+  ],
+  "categorical_features": [
+    "Gender",
+    "Department",
+    "JobRole",
+    "MaritalStatus",
+    "OverTime",
+    "IncomeBand",
+    "AgeGroup"
+  ],
+  "preprocessing": {
+    "numeric": "median imputation + standardisation",
+    "categorical": "most-frequent imputation + one-hot encoding (handle_unknown=ignore)"
+  },
+  "split": {
+    "test_size": 0.25,
+    "random_state": 42,
+    "stratified": true,
+    "train_rows": 462,
+    "test_rows": 155,
+    "train_events": 72,
+    "test_events": 24
+  },
+  "selected_model": "Random Forest",
+  "classes": [
+    0,
+    1
+  ]
+}
