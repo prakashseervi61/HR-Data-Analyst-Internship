@@ -1,0 +1,1714 @@
+{
+  "dataset": {
+    "rows": 617,
+    "columns": 34,
+    "attrition_rate": 0.1556,
+    "overtime_rate": 0.2707,
+    "departments": 7
+  },
+  "descriptive_numeric": {
+    "Age": {
+      "n": 617,
+      "mean": 32.15,
+      "median": 32.0,
+      "mode": 21.0,
+      "std": 7.98,
+      "variance": 63.75,
+      "min": 21.0,
+      "q1": 26.0,
+      "q3": 38.0,
+      "iqr": 12.0,
+      "max": 60.0,
+      "cv": 0.248,
+      "skew": 0.462,
+      "kurtosis": -0.378,
+      "sem": 0.32,
+      "ci95_low": 31.52,
+      "ci95_high": 32.78
+    },
+    "TenureMonths": {
+      "n": 617,
+      "mean": 102.04,
+      "median": 102.0,
+      "mode": 57.0,
+      "std": 53.14,
+      "variance": 2823.64,
+      "min": 6.0,
+      "q1": 58.0,
+      "q3": 150.0,
+      "iqr": 92.0,
+      "max": 191.0,
+      "cv": 0.521,
+      "skew": -0.058,
+      "kurtosis": -1.149,
+      "sem": 2.14,
+      "ci95_low": 97.83,
+      "ci95_high": 106.24
+    },
+    "YearsAtCompany": {
+      "n": 617,
+      "mean": 7.99,
+      "median": 8.0,
+      "mode": 5.0,
+      "std": 4.43,
+      "variance": 19.64,
+      "min": 0.0,
+      "q1": 4.0,
+      "q3": 12.0,
+      "iqr": 8.0,
+      "max": 15.0,
+      "cv": 0.554,
+      "skew": -0.072,
+      "kurtosis": -1.143,
+      "sem": 0.18,
+      "ci95_low": 7.64,
+      "ci95_high": 8.34
+    },
+    "MonthlyIncome": {
+      "n": 617,
+      "mean": 88291.94,
+      "median": 83730.0,
+      "mode": 83730.0,
+      "std": 32008.74,
+      "variance": 1024559629.48,
+      "min": 36171.0,
+      "q1": 62213.0,
+      "q3": 110365.0,
+      "iqr": 48152.0,
+      "max": 220000.0,
+      "cv": 0.363,
+      "skew": 0.855,
+      "kurtosis": 0.795,
+      "sem": 1288.62,
+      "ci95_low": 85761.31,
+      "ci95_high": 90822.56
+    },
+    "PerformanceRating": {
+      "n": 617,
+      "mean": 3.37,
+      "median": 3.0,
+      "mode": 3.0,
+      "std": 0.87,
+      "variance": 0.76,
+      "min": 1.0,
+      "q1": 3.0,
+      "q3": 4.0,
+      "iqr": 1.0,
+      "max": 5.0,
+      "cv": 0.259,
+      "skew": -0.019,
+      "kurtosis": -0.222,
+      "sem": 0.04,
+      "ci95_low": 3.3,
+      "ci95_high": 3.44
+    },
+    "JobSatisfaction": {
+      "n": 617,
+      "mean": 2.39,
+      "median": 2.0,
+      "mode": 3.0,
+      "std": 0.89,
+      "variance": 0.79,
+      "min": 1.0,
+      "q1": 2.0,
+      "q3": 3.0,
+      "iqr": 1.0,
+      "max": 4.0,
+      "cv": 0.371,
+      "skew": -0.0,
+      "kurtosis": -0.772,
+      "sem": 0.04,
+      "ci95_low": 2.32,
+      "ci95_high": 2.46
+    },
+    "WorkLifeBalance": {
+      "n": 617,
+      "mean": 2.49,
+      "median": 2.0,
+      "mode": 2.0,
+      "std": 0.87,
+      "variance": 0.75,
+      "min": 1.0,
+      "q1": 2.0,
+      "q3": 3.0,
+      "iqr": 1.0,
+      "max": 4.0,
+      "cv": 0.348,
+      "skew": 0.01,
+      "kurtosis": -0.671,
+      "sem": 0.03,
+      "ci95_low": 2.43,
+      "ci95_high": 2.56
+    },
+    "DistanceFromHome": {
+      "n": 617,
+      "mean": 11.59,
+      "median": 11.0,
+      "mode": 1.0,
+      "std": 6.53,
+      "variance": 42.61,
+      "min": 1.0,
+      "q1": 7.0,
+      "q3": 16.0,
+      "iqr": 9.0,
+      "max": 30.0,
+      "cv": 0.563,
+      "skew": 0.327,
+      "kurtosis": -0.295,
+      "sem": 0.26,
+      "ci95_low": 11.08,
+      "ci95_high": 12.11
+    },
+    "NumCompaniesWorked": {
+      "n": 617,
+      "mean": 2.18,
+      "median": 2.0,
+      "mode": 2.0,
+      "std": 1.49,
+      "variance": 2.22,
+      "min": 0.0,
+      "q1": 1.0,
+      "q3": 3.0,
+      "iqr": 2.0,
+      "max": 8.0,
+      "cv": 0.681,
+      "skew": 0.923,
+      "kurtosis": 0.945,
+      "sem": 0.06,
+      "ci95_low": 2.07,
+      "ci95_high": 2.3
+    },
+    "TrainingTimesLastYear": {
+      "n": 617,
+      "mean": 3.09,
+      "median": 3.0,
+      "mode": 3.0,
+      "std": 1.95,
+      "variance": 3.82,
+      "min": 0.0,
+      "q1": 1.0,
+      "q3": 5.0,
+      "iqr": 4.0,
+      "max": 6.0,
+      "cv": 0.632,
+      "skew": -0.082,
+      "kurtosis": -1.181,
+      "sem": 0.08,
+      "ci95_low": 2.94,
+      "ci95_high": 3.25
+    },
+    "EducationLevel": {
+      "n": 617,
+      "mean": 2.97,
+      "median": 3.0,
+      "mode": 4.0,
+      "std": 1.37,
+      "variance": 1.88,
+      "min": 1.0,
+      "q1": 2.0,
+      "q3": 4.0,
+      "iqr": 2.0,
+      "max": 5.0,
+      "cv": 0.462,
+      "skew": 0.013,
+      "kurtosis": -1.247,
+      "sem": 0.06,
+      "ci95_low": 2.86,
+      "ci95_high": 3.08
+    },
+    "StockOptionLevel": {
+      "n": 617,
+      "mean": 1.08,
+      "median": 1.0,
+      "mode": 1.0,
+      "std": 0.79,
+      "variance": 0.63,
+      "min": 0.0,
+      "q1": 1.0,
+      "q3": 2.0,
+      "iqr": 1.0,
+      "max": 3.0,
+      "cv": 0.732,
+      "skew": 0.279,
+      "kurtosis": -0.493,
+      "sem": 0.03,
+      "ci95_low": 1.02,
+      "ci95_high": 1.15
+    }
+  },
+  "descriptive_categorical": {
+    "Gender": {
+      "Female": {
+        "count": 306,
+        "share": 0.4959
+      },
+      "Male": {
+        "count": 305,
+        "share": 0.4943
+      },
+      "Unknown": {
+        "count": 6,
+        "share": 0.0097
+      }
+    },
+    "Department": {
+      "Marketing": {
+        "count": 101,
+        "share": 0.1637
+      },
+      "Human Resources": {
+        "count": 99,
+        "share": 0.1605
+      },
+      "Engineering": {
+        "count": 95,
+        "share": 0.154
+      },
+      "Research & Development": {
+        "count": 94,
+        "share": 0.1524
+      },
+      "Finance": {
+        "count": 92,
+        "share": 0.1491
+      },
+      "Sales": {
+        "count": 84,
+        "share": 0.1361
+      },
+      "IT": {
+        "count": 52,
+        "share": 0.0843
+      }
+    },
+    "Attrition": {
+      "No": {
+        "count": 521,
+        "share": 0.8444
+      },
+      "Yes": {
+        "count": 96,
+        "share": 0.1556
+      }
+    },
+    "OverTime": {
+      "No": {
+        "count": 450,
+        "share": 0.7293
+      },
+      "Yes": {
+        "count": 167,
+        "share": 0.2707
+      }
+    },
+    "MaritalStatus": {
+      "Single": {
+        "count": 250,
+        "share": 0.4052
+      },
+      "Divorced": {
+        "count": 184,
+        "share": 0.2982
+      },
+      "Married": {
+        "count": 165,
+        "share": 0.2674
+      },
+      "Unknown": {
+        "count": 18,
+        "share": 0.0292
+      }
+    },
+    "IncomeBand": {
+      "40-70k": {
+        "count": 209,
+        "share": 0.3387
+      },
+      "70-100k": {
+        "count": 201,
+        "share": 0.3258
+      },
+      "100-150k": {
+        "count": 173,
+        "share": 0.2804
+      },
+      "150k+": {
+        "count": 26,
+        "share": 0.0421
+      },
+      "<40k": {
+        "count": 8,
+        "share": 0.013
+      }
+    },
+    "AgeGroup": {
+      "26-35": {
+        "count": 263,
+        "share": 0.4263
+      },
+      "36-45": {
+        "count": 160,
+        "share": 0.2593
+      },
+      "18-25": {
+        "count": 152,
+        "share": 0.2464
+      },
+      "46-55": {
+        "count": 40,
+        "share": 0.0648
+      },
+      "56-65": {
+        "count": 2,
+        "share": 0.0032
+      }
+    }
+  },
+  "normality": {
+    "Age": {
+      "statistic": 25.53,
+      "p": 3e-06,
+      "skew": 0.462,
+      "kurtosis": -0.378,
+      "interpretation": "not normal"
+    },
+    "TenureMonths": {
+      "statistic": 291.027,
+      "p": 0.0,
+      "skew": -0.058,
+      "kurtosis": -1.149,
+      "interpretation": "not normal"
+    },
+    "YearsAtCompany": {
+      "statistic": 280.05,
+      "p": 0.0,
+      "skew": -0.072,
+      "kurtosis": -1.143,
+      "interpretation": "not normal"
+    },
+    "MonthlyIncome": {
+      "statistic": 68.973,
+      "p": 0.0,
+      "skew": 0.855,
+      "kurtosis": 0.795,
+      "interpretation": "not normal"
+    },
+    "PerformanceRating": {
+      "statistic": 1.342,
+      "p": 0.511231,
+      "skew": -0.019,
+      "kurtosis": -0.222,
+      "interpretation": "consistent with normal"
+    },
+    "JobSatisfaction": {
+      "statistic": 42.737,
+      "p": 0.0,
+      "skew": -0.0,
+      "kurtosis": -0.772,
+      "interpretation": "not normal"
+    },
+    "WorkLifeBalance": {
+      "statistic": 26.454,
+      "p": 2e-06,
+      "skew": 0.01,
+      "kurtosis": -0.671,
+      "interpretation": "not normal"
+    },
+    "DistanceFromHome": {
+      "statistic": 13.392,
+      "p": 0.001236,
+      "skew": 0.327,
+      "kurtosis": -0.295,
+      "interpretation": "not normal"
+    },
+    "NumCompaniesWorked": {
+      "statistic": 79.274,
+      "p": 0.0,
+      "skew": 0.923,
+      "kurtosis": 0.945,
+      "interpretation": "not normal"
+    },
+    "TrainingTimesLastYear": {
+      "statistic": 359.129,
+      "p": 0.0,
+      "skew": -0.082,
+      "kurtosis": -1.181,
+      "interpretation": "not normal"
+    },
+    "EducationLevel": {
+      "statistic": 602.075,
+      "p": 0.0,
+      "skew": 0.013,
+      "kurtosis": -1.247,
+      "interpretation": "not normal"
+    },
+    "StockOptionLevel": {
+      "statistic": 18.343,
+      "p": 0.000104,
+      "skew": 0.279,
+      "kurtosis": -0.493,
+      "interpretation": "not normal"
+    }
+  },
+  "correlations": {
+    "key": [
+      {
+        "var1": "PerformanceRating",
+        "var2": "JobSatisfaction",
+        "pearson_r": 0.4,
+        "p_value": 0.0,
+        "ci95_low": 0.332,
+        "ci95_high": 0.465,
+        "spearman_rho": 0.393,
+        "spearman_p": 0.0,
+        "p_adj_bh": 0.0,
+        "significant": true
+      },
+      {
+        "var1": "PerformanceRating",
+        "var2": "WorkLifeBalance",
+        "pearson_r": 0.267,
+        "p_value": 0.0,
+        "ci95_low": 0.192,
+        "ci95_high": 0.339,
+        "spearman_rho": 0.263,
+        "spearman_p": 0.0,
+        "p_adj_bh": 0.0,
+        "significant": true
+      },
+      {
+        "var1": "PerformanceRating",
+        "var2": "TrainingTimesLastYear",
+        "pearson_r": 0.199,
+        "p_value": 1e-06,
+        "ci95_low": 0.122,
+        "ci95_high": 0.274,
+        "spearman_rho": 0.196,
+        "spearman_p": 1e-06,
+        "p_adj_bh": 2e-06,
+        "significant": true
+      },
+      {
+        "var1": "PerformanceRating",
+        "var2": "MonthlyIncome",
+        "pearson_r": 0.136,
+        "p_value": 0.00072,
+        "ci95_low": 0.057,
+        "ci95_high": 0.212,
+        "spearman_rho": 0.129,
+        "spearman_p": 0.001356,
+        "p_adj_bh": 0.00099,
+        "significant": true
+      },
+      {
+        "var1": "JobSatisfaction",
+        "var2": "WorkLifeBalance",
+        "pearson_r": 0.515,
+        "p_value": 0.0,
+        "ci95_low": 0.455,
+        "ci95_high": 0.571,
+        "spearman_rho": 0.512,
+        "spearman_p": 0.0,
+        "p_adj_bh": 0.0,
+        "significant": true
+      },
+      {
+        "var1": "JobSatisfaction",
+        "var2": "MonthlyIncome",
+        "pearson_r": 0.028,
+        "p_value": 0.482088,
+        "ci95_low": -0.051,
+        "ci95_high": 0.107,
+        "spearman_rho": 0.034,
+        "spearman_p": 0.405313,
+        "p_adj_bh": 0.538028,
+        "significant": false
+      },
+      {
+        "var1": "MonthlyIncome",
+        "var2": "TenureMonths",
+        "pearson_r": 0.268,
+        "p_value": 0.0,
+        "ci95_low": 0.194,
+        "ci95_high": 0.34,
+        "spearman_rho": 0.252,
+        "spearman_p": 0.0,
+        "p_adj_bh": 0.0,
+        "significant": true
+      },
+      {
+        "var1": "MonthlyIncome",
+        "var2": "YearsAtCompany",
+        "pearson_r": 0.269,
+        "p_value": 0.0,
+        "ci95_low": 0.194,
+        "ci95_high": 0.34,
+        "spearman_rho": 0.252,
+        "spearman_p": 0.0,
+        "p_adj_bh": 0.0,
+        "significant": true
+      },
+      {
+        "var1": "MonthlyIncome",
+        "var2": "EducationLevel",
+        "pearson_r": 0.01,
+        "p_value": 0.802449,
+        "ci95_low": -0.069,
+        "ci95_high": 0.089,
+        "spearman_rho": -0.009,
+        "spearman_p": 0.815826,
+        "p_adj_bh": 0.802449,
+        "significant": false
+      },
+      {
+        "var1": "MonthlyIncome",
+        "var2": "DistanceFromHome",
+        "pearson_r": -0.028,
+        "p_value": 0.489116,
+        "ci95_low": -0.107,
+        "ci95_high": 0.051,
+        "spearman_rho": -0.036,
+        "spearman_p": 0.369344,
+        "p_adj_bh": 0.538028,
+        "significant": false
+      },
+      {
+        "var1": "TenureMonths",
+        "var2": "Age",
+        "pearson_r": 0.471,
+        "p_value": 0.0,
+        "ci95_low": 0.407,
+        "ci95_high": 0.53,
+        "spearman_rho": 0.478,
+        "spearman_p": 0.0,
+        "p_adj_bh": 0.0,
+        "significant": true
+      }
+    ],
+    "strongest_pairs": [
+      {
+        "var1": "JobSatisfaction",
+        "var2": "WorkLifeBalance",
+        "pearson_r": 0.515,
+        "p_value": 0.0,
+        "ci95_low": 0.455,
+        "ci95_high": 0.571,
+        "spearman_rho": 0.512,
+        "spearman_p": 0.0,
+        "p_adj_bh": 0.0,
+        "significant": true
+      },
+      {
+        "var1": "TenureMonths",
+        "var2": "Age",
+        "pearson_r": 0.471,
+        "p_value": 0.0,
+        "ci95_low": 0.407,
+        "ci95_high": 0.53,
+        "spearman_rho": 0.478,
+        "spearman_p": 0.0,
+        "p_adj_bh": 0.0,
+        "significant": true
+      },
+      {
+        "var1": "PerformanceRating",
+        "var2": "JobSatisfaction",
+        "pearson_r": 0.4,
+        "p_value": 0.0,
+        "ci95_low": 0.332,
+        "ci95_high": 0.465,
+        "spearman_rho": 0.393,
+        "spearman_p": 0.0,
+        "p_adj_bh": 0.0,
+        "significant": true
+      },
+      {
+        "var1": "MonthlyIncome",
+        "var2": "YearsAtCompany",
+        "pearson_r": 0.269,
+        "p_value": 0.0,
+        "ci95_low": 0.194,
+        "ci95_high": 0.34,
+        "spearman_rho": 0.252,
+        "spearman_p": 0.0,
+        "p_adj_bh": 0.0,
+        "significant": true
+      },
+      {
+        "var1": "MonthlyIncome",
+        "var2": "TenureMonths",
+        "pearson_r": 0.268,
+        "p_value": 0.0,
+        "ci95_low": 0.194,
+        "ci95_high": 0.34,
+        "spearman_rho": 0.252,
+        "spearman_p": 0.0,
+        "p_adj_bh": 0.0,
+        "significant": true
+      }
+    ]
+  },
+  "group_tests": [
+    {
+      "test": "Satisfaction by overtime",
+      "groups": "Overtime vs No overtime",
+      "n_a": 167,
+      "n_b": 450,
+      "mean_a": 2.04,
+      "mean_b": 2.52,
+      "difference": -0.48,
+      "welch_t": -6.223,
+      "p_welch": 0.0,
+      "mannwhitney_u": 26413.0,
+      "p_mannwhitney": 0.0,
+      "cohens_d": -0.557,
+      "effect_magnitude": "medium"
+    },
+    {
+      "test": "Income by overtime",
+      "groups": "Overtime vs No overtime",
+      "n_a": 167,
+      "n_b": 450,
+      "mean_a": 90509.35,
+      "mean_b": 87469.03,
+      "difference": 3040.33,
+      "welch_t": 1.063,
+      "p_welch": 0.288777,
+      "mannwhitney_u": 39977.0,
+      "p_mannwhitney": 0.222192,
+      "cohens_d": 0.095,
+      "effect_magnitude": "negligible"
+    },
+    {
+      "test": "Performance by gender",
+      "groups": "Male vs Female",
+      "n_a": 305,
+      "n_b": 306,
+      "mean_a": 3.41,
+      "mean_b": 3.32,
+      "difference": 0.09,
+      "welch_t": 1.267,
+      "p_welch": 0.205565,
+      "mannwhitney_u": 49399.0,
+      "p_mannwhitney": 0.181652,
+      "cohens_d": 0.103,
+      "effect_magnitude": "negligible"
+    },
+    {
+      "test": "Income by gender",
+      "groups": "Male vs Female",
+      "n_a": 305,
+      "n_b": 306,
+      "mean_a": 89227.84,
+      "mean_b": 87327.75,
+      "difference": 1900.09,
+      "welch_t": 0.733,
+      "p_welch": 0.46389,
+      "mannwhitney_u": 47719.0,
+      "p_mannwhitney": 0.62918,
+      "cohens_d": 0.059,
+      "effect_magnitude": "negligible"
+    },
+    {
+      "test": "Work-life balance by overtime",
+      "groups": "Overtime vs No overtime",
+      "n_a": 167,
+      "n_b": 450,
+      "mean_a": 2.19,
+      "mean_b": 2.61,
+      "difference": -0.42,
+      "welch_t": -5.826,
+      "p_welch": 0.0,
+      "mannwhitney_u": 27570.5,
+      "p_mannwhitney": 0.0,
+      "cohens_d": -0.499,
+      "effect_magnitude": "small"
+    },
+    {
+      "test": "Income by department",
+      "variable": "MonthlyIncome",
+      "grouping": "Department",
+      "k_groups": 7,
+      "n": 617,
+      "f_statistic": 32.0,
+      "p_value": 0.0,
+      "eta_squared": 0.2394,
+      "levene_stat": 3.37,
+      "levene_p": 0.002818,
+      "welch_anova_p": 0.0,
+      "kruskal_wallis_h": 170.872,
+      "kruskal_p": 0.0,
+      "group_means": {
+        "Engineering": 116357.46,
+        "Finance": 92211.76,
+        "Human Resources": 70822.64,
+        "IT": 66462.77,
+        "Marketing": 77542.64,
+        "Research & Development": 97610.71,
+        "Sales": 88856.71
+      },
+      "cohens_d": null,
+      "effect_magnitude": "large"
+    },
+    {
+      "test": "Performance by education level",
+      "variable": "PerformanceRating",
+      "grouping": "EducationLevel",
+      "k_groups": 5,
+      "n": 617,
+      "f_statistic": 0.283,
+      "p_value": 0.889336,
+      "eta_squared": 0.0018,
+      "levene_stat": 1.316,
+      "levene_p": 0.262759,
+      "welch_anova_p": 0.885725,
+      "kruskal_wallis_h": 1.462,
+      "kruskal_p": 0.833306,
+      "group_means": {
+        "1": 3.39,
+        "2": 3.33,
+        "3": 3.42,
+        "4": 3.33,
+        "5": 3.39
+      },
+      "cohens_d": null,
+      "effect_magnitude": "negligible"
+    },
+    {
+      "test": "Satisfaction by department",
+      "variable": "JobSatisfaction",
+      "grouping": "Department",
+      "k_groups": 7,
+      "n": 617,
+      "f_statistic": 1.37,
+      "p_value": 0.224504,
+      "eta_squared": 0.0133,
+      "levene_stat": 0.26,
+      "levene_p": 0.95524,
+      "welch_anova_p": 0.236881,
+      "kruskal_wallis_h": 9.947,
+      "kruskal_p": 0.12689,
+      "group_means": {
+        "Engineering": 2.22,
+        "Finance": 2.53,
+        "Human Resources": 2.33,
+        "IT": 2.31,
+        "Marketing": 2.39,
+        "Research & Development": 2.47,
+        "Sales": 2.48
+      },
+      "cohens_d": null,
+      "effect_magnitude": "small"
+    }
+  ],
+  "anova": {
+    "income_by_department": {
+      "test": "Income by department",
+      "variable": "MonthlyIncome",
+      "grouping": "Department",
+      "k_groups": 7,
+      "n": 617,
+      "f_statistic": 32.0,
+      "p_value": 0.0,
+      "eta_squared": 0.2394,
+      "levene_stat": 3.37,
+      "levene_p": 0.002818,
+      "welch_anova_p": 0.0,
+      "kruskal_wallis_h": 170.872,
+      "kruskal_p": 0.0,
+      "group_means": {
+        "Engineering": 116357.46,
+        "Finance": 92211.76,
+        "Human Resources": 70822.64,
+        "IT": 66462.77,
+        "Marketing": 77542.64,
+        "Research & Development": 97610.71,
+        "Sales": 88856.71
+      },
+      "posthoc": [
+        {
+          "group_a": "Engineering",
+          "group_b": "Finance",
+          "mean_a": 116357.46,
+          "mean_b": 92211.76,
+          "mean_difference": 24145.7,
+          "p_tukey": 0.0,
+          "significant": true
+        },
+        {
+          "group_a": "Engineering",
+          "group_b": "Human Resources",
+          "mean_a": 116357.46,
+          "mean_b": 70822.64,
+          "mean_difference": 45534.83,
+          "p_tukey": 0.0,
+          "significant": true
+        },
+        {
+          "group_a": "Engineering",
+          "group_b": "IT",
+          "mean_a": 116357.46,
+          "mean_b": 66462.77,
+          "mean_difference": 49894.69,
+          "p_tukey": 0.0,
+          "significant": true
+        },
+        {
+          "group_a": "Engineering",
+          "group_b": "Marketing",
+          "mean_a": 116357.46,
+          "mean_b": 77542.64,
+          "mean_difference": 38814.82,
+          "p_tukey": 0.0,
+          "significant": true
+        },
+        {
+          "group_a": "Engineering",
+          "group_b": "Sales",
+          "mean_a": 116357.46,
+          "mean_b": 88856.71,
+          "mean_difference": 27500.75,
+          "p_tukey": 0.0,
+          "significant": true
+        },
+        {
+          "group_a": "Human Resources",
+          "group_b": "Research & Development",
+          "mean_a": 70822.64,
+          "mean_b": 97610.71,
+          "mean_difference": -26788.08,
+          "p_tukey": 0.0,
+          "significant": true
+        },
+        {
+          "group_a": "IT",
+          "group_b": "Research & Development",
+          "mean_a": 66462.77,
+          "mean_b": 97610.71,
+          "mean_difference": -31147.94,
+          "p_tukey": 0.0,
+          "significant": true
+        },
+        {
+          "group_a": "Finance",
+          "group_b": "Human Resources",
+          "mean_a": 92211.76,
+          "mean_b": 70822.64,
+          "mean_difference": 21389.12,
+          "p_tukey": 4e-06,
+          "significant": true
+        },
+        {
+          "group_a": "Finance",
+          "group_b": "IT",
+          "mean_a": 92211.76,
+          "mean_b": 66462.77,
+          "mean_difference": 25748.99,
+          "p_tukey": 4e-06,
+          "significant": true
+        },
+        {
+          "group_a": "Marketing",
+          "group_b": "Research & Development",
+          "mean_a": 77542.64,
+          "mean_b": 97610.71,
+          "mean_difference": -20068.07,
+          "p_tukey": 1.6e-05,
+          "significant": true
+        },
+        {
+          "group_a": "Engineering",
+          "group_b": "Research & Development",
+          "mean_a": 116357.46,
+          "mean_b": 97610.71,
+          "mean_difference": 18746.75,
+          "p_tukey": 0.000108,
+          "significant": true
+        },
+        {
+          "group_a": "IT",
+          "group_b": "Sales",
+          "mean_a": 66462.77,
+          "mean_b": 88856.71,
+          "mean_difference": -22393.95,
+          "p_tukey": 0.000148,
+          "significant": true
+        },
+        {
+          "group_a": "Human Resources",
+          "group_b": "Sales",
+          "mean_a": 70822.64,
+          "mean_b": 88856.71,
+          "mean_difference": -18034.08,
+          "p_tukey": 0.000343,
+          "significant": true
+        },
+        {
+          "group_a": "Finance",
+          "group_b": "Marketing",
+          "mean_a": 92211.76,
+          "mean_b": 77542.64,
+          "mean_difference": 14669.12,
+          "p_tukey": 0.005699,
+          "significant": true
+        },
+        {
+          "group_a": "Marketing",
+          "group_b": "Sales",
+          "mean_a": 77542.64,
+          "mean_b": 88856.71,
+          "mean_difference": -11314.07,
+          "p_tukey": 0.092334,
+          "significant": false
+        },
+        {
+          "group_a": "IT",
+          "group_b": "Marketing",
+          "mean_a": 66462.77,
+          "mean_b": 77542.64,
+          "mean_difference": -11079.87,
+          "p_tukey": 0.238825,
+          "significant": false
+        },
+        {
+          "group_a": "Research & Development",
+          "group_b": "Sales",
+          "mean_a": 97610.71,
+          "mean_b": 88856.71,
+          "mean_difference": 8754.0,
+          "p_tukey": 0.366872,
+          "significant": false
+        },
+        {
+          "group_a": "Human Resources",
+          "group_b": "Marketing",
+          "mean_a": 70822.64,
+          "mean_b": 77542.64,
+          "mean_difference": -6720.01,
+          "p_tukey": 0.620495,
+          "significant": false
+        },
+        {
+          "group_a": "Finance",
+          "group_b": "Research & Development",
+          "mean_a": 92211.76,
+          "mean_b": 97610.71,
+          "mean_difference": -5398.95,
+          "p_tukey": 0.846181,
+          "significant": false
+        },
+        {
+          "group_a": "Human Resources",
+          "group_b": "IT",
+          "mean_a": 70822.64,
+          "mean_b": 66462.77,
+          "mean_difference": 4359.87,
+          "p_tukey": 0.971368,
+          "significant": false
+        },
+        {
+          "group_a": "Finance",
+          "group_b": "Sales",
+          "mean_a": 92211.76,
+          "mean_b": 88856.71,
+          "mean_difference": 3355.05,
+          "p_tukey": 0.985672,
+          "significant": false
+        }
+      ]
+    },
+    "performance_by_education": {
+      "test": "Performance by education level",
+      "variable": "PerformanceRating",
+      "grouping": "EducationLevel",
+      "k_groups": 5,
+      "n": 617,
+      "f_statistic": 0.283,
+      "p_value": 0.889336,
+      "eta_squared": 0.0018,
+      "levene_stat": 1.316,
+      "levene_p": 0.262759,
+      "welch_anova_p": 0.885725,
+      "kruskal_wallis_h": 1.462,
+      "kruskal_p": 0.833306,
+      "group_means": {
+        "1": 3.39,
+        "2": 3.33,
+        "3": 3.42,
+        "4": 3.33,
+        "5": 3.39
+      },
+      "posthoc": [
+        {
+          "group_a": "2",
+          "group_b": "3",
+          "mean_a": 3.33,
+          "mean_b": 3.42,
+          "mean_difference": -0.09,
+          "p_tukey": 0.910087,
+          "significant": false
+        },
+        {
+          "group_a": "3",
+          "group_b": "4",
+          "mean_a": 3.42,
+          "mean_b": 3.33,
+          "mean_difference": 0.09,
+          "p_tukey": 0.923288,
+          "significant": false
+        },
+        {
+          "group_a": "1",
+          "group_b": "2",
+          "mean_a": 3.39,
+          "mean_b": 3.33,
+          "mean_difference": 0.06,
+          "p_tukey": 0.977289,
+          "significant": false
+        },
+        {
+          "group_a": "2",
+          "group_b": "5",
+          "mean_a": 3.33,
+          "mean_b": 3.39,
+          "mean_difference": -0.06,
+          "p_tukey": 0.982606,
+          "significant": false
+        },
+        {
+          "group_a": "1",
+          "group_b": "4",
+          "mean_a": 3.39,
+          "mean_b": 3.33,
+          "mean_difference": 0.06,
+          "p_tukey": 0.98268,
+          "significant": false
+        },
+        {
+          "group_a": "4",
+          "group_b": "5",
+          "mean_a": 3.33,
+          "mean_b": 3.39,
+          "mean_difference": -0.06,
+          "p_tukey": 0.98697,
+          "significant": false
+        },
+        {
+          "group_a": "3",
+          "group_b": "5",
+          "mean_a": 3.42,
+          "mean_b": 3.39,
+          "mean_difference": 0.03,
+          "p_tukey": 0.998699,
+          "significant": false
+        },
+        {
+          "group_a": "1",
+          "group_b": "3",
+          "mean_a": 3.39,
+          "mean_b": 3.42,
+          "mean_difference": -0.03,
+          "p_tukey": 0.998966,
+          "significant": false
+        },
+        {
+          "group_a": "2",
+          "group_b": "4",
+          "mean_a": 3.33,
+          "mean_b": 3.33,
+          "mean_difference": -0.0,
+          "p_tukey": 0.999999,
+          "significant": false
+        },
+        {
+          "group_a": "1",
+          "group_b": "5",
+          "mean_a": 3.39,
+          "mean_b": 3.39,
+          "mean_difference": 0.0,
+          "p_tukey": 1.0,
+          "significant": false
+        }
+      ]
+    },
+    "satisfaction_by_department": {
+      "test": "Satisfaction by department",
+      "variable": "JobSatisfaction",
+      "grouping": "Department",
+      "k_groups": 7,
+      "n": 617,
+      "f_statistic": 1.37,
+      "p_value": 0.224504,
+      "eta_squared": 0.0133,
+      "levene_stat": 0.26,
+      "levene_p": 0.95524,
+      "welch_anova_p": 0.236881,
+      "kruskal_wallis_h": 9.947,
+      "kruskal_p": 0.12689,
+      "group_means": {
+        "Engineering": 2.22,
+        "Finance": 2.53,
+        "Human Resources": 2.33,
+        "IT": 2.31,
+        "Marketing": 2.39,
+        "Research & Development": 2.47,
+        "Sales": 2.48
+      }
+    }
+  },
+  "chi_square": {
+    "OverTime_x_Attrition": {
+      "test": "Attrition by overtime",
+      "rows": "OverTime",
+      "columns": "Attrition",
+      "chi2": 13.168,
+      "dof": 1,
+      "p_value": 0.000285,
+      "cramers_v": 0.146,
+      "effect_magnitude": "small",
+      "min_expected": 25.98,
+      "n": 617,
+      "counts": {
+        "No": {
+          "No": 395,
+          "Yes": 55
+        },
+        "Yes": {
+          "No": 126,
+          "Yes": 41
+        }
+      }
+    },
+    "Department_x_Attrition": {
+      "test": "Attrition by department",
+      "rows": "Department",
+      "columns": "Attrition",
+      "chi2": 3.671,
+      "dof": 6,
+      "p_value": 0.721055,
+      "cramers_v": 0.077,
+      "effect_magnitude": "negligible",
+      "min_expected": 8.09,
+      "n": 617,
+      "counts": {
+        "Engineering": {
+          "No": 81,
+          "Yes": 14
+        },
+        "Finance": {
+          "No": 79,
+          "Yes": 13
+        },
+        "Human Resources": {
+          "No": 82,
+          "Yes": 17
+        },
+        "IT": {
+          "No": 44,
+          "Yes": 8
+        },
+        "Marketing": {
+          "No": 88,
+          "Yes": 13
+        },
+        "Research & Development": {
+          "No": 74,
+          "Yes": 20
+        },
+        "Sales": {
+          "No": 73,
+          "Yes": 11
+        }
+      }
+    },
+    "JobSatisfaction_x_Attrition": {
+      "test": "Attrition by job satisfaction",
+      "rows": "JobSatisfaction",
+      "columns": "Attrition",
+      "chi2": 28.164,
+      "dof": 3,
+      "p_value": 3e-06,
+      "cramers_v": 0.214,
+      "effect_magnitude": "small",
+      "min_expected": 9.49,
+      "n": 617,
+      "counts": {
+        "1": {
+          "No": 76,
+          "Yes": 32
+        },
+        "2": {
+          "No": 182,
+          "Yes": 38
+        },
+        "3": {
+          "No": 204,
+          "Yes": 24
+        },
+        "4": {
+          "No": 59,
+          "Yes": 2
+        }
+      }
+    }
+  },
+  "logistic": {
+    "n": 617,
+    "events": 96,
+    "non_events": 521,
+    "events_per_predictor": 13.7,
+    "pseudo_r2_mcfadden": 0.1247,
+    "llr_p_value": 0.0,
+    "aic": 482.91,
+    "bic": 518.31,
+    "auc": 0.7477,
+    "accuracy": 0.8379,
+    "precision": 0.3571,
+    "recall": 0.0521,
+    "confusion": {
+      "tp": 5,
+      "tn": 512,
+      "fp": 9,
+      "fn": 91
+    },
+    "terms": [
+      {
+        "term": "const",
+        "coefficient": 1.4042,
+        "std_error": 0.6713,
+        "z": 2.092,
+        "p_value": 0.036448,
+        "odds_ratio": 4.072,
+        "or_ci_low": 1.093,
+        "or_ci_high": 15.178
+      },
+      {
+        "term": "OvertimeFlag",
+        "coefficient": 0.6806,
+        "std_error": 0.2519,
+        "z": 2.701,
+        "p_value": 0.006906,
+        "odds_ratio": 1.975,
+        "or_ci_low": 1.205,
+        "or_ci_high": 3.236
+      },
+      {
+        "term": "JobSatisfaction",
+        "coefficient": -0.4041,
+        "std_error": 0.1688,
+        "z": -2.394,
+        "p_value": 0.016658,
+        "odds_ratio": 0.668,
+        "or_ci_low": 0.48,
+        "or_ci_high": 0.929
+      },
+      {
+        "term": "WorkLifeBalance",
+        "coefficient": -0.2059,
+        "std_error": 0.1621,
+        "z": -1.27,
+        "p_value": 0.204034,
+        "odds_ratio": 0.814,
+        "or_ci_low": 0.592,
+        "or_ci_high": 1.118
+      },
+      {
+        "term": "YearsAtCompany",
+        "coefficient": -0.1243,
+        "std_error": 0.0288,
+        "z": -4.314,
+        "p_value": 1.6e-05,
+        "odds_ratio": 0.883,
+        "or_ci_low": 0.835,
+        "or_ci_high": 0.934
+      },
+      {
+        "term": "Income10k",
+        "coefficient": -0.0289,
+        "std_error": 0.0421,
+        "z": -0.685,
+        "p_value": 0.49324,
+        "odds_ratio": 0.972,
+        "or_ci_low": 0.895,
+        "or_ci_high": 1.055
+      },
+      {
+        "term": "DistanceFromHome",
+        "coefficient": 0.0286,
+        "std_error": 0.0183,
+        "z": 1.56,
+        "p_value": 0.118667,
+        "odds_ratio": 1.029,
+        "or_ci_low": 0.993,
+        "or_ci_high": 1.067
+      },
+      {
+        "term": "PerformanceRating",
+        "coefficient": -0.3533,
+        "std_error": 0.1504,
+        "z": -2.349,
+        "p_value": 0.018824,
+        "odds_ratio": 0.702,
+        "or_ci_low": 0.523,
+        "or_ci_high": 0.943
+      }
+    ],
+    "vif": [
+      {
+        "term": "OvertimeFlag",
+        "vif": 1.09
+      },
+      {
+        "term": "JobSatisfaction",
+        "vif": 1.55
+      },
+      {
+        "term": "WorkLifeBalance",
+        "vif": 1.4
+      },
+      {
+        "term": "YearsAtCompany",
+        "vif": 1.09
+      },
+      {
+        "term": "Income10k",
+        "vif": 1.11
+      },
+      {
+        "term": "DistanceFromHome",
+        "vif": 1.01
+      },
+      {
+        "term": "PerformanceRating",
+        "vif": 1.22
+      }
+    ],
+    "max_vif": 1.55
+  },
+  "power": {
+    "alpha": 0.05,
+    "apriori_n_per_group_d0.5_power80": 63.8,
+    "two_group": [
+      {
+        "test": "Satisfaction by overtime",
+        "n1": 167,
+        "n2": 450,
+        "effect_size_d": 0.557,
+        "achieved_power": 1.0,
+        "min_detectable_d_80pct": 0.254
+      },
+      {
+        "test": "Income by overtime",
+        "n1": 167,
+        "n2": 450,
+        "effect_size_d": 0.095,
+        "achieved_power": 0.182,
+        "min_detectable_d_80pct": 0.254
+      },
+      {
+        "test": "Performance by gender",
+        "n1": 305,
+        "n2": 306,
+        "effect_size_d": 0.103,
+        "achieved_power": 0.246,
+        "min_detectable_d_80pct": 0.227
+      },
+      {
+        "test": "Income by gender",
+        "n1": 305,
+        "n2": 306,
+        "effect_size_d": 0.059,
+        "achieved_power": 0.113,
+        "min_detectable_d_80pct": 0.227
+      }
+    ],
+    "anova": [
+      {
+        "test": "Income by department",
+        "n": 617,
+        "k_groups": 7,
+        "eta_squared": 0.2394,
+        "cohens_f": 0.561,
+        "achieved_power": 1.0
+      },
+      {
+        "test": "Performance by education level",
+        "n": 617,
+        "k_groups": 5,
+        "eta_squared": 0.0018,
+        "cohens_f": 0.042,
+        "achieved_power": 0.112
+      }
+    ],
+    "correlation": [
+      {
+        "test": "PerformanceRating vs JobSatisfaction",
+        "n": 617,
+        "pearson_r": 0.4,
+        "achieved_power": 1.0
+      },
+      {
+        "test": "MonthlyIncome vs TenureMonths",
+        "n": 617,
+        "pearson_r": 0.268,
+        "achieved_power": 1.0
+      },
+      {
+        "test": "MonthlyIncome vs EducationLevel",
+        "n": 617,
+        "pearson_r": 0.01,
+        "achieved_power": 0.057
+      }
+    ],
+    "logistic_epv": 13.7,
+    "logistic_note": "Events per predictor >= 10 is the common rule of thumb; observed EPV = 13.7."
+  },
+  "outliers": {
+    "Age": {
+      "iqr_lower": 8.0,
+      "iqr_upper": 56.0,
+      "iqr_outliers": 2,
+      "zscore_outliers": 2
+    },
+    "TenureMonths": {
+      "iqr_lower": -80.0,
+      "iqr_upper": 288.0,
+      "iqr_outliers": 0,
+      "zscore_outliers": 0
+    },
+    "YearsAtCompany": {
+      "iqr_lower": -8.0,
+      "iqr_upper": 24.0,
+      "iqr_outliers": 0,
+      "zscore_outliers": 0
+    },
+    "MonthlyIncome": {
+      "iqr_lower": -10015.0,
+      "iqr_upper": 182593.0,
+      "iqr_outliers": 7,
+      "zscore_outliers": 7
+    },
+    "PerformanceRating": {
+      "iqr_lower": 1.5,
+      "iqr_upper": 5.5,
+      "iqr_outliers": 8,
+      "zscore_outliers": 0
+    },
+    "JobSatisfaction": {
+      "iqr_lower": 0.5,
+      "iqr_upper": 4.5,
+      "iqr_outliers": 0,
+      "zscore_outliers": 0
+    },
+    "WorkLifeBalance": {
+      "iqr_lower": 0.5,
+      "iqr_upper": 4.5,
+      "iqr_outliers": 0,
+      "zscore_outliers": 0
+    },
+    "DistanceFromHome": {
+      "iqr_lower": -6.5,
+      "iqr_upper": 29.5,
+      "iqr_outliers": 2,
+      "zscore_outliers": 0
+    },
+    "NumCompaniesWorked": {
+      "iqr_lower": -2.0,
+      "iqr_upper": 6.0,
+      "iqr_outliers": 8,
+      "zscore_outliers": 8
+    },
+    "TrainingTimesLastYear": {
+      "iqr_lower": -5.0,
+      "iqr_upper": 11.0,
+      "iqr_outliers": 0,
+      "zscore_outliers": 0
+    },
+    "EducationLevel": {
+      "iqr_lower": -1.0,
+      "iqr_upper": 7.0,
+      "iqr_outliers": 0,
+      "zscore_outliers": 0
+    },
+    "StockOptionLevel": {
+      "iqr_lower": -0.5,
+      "iqr_upper": 3.5,
+      "iqr_outliers": 0,
+      "zscore_outliers": 0
+    }
+  },
+  "income_outliers": [
+    {
+      "EmployeeID": "EMP0118",
+      "Department": "Engineering",
+      "JobRole": "Engineering Manager",
+      "MonthlyIncome": 220000,
+      "YearsAtCompany": 13,
+      "PerformanceRating": 4,
+      "Attrition": "No"
+    },
+    {
+      "EmployeeID": "EMP0592",
+      "Department": "Human Resources",
+      "JobRole": "HR Manager",
+      "MonthlyIncome": 220000,
+      "YearsAtCompany": 8,
+      "PerformanceRating": 4,
+      "Attrition": "No"
+    },
+    {
+      "EmployeeID": "EMP0426",
+      "Department": "Engineering",
+      "JobRole": "Engineering Manager",
+      "MonthlyIncome": 205851,
+      "YearsAtCompany": 15,
+      "PerformanceRating": 1,
+      "Attrition": "Yes"
+    },
+    {
+      "EmployeeID": "EMP0148",
+      "Department": "Engineering",
+      "JobRole": "Engineering Manager",
+      "MonthlyIncome": 199394,
+      "YearsAtCompany": 12,
+      "PerformanceRating": 3,
+      "Attrition": "No"
+    },
+    {
+      "EmployeeID": "EMP0278",
+      "Department": "Engineering",
+      "JobRole": "Engineering Manager",
+      "MonthlyIncome": 192398,
+      "YearsAtCompany": 15,
+      "PerformanceRating": 3,
+      "Attrition": "No"
+    },
+    {
+      "EmployeeID": "EMP0457",
+      "Department": "Finance",
+      "JobRole": "Finance Manager",
+      "MonthlyIncome": 189711,
+      "YearsAtCompany": 12,
+      "PerformanceRating": 5,
+      "Attrition": "No"
+    },
+    {
+      "EmployeeID": "EMP0175",
+      "Department": "Engineering",
+      "JobRole": "Engineering Manager",
+      "MonthlyIncome": 185954,
+      "YearsAtCompany": 11,
+      "PerformanceRating": 5,
+      "Attrition": "No"
+    }
+  ],
+  "hypotheses": [
+    {
+      "code": "H1",
+      "hypothesis": "Attrition is associated with overtime",
+      "test": "Chi-square test of independence",
+      "statistic": 13.168,
+      "p_value": 0.000285,
+      "effect_size_name": "Cramer's V",
+      "effect_size": 0.146,
+      "direction": "Overtime group has a higher attrition rate",
+      "p_adj_bh": 0.00038,
+      "decision": "Reject H0"
+    },
+    {
+      "code": "H2",
+      "hypothesis": "Mean income differs across departments",
+      "test": "One-way ANOVA",
+      "statistic": 32.0,
+      "p_value": 0.0,
+      "effect_size_name": "Eta squared",
+      "effect_size": 0.239,
+      "direction": "Department means are not all equal",
+      "p_adj_bh": 0.0,
+      "decision": "Reject H0"
+    },
+    {
+      "code": "H3",
+      "hypothesis": "Performance is correlated with job satisfaction",
+      "test": "Pearson correlation",
+      "statistic": 0.4,
+      "p_value": 0.0,
+      "effect_size_name": "Pearson r",
+      "effect_size": 0.4,
+      "direction": "Positive association",
+      "p_adj_bh": 0.0,
+      "decision": "Reject H0"
+    },
+    {
+      "code": "H4",
+      "hypothesis": "Income is correlated with tenure",
+      "test": "Pearson correlation",
+      "statistic": 0.268,
+      "p_value": 0.0,
+      "effect_size_name": "Pearson r",
+      "effect_size": 0.268,
+      "direction": "Positive association",
+      "p_adj_bh": 0.0,
+      "decision": "Reject H0"
+    },
+    {
+      "code": "H5",
+      "hypothesis": "Job satisfaction differs by overtime status",
+      "test": "Welch t-test",
+      "statistic": -6.223,
+      "p_value": 0.0,
+      "effect_size_name": "Cohen's d",
+      "effect_size": -0.557,
+      "direction": "Overtime group has lower satisfaction",
+      "p_adj_bh": 0.0,
+      "decision": "Reject H0"
+    },
+    {
+      "code": "H6",
+      "hypothesis": "Performance differs by gender",
+      "test": "Welch t-test",
+      "statistic": 1.267,
+      "p_value": 0.205565,
+      "effect_size_name": "Cohen's d",
+      "effect_size": 0.103,
+      "direction": "Male vs Female difference",
+      "p_adj_bh": 0.23493143,
+      "decision": "Fail to reject H0"
+    },
+    {
+      "code": "H7",
+      "hypothesis": "Attrition is explained by overtime, satisfaction, tenure and pay",
+      "test": "Logistic regression (likelihood-ratio)",
+      "statistic": 66.533,
+      "p_value": 0.0,
+      "effect_size_name": "McFadden pseudo-R2",
+      "effect_size": 0.125,
+      "direction": "Model better than intercept-only",
+      "p_adj_bh": 0.0,
+      "decision": "Reject H0"
+    },
+    {
+      "code": "H8",
+      "hypothesis": "Income is correlated with education level",
+      "test": "Pearson correlation",
+      "statistic": 0.01,
+      "p_value": 0.802449,
+      "effect_size_name": "Pearson r",
+      "effect_size": 0.01,
+      "direction": "No meaningful association expected",
+      "p_adj_bh": 0.802449,
+      "decision": "Fail to reject H0"
+    }
+  ],
+  "figures": {
+    "01_income_distribution": "D:\\Internship_DA\\Week_2_Statistical_Analysis\\outputs\\figures\\01_income_distribution.png",
+    "02_income_by_department": "D:\\Internship_DA\\Week_2_Statistical_Analysis\\outputs\\figures\\02_income_by_department.png",
+    "03_attrition_by_department": "D:\\Internship_DA\\Week_2_Statistical_Analysis\\outputs\\figures\\03_attrition_by_department.png",
+    "04_attrition_by_overtime": "D:\\Internship_DA\\Week_2_Statistical_Analysis\\outputs\\figures\\04_attrition_by_overtime.png",
+    "05_performance_vs_satisfaction": "D:\\Internship_DA\\Week_2_Statistical_Analysis\\outputs\\figures\\05_performance_vs_satisfaction.png",
+    "06_income_vs_tenure": "D:\\Internship_DA\\Week_2_Statistical_Analysis\\outputs\\figures\\06_income_vs_tenure.png",
+    "07_correlation_heatmap": "D:\\Internship_DA\\Week_2_Statistical_Analysis\\outputs\\figures\\07_correlation_heatmap.png",
+    "08_qq_plots": "D:\\Internship_DA\\Week_2_Statistical_Analysis\\outputs\\figures\\08_qq_plots.png",
+    "09_logistic_odds_ratios": "D:\\Internship_DA\\Week_2_Statistical_Analysis\\outputs\\figures\\09_logistic_odds_ratios.png"
+  }
+}
