@@ -1,0 +1,94 @@
+{
+  "title": "HR Workforce Dashboard: Key Metrics & Trends",
+  "generated_for": "Week 3 Data Visualization & Reporting",
+  "source": {
+    "cleaned_dataset": "Week_1_Data_Collection_Preparation/data/cleaned/hr_employee_data_cleaned.csv",
+    "analysis_csv": "Week_2_Statistical_Analysis\\data\\analysis\\hr_analysis_dataset.csv",
+    "statistics": "Week_2_Statistical_Analysis\\outputs\\analysis_stats.json"
+  },
+  "kpis": {
+    "employees": {
+      "value": 617,
+      "unit": "employees"
+    },
+    "attrition_rate": {
+      "value": 15.6,
+      "unit": "%"
+    },
+    "overtime_rate": {
+      "value": 27.1,
+      "unit": "%"
+    },
+    "median_income": {
+      "value": 83730,
+      "unit": "INR/month"
+    },
+    "departments": {
+      "value": 7,
+      "unit": "departments"
+    },
+    "perf_satisfaction_r": {
+      "value": 0.4,
+      "unit": "Pearson r"
+    }
+  },
+  "charts": [
+    {
+      "id": "attrition_by_overtime",
+      "title": "Attrition count by overtime status",
+      "legend": "Blue = Stayed, orange = Left",
+      "annotation": "Overtime employees leave at roughly twice the rate."
+    },
+    {
+      "id": "income_by_department",
+      "title": "Mean monthly income by department",
+      "legend": "Bar length = mean monthly income in INR",
+      "annotation": "Engineering is the clear high-pay outlier."
+    },
+    {
+      "id": "attrition_by_department",
+      "title": "Attrition rate by department",
+      "legend": "Bar length = attrition percentage",
+      "annotation": "Department differences are small and not statistically significant."
+    },
+    {
+      "id": "performance_vs_satisfaction",
+      "title": "Performance rating vs job satisfaction",
+      "legend": "Dots = employees, line = fitted linear trend",
+      "annotation": "Positive association: r = 0.40."
+    },
+    {
+      "id": "income_distribution",
+      "title": "Monthly income distribution",
+      "legend": "Bars = employee count per income bin",
+      "annotation": "Right-skew means the median is the better typical-pay figure."
+    },
+    {
+      "id": "correlation_matrix",
+      "title": "Selected correlation matrix",
+      "legend": "Blue = positive, red = negative, darker = stronger",
+      "annotation": "Satisfaction and work-life balance move together (r = 0.52)."
+    }
+  ],
+  "legend": {
+    "attrition": {
+      "Stayed": "#2E5C9A",
+      "Left": "#E76F51"
+    },
+    "correlation": {
+      "positive": "#1F3864",
+      "negative": "#E76F51",
+      "neutral": "#F4F5F7"
+    },
+    "trend": {
+      "fitted_line": "#2A9D8F"
+    }
+  },
+  "annotations": [
+    "All metrics are derived from the Week 1 clean dataset and Week 2 statistics.",
+    "Correlation is association, not causation; the data is simulated.",
+    "Overtime and job satisfaction are the most actionable attrition signals.",
+    "Income differences are structural by department, not explained by education."
+  ],
+  "date": "2026-12-18"
+}

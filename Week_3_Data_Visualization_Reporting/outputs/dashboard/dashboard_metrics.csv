@@ -1,0 +1,9 @@
+metric,value,unit,source,interpretation
+Employees,617.0,count,Week 2 dataset summary,Analysis population
+Attrition rate,15.6,%,Week 2 dataset summary,Share who left
+Overtime rate,27.1,%,Week 2 dataset summary,Share working overtime
+Median monthly income,83730.0,INR/month,Week 2 numeric summary,Typical pay
+Mean monthly income,88291.94,INR/month,Week 2 numeric summary,Pulled up by high earners
+Departments,7.0,count,Week 2 dataset summary,Organisational units
+Performance-satisfaction r,0.4,Pearson r,Week 2 correlations,Positive association
+Satisfaction-WLB r,0.515,Pearson r,Week 2 correlations,Positive association
