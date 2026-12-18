@@ -101,7 +101,7 @@ candidates = {
         min_samples_leaf=3,
         class_weight="balanced_subsample",
         random_state=42,
-        n_jobs=-1,
+        n_jobs=1,
     ),
 }
 
@@ -162,7 +162,7 @@ pred_df = pd.DataFrame(
         "EmployeeID": df.loc[idx_test, "EmployeeID"].values,
         "actual": y_test.values,
         "predicted": best_pred,
-        "probability": best_prob,
+        "probability": np.round(best_prob, 6),
         "split": "test",
     }
 )

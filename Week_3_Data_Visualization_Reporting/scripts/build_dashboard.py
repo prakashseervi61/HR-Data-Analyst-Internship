@@ -292,7 +292,12 @@ fig.update_yaxes(title_text="Mean income (INR)", row=1, col=2)
 fig.update_yaxes(title_text="Attrition rate (%)", row=2, col=1)
 fig.update_yaxes(title_text="Performance rating", row=2, col=2)
 fig.update_yaxes(title_text="Employees", row=3, col=1)
-fig.write_html(OUT / "hr_workforce_dashboard.html", include_plotlyjs=True, full_html=True)
+fig.write_html(
+    OUT / "hr_workforce_dashboard.html",
+    include_plotlyjs=True,
+    full_html=True,
+    div_id="hr_workforce_dashboard",
+)
 
 plt.rcParams.update({"font.size": 9, "axes.titlesize": 10, "axes.titleweight": "bold"})
 static_fig, axes = plt.subplots(3, 2, figsize=(15, 16))
